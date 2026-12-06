@@ -1,0 +1,16 @@
+create table sources(id bigserial primary key, org text not null, title text not null, url text not null, license text, retrieved_at date not null);
+create table crops(id bigserial primary key, category text not null, name_ar text not null, name_en text not null, name_sci text, data jsonb not null default '{}', source_id bigint not null references sources(id), reviewed_at date not null);
+create table pests(id bigserial primary key, kind text not null check (kind in ('insect','fungal','bacterial','viral','nematode','deficiency','weed','abiotic')), name_ar text, name_en text not null, name_sci text, symptoms text, causes text, spread text, prevention text, control jsonb not null default '{}', source_id bigint not null references sources(id), reviewed_at date not null);
+create table crop_pests(crop_id bigint references crops on delete cascade, pest_id bigint references pests on delete cascade, primary key(crop_id,pest_id));
+create table products(id bigserial primary key, active_ingredient text not null, trade_name text, maker text, type text, country text not null, registration_ref text not null, dose text, phi_days int, source_id bigint not null references sources(id), reviewed_at date not null);
+create table farms(id bigserial primary key, owner uuid not null default auth.uid(), name text not null, area_m2 numeric, country text, region text, created_at timestamptz default now());
+create table fields(id bigserial primary key, farm_id bigint not null references farms on delete cascade, name text not null, area_m2 numeric, soil text, irrigation text);
+create table plantings(id bigserial primary key, field_id bigint not null references fields on delete cascade, crop_id bigint references crops, variety text, planted_on date, stage text);
+create table farm_logs(id bigserial primary key, planting_id bigint not null references plantings on delete cascade, kind text not null, at timestamptz default now(), note text, amount numeric);
+create table diagnoses(id bigserial primary key, owner uuid not null default auth.uid(), planting_id bigint references plantings, image_path text, result jsonb not null, created_at timestamptz default now());
+alter table farms enable row level security; alter table fields enable row level security; alter table plantings enable row level security; alter table farm_logs enable row level security; alter table diagnoses enable row level security;
+create policy own_farms on farms using (owner=auth.uid()) with check (owner=auth.uid());
+create policy own_fields on fields using (exists(select 1 from farms f where f.id=farm_id and f.owner=auth.uid()));
+create policy own_plantings on plantings using (exists(select 1 from fields x join farms f on f.id=x.farm_id where x.id=field_id and f.owner=auth.uid()));
+create policy own_logs on farm_logs using (exists(select 1 from plantings p join fields x on x.id=p.field_id join farms f on f.id=x.farm_id where p.id=planting_id and f.owner=auth.uid()));
+create policy own_diag on diagnoses using (owner=auth.uid()) with check (owner=auth.uid());
