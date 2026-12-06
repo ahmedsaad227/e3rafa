@@ -47,10 +47,74 @@
   },
   "ecocrop_id": 1379,
   "sources": [
-   "fao-ecocrop-1379"
+   "fao-ecocrop-1379",
+   "arc-tomato-2025"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt - العروة الصيفية المبكرة",
+    "ar": "أواخر يناير حتى أوائل مارس، في: شمال ووسط الصعيد وبعض المناطق الساحلية.",
+    "en": "Early summer: late Jan to early Mar, in northern and middle Upper Egypt and some coastal areas.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - العروة الصيفية العادية",
+    "ar": "أواخر مارس حتى أوائل مايو، في: وسط وغرب وشمال الدلتا.",
+    "en": "Regular summer: late Mar to early May, in middle, west and north Delta.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - الصيفية المتأخرة أو الخريفية المبكرة",
+    "ar": "أواخر يونيو إلى أواخر يوليو، في: الفيوم وبني سويف والمنيا وغرب النوبارية والإسماعيلية.",
+    "en": "Late summer / early autumn: late Jun to late Jul, in Fayoum, Beni Suef, Minya, West Nubaria, Ismailia.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - الخريفية العادية أو المتأخرة",
+    "ar": "أوائل أغسطس حتى منتصف سبتمبر، في: النوبارية والفيوم والمنيا وأسيوط والأقصر وقنا وسوهاج.",
+    "en": "Regular / late autumn: early Aug to mid Sep, in Nubaria, Fayoum, Minya, Assiut, Luxor, Qena, Sohag.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - الزراعة السلكية (غير محدودة النمو)",
+    "ar": "من منتصف أغسطس حتى أوائل سبتمبر، في: الفيوم وبني سويف والمنيا وأسيوط.",
+    "en": "Staked/wire-trained (indeterminate): mid Aug to early Sep, in Fayoum, Beni Suef, Minya, Assiut.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - العروة الشتوية",
+    "ar": "أواخر سبتمبر إلى أوائل أكتوبر، في: جنوب الدلتا والوجه القبلي وشرق ووسط الدلتا.",
+    "en": "Winter: late Sep to early Oct, in south Delta, Upper Egypt, east and middle Delta.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "country": "مصر / Egypt - العروة المحمية (النفق البلاستيكي)",
+    "ar": "أواخر نوفمبر إلى أوائل ديسمبر، في: شمال سيناء والإسماعيلية ووادي النطرون.",
+    "en": "Protected (plastic tunnel): late Nov to early Dec, in North Sinai, Ismailia, Wadi El-Natrun.",
+    "source": "arc-tomato-2025"
+   }
+  ],
+  "scope": {
+   "ar": "مصر حسب نشرة الطماطم 2025 (الإرشاد الزراعي - مركز البحوث الزراعية).",
+   "en": "Egypt, per the 2025 tomato bulletin (Agricultural Extension, ARC)."
+  },
+  "details": [
+   {
+    "h_ar": "التربة والملوحة",
+    "h_en": "Soil and salinity",
+    "ar": "تجود في كل أنواع الأراضي من الرملية إلى الطينية الثقيلة بشرط الصرف الجيد وخلوها من أمراض الذبول والنيماتودا، مع دورة ثلاثية. محصول متوسط التحمل للملوحة: الحد الآمن نحو 1600 جزء في المليون في مستخلص التربة و1100 جزء في المليون في ماء الري، والزيادة تخفض المحصول.",
+    "en": "Grows in all soils from sandy to heavy clay if well drained and free of wilt diseases and nematodes, with a three-year rotation. Moderately salt tolerant: safe limits about 1600 ppm in soil extract and 1100 ppm in irrigation water; above that yield falls.",
+    "source": "arc-tomato-2025"
+   },
+   {
+    "h_ar": "العروات والأصناف",
+    "h_en": "Seasons and hybrids",
+    "ar": "تُزرع الطماطم بالشتلات في 7 عروات متداخلة، ولكل عروة هجن مناسبة (مثل سوبراستار وجولدستون وبريفيو وفريمونت وأوريت محسن حسب العروة). الهجن الصيفية العادية تتميز بتحمل الحرارة، وهجن العروة الخريفية بتحمل الفيروسات. أسماء الهجن في النشرة تجارية وتتغير.",
+    "en": "Tomatoes are transplanted in 7 overlapping seasons, each with suitable hybrids (for example Superstar, Goldstone, Previo, Fremont, Orit Mohsen depending on season). Regular summer hybrids stress heat tolerance; autumn hybrids stress virus tolerance. Hybrid names in the bulletin are commercial and change.",
+    "source": "arc-tomato-2025"
+   }
+  ]
  },
  {
   "id": "wheat",
@@ -101,15 +165,78 @@
   "ecocrop_id": 2114,
   "sources": [
    "fao-ecocrop-2114",
+   "arc-wheat-old-2022",
    "arc-wheat-2025"
   ],
   "reviewed": "2026-12-06",
   "planting": [
    {
-    "country": "مصر / Egypt",
-    "ar": "الموعد الأمثل في مصر من 10 نوفمبر إلى 9 ديسمبر؛ الوجه البحري 15 إلى 30 نوفمبر، والوجه القبلي 10 إلى 25 نوفمبر. التبكير يضعف التفريع ويقلل عدد السنابل.",
-    "en": "Optimal sowing in Egypt is 10 Nov to 9 Dec; Delta (Lower Egypt) 15-30 Nov, Upper Egypt 10-25 Nov. Sowing too early weakens tillering and reduces spike number.",
-    "source": "arc-wheat-2025"
+    "country": "مصر / Egypt (أراضي قديمة)",
+    "ar": "أنسب ميعاد في الوجه البحري من 15 إلى 30 نوفمبر، وفي الوجه القبلي من 10 إلى 25 نوفمبر. عدم الالتزام بالمواعيد يخفض المحصول بما لا يقل عن 25%. التبكير يقلل التفريع وعدد السنابل وحجم السنبلة، والتأخير يمنع الري والتسميد قبل السدة الشتوية ويعرض الحبوب للحرارة في آخر الموسم.",
+    "en": "Best sowing in Lower Egypt (Delta) is 15-30 Nov and in Upper Egypt 10-25 Nov. Missing these windows cuts yield by at least 25%. Early sowing reduces tillering, spike number and spike size; late sowing prevents irrigation and fertilising before the winter freeze-up (sidda shitwiyya) and exposes grain filling to end-of-season heat.",
+    "source": "arc-wheat-old-2022"
+   }
+  ],
+  "scope": {
+   "ar": "الأراضي القديمة (الوادي والدلتا) حسب نشرة مركز البحوث الزراعية. الأراضي الجديدة والرملية لها نشرة مستقلة لم تُدرج بعد.",
+   "en": "Old lands (Nile Valley and Delta) per the ARC bulletin. New and sandy lands have a separate bulletin, not added yet."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف (الوجه البحري والجيزة)",
+    "h_en": "Varieties (Delta and Giza)",
+    "ar": "قمح الخبز الموصى به: جيزة 171، مصر 1، مصر 2، مصر 3، جميزة 12، سخا 94، سخا 95، سدس 14. أمثلة من الوصف الرسمي: مصر 1 ومصر 2 متحملان لملوحة الماء والتربة؛ جيزة 171 حساس لرية الزراعة؛ سخا 94 غزير التفريع؛ مصر 3 وسخا 95 مقاومان للأصداء. متوسط محصول أصناف قمح الخبز يتجاوز 24 أردبا للفدان وبعضها يصل إلى 30 أردبا حسب المعاملات.",
+    "en": "Recommended bread wheat: Giza 171, Misr 1, 2 and 3, Gemmeiza 12, Sakha 94 and 95, Sids 14. From the official descriptions: Misr 1 and 2 tolerate salinity of water and soil; Giza 171 is sensitive to the planting irrigation; Sakha 94 tillers heavily; Misr 3 and Sakha 95 resist rusts. Bread wheat varieties yield over 24 ardab per feddan, some reach 30, depending on management.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "الأصناف (مصر الوسطى والوجه القبلي)",
+    "h_en": "Varieties (Middle and Upper Egypt)",
+    "ar": "جيزة 171، مصر 1، مصر 2، سخا 94، سدس 12، سدس 14، جميزة 11، جميزة 12. جميزة 11 وسدس 12 حساسان لزيادة مياه الري فيُنصح بالزراعة على مصاطب. قمح الديورم (للمكرونة) يُزرع في مصر الوسطى والعليا وتوشكى والعوينات ولا يُنصح به في الوجه البحري: بني سويف 1 و5 و6 و7 وسوهاج 4 و5.",
+    "en": "Giza 171, Misr 1, Misr 2, Sakha 94, Sids 12, Sids 14, Gemmeiza 11, Gemmeiza 12. Gemmeiza 11 and Sids 12 are sensitive to excess irrigation, so beds are advised. Durum wheat (for pasta) is grown in Middle and Upper Egypt, Toshka and Owainat and is not advised in the Delta: Beni Suef 1, 5, 6, 7 and Sohag 4, 5.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "تجهيز الأرض",
+    "h_en": "Land preparation",
+    "ar": "حرثتان متعامدتان ثم التزحيف للتنعيم والتسوية وتكسير القلاقيل. يُنصح بالتسوية بالليزر كل نحو 3 سنوات. إذا كان المحصول السابق أرزا تحتاج التربة حرثا وتهوية لمدة أطول.",
+    "en": "Two perpendicular ploughings, then levelling and breaking clods. Laser levelling every about 3 years is advised. After rice the soil needs longer ploughing and aeration.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "طريقة الزراعة ومعدل التقاوي",
+    "h_en": "Sowing method and seed rate",
+    "ar": "الطريقة الموصى بها: الزراعة العفير (حبوب جافة في أرض جافة) بآلة التسطير على عمق 3 إلى 5 سم. معدل التقاوي 45 كجم للفدان لقمح الخبز و60 كجم للديورم. بعض الأصناف لا يُنصح بزيادتها عن 50 كجم لتجنب الرقاد. طريقة البدار (نثرا): 45 كجم للفدان ثم إقامة المصاطب.",
+    "en": "Recommended: dry sowing (dry grain into dry soil) with a seed drill at 3-5 cm depth. Seed rate is 45 kg per feddan for bread wheat and 60 kg for durum. For some varieties do not exceed 50 kg to avoid lodging. Broadcast: 45 kg per feddan, then make beds.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "الري",
+    "h_en": "Irrigation",
+    "ar": "من 4 إلى 5 ريات في الوجه البحري ومن 5 إلى 6 في الوجه القبلي بالإضافة إلى رية الزراعة. رية المحاياة بعد نحو 21 يوما من الزراعة ولا تتأخر عن 25 يوما إلا مع المطر الغزير، ثم كل نحو 25 يوما (نحو 20 يوما في الوجه القبلي). لا تعطيش أثناء التفريع وطرد السنابل وتكوين الحبوب، ولا ري أثناء هبوب الرياح لتجنب الرقاد. يُوقف الري عند النضج الفسيولوجي (اصفرار السلامية الأخيرة في نحو 50% من النباتات).",
+    "en": "4-5 irrigations in Lower Egypt and 5-6 in Upper Egypt, plus the planting irrigation. First irrigation after about 21 days from sowing, no later than 25 days unless heavy rain, then about every 25 days (about 20 in Upper Egypt). Do not let plants go thirsty during tillering, heading and grain filling, and do not irrigate in wind to avoid lodging. Stop irrigating at physiological maturity (last internode yellow in about 50% of plants).",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "التسميد",
+    "h_en": "Fertilisation",
+    "ar": "عضوي متحلل: 20 م3 للفدان (ويخفض النيتروجين الكيماوي 15 كجم ن). فوسفاتي: 15 كجم فو2أ5 للفدان قبل آخر حرثة. بوتاسي: 24 كجم بو2أ للفدان (يفضل بعد شهر من الزراعة). نيتروجيني: 75 كجم ن للفدان على ثلاث دفعات: 20% عند الزراعة، 40% عند رية المحاياة، 40% عند الرية الثانية. لا يُنصح بالتسميد بعد طرد السنابل ولا بخلط الأسمدة. القيم للأراضي القديمة وتُعدل حسب تحليل التربة.",
+    "en": "Well-rotted manure: 20 m3 per feddan (cut chemical nitrogen by 15 kg N). Phosphorus: 15 kg P2O5 per feddan before the last ploughing. Potassium: 24 kg K2O per feddan (preferably a month after sowing). Nitrogen: 75 kg N per feddan in three splits: 20% at sowing, 40% at the first irrigation, 40% at the second. No fertiliser after heading and do not mix fertilisers. Values are for old lands and should be adjusted by soil analysis.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "الحصاد",
+    "h_en": "Harvest",
+    "ar": "يبدأ في أواخر أبريل في الوجهين البحري والقبلي عند النضج التام. وقف الري قبل الحصاد بنحو 10 إلى 15 يوما، والحصاد صباحا أو قبل الغروب، وعند رطوبة الحبوب نحو 14%.",
+    "en": "Starts in late April in both Lower and Upper Egypt at full maturity. Stop irrigating about 10-15 days before harvest, harvest in the morning or before sunset, at about 14% grain moisture.",
+    "source": "arc-wheat-old-2022"
+   },
+   {
+    "h_ar": "الإنتاجية",
+    "h_en": "Yield",
+    "ar": "متوسط إنتاجية الفدان على مستوى الدولة نحو 18.5 أردبا حسب النشرة، بينما تتجاوز الأصناف الجيدة 24 أردبا مع تطبيق التوصيات. الأردب وحدة محلية.",
+    "en": "The bulletin gives a national average of about 18.5 ardab per feddan, while good varieties exceed 24 ardab when recommendations are followed. The ardab is a local unit.",
+    "source": "arc-wheat-old-2022"
    }
   ]
  },

@@ -43,9 +43,17 @@
   },
   "sources": [
    "fao-faw-ipm-myanmar",
-   "fao-faw-page"
+   "fao-faw-page",
+   "arc-wheat-old-2022"
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-06",
+  "local": [
+   {
+    "ar": "في القمح بمصر توصي نشرة مركز البحوث الزراعية بالحرث العميق، وعدم الزراعة على خطوط المحصول السابق، والزراعة في الميعاد، وزيادة معدل التقاوي في المناطق المعرضة للإصابة، والتخلص من بقايا المحصول السابق، والدورة الزراعية وعدم الزراعة بعد الذرة الشامية، وزيادة التسميد الآزوتي في الحقول المعالجة لتشجيع التفريع.",
+    "en": "For wheat in Egypt the ARC bulletin recommends deep ploughing, not sowing on the previous crop's rows, sowing on time, a higher seed rate in exposed areas, removing previous crop residues, rotation and not planting after maize, and more nitrogen in treated fields to encourage tillering.",
+    "source": "arc-wheat-old-2022"
+   }
+  ]
  },
  {
   "id": "desert-locust",
@@ -475,6 +483,146 @@
   },
   "sources": [
    "ucipm-rkn"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "wheat-yellow-rust",
+  "kind": "fungal",
+  "name_ar": "الصدأ الأصفر (المخطط) في القمح",
+  "name_en": "Wheat yellow (stripe) rust",
+  "name_sci": "Puccinia striiformis",
+  "hosts": [
+   "wheat",
+   "قمح"
+  ],
+  "symptoms": {
+   "en": "The most dangerous of the three rusts. Appears in January as small yellow powdery pustules in parallel lines along the leaf, also on sheaths and glumes. Rubbing leaves leaves yellow powder on the fingers. Late in the season or in heat the colour turns shiny black.",
+   "ar": "أخطر الأصداء الثلاثة. تظهر أعراضه في يناير على شكل بثرات مسحوقية صفراء صغيرة مرتبة في خطوط طولية متوازية مع محور الورقة، وعلى الأغماد والقنابع. عند مسح الورقة يظهر مسحوق أصفر على الأصابع، وفي نهاية الموسم أو مع الحرارة يتحول إلى أسود لامع."
+  },
+  "spread": {
+   "en": "Favoured by cool temperatures (6-12 C at night, 12-18 C by day) with high humidity and a large day-night difference, so it is commoner in north and middle Delta. New strains tolerating higher temperatures now occur in both north and south.",
+   "ar": "يناسبه الحرارة المنخفضة (6 إلى 12 درجة مئوية ليلا و12 إلى 18 نهارا) مع رطوبة عالية وفرق كبير بين الليل والنهار، لذلك ينتشر في شمال ووسط الدلتا. ظهرت سلالات جديدة تتحمل الحرارة العالية فصار يظهر في الشمال والجنوب."
+  },
+  "prevention": {
+   "en": "Grow each variety in its recommended area according to the seasonal variety policy issued by the wheat research section; most released varieties resist the three rusts if this is followed. Sow on time.",
+   "ar": "زراعة كل صنف في المنطقة الموصى بها حسب السياسة الصنفية التي يصدرها قسم بحوث القمح موسميا؛ معظم الأصناف المنتجة مقاومة للأصداء الثلاثة إذا اتُّبعت. الزراعة في الميعاد."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "arc-wheat-old-2022"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "wheat-leaf-rust",
+  "kind": "fungal",
+  "name_ar": "الصدأ البرتقالي (صدأ الأوراق) في القمح",
+  "name_en": "Wheat leaf (orange) rust",
+  "name_sci": "Puccinia triticina",
+  "hosts": [
+   "wheat",
+   "قمح"
+  ],
+  "symptoms": {
+   "en": "Appears late February to March as scattered, roundish, light brown powdery pustules on the upper leaf surface; turns black at season end.",
+   "ar": "يظهر في أواخر فبراير وخلال مارس على شكل بثرات مسحوقية مائلة للاستدارة بنية فاتحة مبعثرة على السطح العلوي للأوراق، وتتحول إلى أسود في نهاية الموسم."
+  },
+  "spread": {
+   "en": "Favoured by moderate temperatures (15-20 C) and high humidity; found in west, middle and south Delta and Middle Egypt.",
+   "ar": "يناسبه حرارة متوسطة (15 إلى 20 درجة مئوية) مع رطوبة عالية، وينتشر في غرب ووسط وجنوب الدلتا ومصر الوسطى."
+  },
+  "prevention": {
+   "en": "Same variety policy as for yellow rust.",
+   "ar": "نفس السياسة الصنفية المذكورة للصدأ الأصفر."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "arc-wheat-old-2022"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "wheat-stem-rust",
+  "kind": "fungal",
+  "name_ar": "الصدأ الأسود (صدأ الساق) في القمح",
+  "name_en": "Wheat stem (black) rust",
+  "name_sci": "Puccinia graminis f. sp. tritici",
+  "hosts": [
+   "wheat",
+   "قمح"
+  ],
+  "symptoms": {
+   "en": "Appears late April and in May as elongated, dark brown to blackish powdery pustules on stems, both leaf surfaces and spikes; they may merge. Severe infection tears supporting and conducting tissue, can cause lodging and weak yield.",
+   "ar": "يظهر في أواخر أبريل وخلال مايو على شكل بثرات مسحوقية مستطيلة بنية داكنة أو سوداء غير منتظمة على الساق وسطحي الورقة والسنابل وقد تلتحم. الإصابة الشديدة تمزق الأنسجة الدعامية والناقلة وقد تسبب الرقاد وضعف المحصول."
+  },
+  "spread": {
+   "en": "Favoured by fairly high temperatures (25-30 C) with high humidity.",
+   "ar": "يناسبه حرارة مرتفعة نوعا (25 إلى 30 درجة مئوية) مع رطوبة عالية."
+  },
+  "prevention": {
+   "en": "Same variety policy as for yellow rust.",
+   "ar": "نفس السياسة الصنفية المذكورة للصدأ الأصفر."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "arc-wheat-old-2022"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "wheat-aphid",
+  "kind": "insect",
+  "name_ar": "من القمح",
+  "name_en": "Wheat aphid",
+  "name_sci": "Aphidae (species not named in the bulletin)",
+  "hosts": [
+   "wheat",
+   "قمح"
+  ],
+  "symptoms": {
+   "en": "Honeydew appears, heading is delayed, grain formation is weak and yield drops; severe infestation can stunt plants. Infestation is severe if it appears early, before heading. Usually starts at field edges.",
+   "ar": "تظهر الندوة العسلية ويتأخر طرد السنابل ويضعف تكوين الحبوب وينخفض المحصول، وقد تسبب الإصابة الشديدة تقزم النباتات. تعتبر الإصابة شديدة إذا ظهرت مبكرا قبل طرد السنابل. تبدأ عادة على حواف الحقول."
+  },
+  "spread": {
+   "en": "Worst in Fayoum, Middle and Upper Egypt, and may reach parts of the Delta. Early severe infestation can cost at least 25% of yield. Spread is linked to late sowing, other hosts such as perennial grasses, and excessive seed rate, fertiliser and irrigation.",
+   "ar": "تشتد في الفيوم ومصر الوسطى والعليا وقد تمتد لبعض مناطق الوجه البحري. الإصابة المبكرة الشديدة تفقد ما لا يقل عن 25% من المحصول. أسباب الانتشار: تأخير الزراعة، والعوائل الأخرى مثل الحشائش النجيلية المعمرة، والمغالاة في التقاوي والسماد والري."
+  },
+  "prevention": {
+   "en": "Sow on time, control perennial grass weeds, avoid excess seed, fertiliser and irrigation.",
+   "ar": "الزراعة في الميعاد ومكافحة الحشائش النجيلية والاعتدال في التقاوي والسماد والري."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "arc-wheat-old-2022"
   ],
   "reviewed": "2026-12-06"
  }
