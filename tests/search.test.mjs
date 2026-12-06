@@ -8,4 +8,9 @@ for(const p of [...P,...C]){assert(p.sources.length&&p.reviewed,p.id);p.sources.
 for(const p of P){for(const f of [p.symptoms,p.spread,p.prevention,p.control.cultural_mechanical,p.control.biological,p.control.chemical])if(f)assert(f.ar&&f.en,p.id);
  assert(!/\b\d+(\.\d+)?\s?(ml|g|kg|l|cc)\b/i.test(JSON.stringify(p.control.chemical)),"dose leaked "+p.id);}
 assert(C.find(c=>c.id==="tomato").planting.length==7);assert(search(P,"صدأ").length>=3);const w=C.find(c=>c.id==="wheat");assert(w.planting[0].country.includes("Egypt")&&w.planting[0].source==="arc-wheat-old-2022");assert(w.details.length>=8);for(const c of C)for(const d of c.details||[]){assert(S.has(d.source)&&d.ar&&d.en);}
+const M=C.find(c=>c.id==="maize");assert(M.details.length>=10&&M.planting.length===3);
+const CU=C.find(c=>c.id==="cucumber");assert(CU.planting.length===5&&CU.details.length>=8);
+assert.equal(C.find(c=>c.id==="potato").planting.length,3);assert(C.find(c=>c.id==="potato").details.length>=6);
+assert(C.find(c=>c.id==="orange").details.length>=8);assert.equal(search(C,"موالح")[0].id,"orange");assert.equal(search(C,"نخيل")[0].id,"date-palm");
+assert(C.find(c=>c.id==="date-palm").details.length>=8);assert(!/leaves leaves/.test(JSON.stringify(P)));
 console.log("ok",P.length,"pests",C.length,"crops",S.size,"sources");

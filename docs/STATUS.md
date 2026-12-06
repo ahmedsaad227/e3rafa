@@ -1,2 +1,33 @@
 # Status
-Working (tested by tests/search.test.mjs): pest search (AR/EN/scientific/host), every record has a source and review date. 3 pests only. Chemical control intentionally empty until local registry verified.
+
+Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
+
+## Working, tested
+- Pest and crop search in Arabic, English, scientific name and host (tests/search.test.mjs).
+- Every pest and crop record carries a source id and a review date; the test fails if a source id is not in sources.json.
+- 16 pests, 9 crops, 31 sources.
+- Arabic-first cards, English below in an LTR block; "No verified photo yet" placeholder on every card.
+- Offline shell: manifest, icon, service worker (cache e3rafa-v4). Offline use not yet tested on a device.
+
+## Crop depth (Egyptian ARC / extension bulletins, paraphrased and cited)
+| Crop | Source | Depth |
+|---|---|---|
+| Wheat (old lands) | arc-wheat-old-2022 | varieties, land prep, seed rate, irrigation, fertiliser, harvest, yield, 3 pests |
+| Tomato | arc-tomato-2025 | 7 Egyptian seasons with windows and regions, soil and salinity limits |
+| Maize | arc-maize-2023 | varieties, land prep, sowing and seed rate, hoeing and thinning, fertiliser (old and new lands), micronutrients, irrigation, harvest and silage, diseases, borers, 3 sowing windows |
+| Cucumber | arc-cucumber-2019 | environment, seed quantity, beds and trellising, fertiliser, greenhouse ventilation, fruit deformities and deficiency, varieties, harvest, yield, storage, 5 seasons |
+| Potato | arc-potato-2019 | varieties by maturity and by use, climate, seed rate, planting methods, fertiliser, maturity and harvest, 3 seasons |
+| Citrus (on the orange record) | arc-citrus-2019 | varieties by region, seedling standards, orchard establishment, soil and water limits, deficiency symptoms, physiological disorders, pruning, irrigation |
+| Date palm | arc-datepalm-2020 | varieties by region, spacing and density, offshoots, pollination, pruning, irrigation, yield per palm, harvest and post-harvest |
+
+## Deliberately not shown
+- No chemical product, dose or active-ingredient rate anywhere. The ARC bulletins contain full pesticide and herbicide tables; none of it is reproduced. Every pest card says Egyptian registration is not verified.
+- No diagnosis. No camera input yet.
+- No planting dates outside Egypt, so tests/planting-countries.test.mjs fails on purpose. It must stay red until a second country's dates are added from that country's own official source.
+
+## Test commands
+- `node tests/search.test.mjs` must pass.
+- `node tests/planting-countries.test.mjs` must fail (expected, one country only).
+
+## Not built yet
+Rice and olive bulletins (sources located, not yet read), citrus pests, weeds, nutrient deficiencies as their own records, trees phase (mango, grape, apple, pomegranate, fig, banana, peach, apricot, pear, ornamentals, forest trees), Supabase schema and RLS, Cloudflare Worker and Gemini vision, MY FARM, smart calendar, MI'ZAR AI, Android build, photos.

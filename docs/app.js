@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 const norm=s=>(s||"").toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
-const hay=p=>norm([p.name_ar,p.name_en,p.name_sci,p.kind,p.category,p.category_ar,...(p.hosts||[])].join(" "));
+const hay=p=>norm([p.name_ar,p.name_en,p.name_sci,p.kind,p.category,p.category_ar,...(p.hosts||[]),...(p.aliases||[])].join(" "));
 export function search(items,q,kind){const n=norm(q).trim();return items.filter(p=>(!kind||p.kind===kind||p.category===kind)&&(!n||hay(p).includes(n)));}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const KIND={cereals:"حبوب",vegetables:"خضروات",trees:"أشجار وبساتين",insect:"حشرة",fungal:"فطري",bacterial:"بكتيري",viral:"فيروسي",nematode:"نيماتودا",deficiency:"نقص عناصر",weed:"أعشاب",abiotic:"عوامل بيئية"};

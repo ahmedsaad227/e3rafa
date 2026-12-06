@@ -288,10 +288,119 @@
   },
   "ecocrop_id": 2175,
   "sources": [
-   "fao-ecocrop-2175"
+   "fao-ecocrop-2175",
+   "arc-maize-2023"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt (أراضي قديمة)",
+    "ar": "أنسب ميعاد خلال شهر مايو. الزراعة المبكرة في مايو تسمح بنمو جيد وتقلل الإصابة بالثاقبات، والتأخير يزيد الإصابة ويرفع الحرارة وقت تكوين الحبوب.",
+    "en": "Best sowing is during May. Early May sowing gives good growth and fewer stem borers; later sowing raises borer attack and pushes grain filling into heat.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "country": "مصر / Egypt (أراضي جديدة - الطريق الصحراوي ومحور الضبعة ومستقبل مصر)",
+    "ar": "من منتصف مايو حتى منتصف يونيو.",
+    "en": "Mid-May to mid-June.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "country": "مصر / Egypt (أراضي جديدة - جنوب الوادي: توشكى، شرق العوينات، الوادي الجديد، وادي الصعايدة بإدفو)",
+    "ar": "من 15 يوليو إلى 20 أغسطس لضمان نمو جيد ومحصول عال.",
+    "en": "15 July to 20 August, for good growth and a high yield.",
+    "source": "arc-maize-2023"
+   }
+  ],
+  "aliases": [
+   "ذرة شامية",
+   "ذرة",
+   "corn",
+   "maize"
+  ],
+  "scope": {
+   "ar": "مصر: الأراضي القديمة (الوادي والدلتا) والأراضي الجديدة، حسب نشرة قسم بحوث الذرة الشامية 2023.",
+   "en": "Egypt: old lands (Nile Valley and Delta) and new lands, per the 2023 maize research section bulletin."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف · Varieties",
+    "h_en": "Varieties",
+    "ar": "هجن فردية بيضاء: جيزة 128 و130 و131 و132 و10؛ صفراء: جيزة 162 و166 و167 و168 و173 و176 و178 و180 و181 و182 و183. هجن ثلاثية بيضاء: جيزة 310 و314 و321 و324 و329؛ صفراء: جيزة 352 و353 و360 و368 و369 و370 و377. ذرة سكرية: سوبر سويت 110 وماستر سويت 111. ذرة فيشار: إكسترا بوب 101 و102. الهجن مستنبطة ومقاومة لمرض الذبول المتأخر (الشلل).",
+    "en": "White single-cross hybrids: Giza 128, 130, 131, 132 and 10; yellow: Giza 162, 166, 167, 168, 173, 176, 178, 180, 181, 182, 183. White three-way: Giza 310, 314, 321, 324, 329; yellow: Giza 352, 353, 360, 368, 369, 370, 377. Sweet corn: Super Sweet 110 and Master Sweet 111. Popcorn: Extra Pop 101 and 102. The hybrids were bred for yield and resistance to late wilt (Shalal).",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "إعداد الأرض · Land preparation",
+    "h_en": "Land preparation",
+    "ar": "أراضي قديمة: نثر السماد البلدي 20 إلى 30 م3 للفدان (خاصة بعد قمح)، حرثتان متعامدتان، تزحيف، وتخطيط بمعدل 9 إلى 10 خطوط في القصبتين أي 70 إلى 80 سم بين الخطوط، ويفضل التخطيط شرق-غرب. طول الخط نحو 7 أمتار وكل حوال 7 إلى 10 خطوط. أراضي جيرية تروى غمرا: سماد عضوي 30 م3 للفدان والزراعة على الريشة البحرية. أراضي رملية: حرثة واحدة و30 إلى 40 م3 سماد بلدي مع تسوية خفيفة لضبط الزراعة بالميكنة.",
+    "en": "Old lands: spread 20-30 m3 manure per feddan (especially after wheat), two perpendicular ploughings, levelling, then ridges at 9-10 per two qasabas, i.e. 70-80 cm apart, preferably east-west. Ridges about 7 m long, each hawwal taking 7-10 ridges. Calcareous flood-irrigated new lands: 30 m3 organic manure and sowing on the northern shoulder. Sandy lands: one ploughing and 30-40 m3 manure with light levelling so machine sowing is accurate.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "الزراعة ومعدل التقاوي · Sowing and seed rate",
+    "h_en": "Sowing and seed rate",
+    "ar": "معدل التقاوي 10 كجم للفدان للهجن الفردية و12 كجم للثلاثية، حبتان في الجورة، ويقل إلى 8 و10 كجم في الزراعة الآلية. زراعة يدوية: الجور 20 إلى 25 سم على الريشة العمالة في الثلث السفلي من الخط، عمق 3 إلى 5 سم، ثم رية على البارد. زراعة آلية: 75 إلى 80 سم بين الخطوط و20 سم بين الجور، حبة واحدة، ولا خف. تنقيط: 5 نباتات في المتر المربع.",
+    "en": "Seed rate is 10 kg per feddan for single-cross and 12 kg for three-way, two grains per hill, falling to 8 and 10 kg with machine sowing. Hand sowing: hills 20-25 cm apart on the working shoulder in the lower third of the ridge, 3-5 cm deep, then a cool irrigation. Machine sowing: 75-80 cm rows, 20 cm hills, one grain, no thinning. Drip: 5 plants per square metre.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "العزيق والخف · Hoeing and thinning",
+    "h_en": "Hoeing and thinning",
+    "ar": "عزيق مرتين في الأراضي القديمة: الأولى (خربشة) قبل رية المحاياة أي بعد 18 إلى 21 يوما، والثانية (خرط) قبل الرية الثانية لتصبح النباتات في وسط الخط. في الأراضي الجديدة: الأولى بعد 15 يوما والثانية بعد أسبوعين. الخف بعد العزقة الأولى مرة واحدة بترك نبات واحد في الجورة قبل رية المحاياة مباشرة، ويُترك نباتان في الجورة المجاورة عند غياب بعض الجور. لا خف في الزراعة الآلية.",
+    "en": "Two hoeings in old lands: the first (kharbasha) before the first irrigation, about 18-21 days after sowing, the second (khart) before the second irrigation so plants end up mid-ridge. New lands: first at 15 days, second two weeks later. Thin once after the first hoeing, leaving one plant per hill just before the first irrigation; where hills failed, leave two plants in the neighbouring hill. No thinning with machine sowing.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "التسميد في الأراضي القديمة · Fertilisation, old lands",
+    "h_en": "Fertilisation, old lands",
+    "ar": "فوسفات: 200 كجم سوبر فوسفات كالسيوم 15.5% للفدان قبل الحرث أو أثناء الخدمة. بوتاسيوم: 50 كجم سلفات بوتاسيوم 48% للفدان قبل الحرث أو عند رية المحاياة. نيتروجين: 260 كجم يوريا أو 360 كجم نترات للفدان تكبيشا أسفل النباتات، على دفعتين (قبل رية المحاياة وقبل الرية الثانية) عند الزراعة بعد محصول بقولي، أو على ثلاث دفعات متساوية بعد قمح: جرعة تنشيطية عند الزراعة ثم قبل رية المحاياة ثم قبل الرية الثانية. لا يضاف سماد آزوتي في التزهير وما بعده.",
+    "en": "Phosphorus: 200 kg calcium superphosphate 15.5% per feddan before ploughing or during land preparation. Potassium: 50 kg potassium sulphate 48% per feddan before ploughing or at the first irrigation. Nitrogen: 260 kg urea or 360 kg nitrate per feddan, banded below the plants, in two splits (before the first and second irrigations) after a legume, or in three equal splits after wheat: a starter dose at sowing, one before the first irrigation, one before the second. No nitrogen at or after flowering.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "التسميد في الأراضي الجديدة · Fertilisation, new lands",
+    "h_en": "Fertilisation, new lands",
+    "ar": "فوسفات: 200 كجم سوبر فوسفات كالسيوم 15.5% أو 100 كجم سوبر فوسفات ثلاثي 37.5% للفدان عند إعداد الأرض، ويمكن إضافة الباقي في صورة حامض فوسفوريك مع مياه الري. بوتاسيوم: 50 كجم سلفات بوتاسيوم 48 إلى 50%. نيتروجين بالحقن: 360 إلى 450 كجم نترات نشادر 33.5% للفدان، مع جرعة تنشيطية عند الزراعة يفضل أن تكون سلفات نشادر 20.5%.",
+    "en": "Phosphorus: 200 kg calcium superphosphate 15.5% or 100 kg triple superphosphate 37.5% per feddan at land preparation, with the remainder possibly applied as phosphoric acid through the irrigation water. Potassium: 50 kg potassium sulphate 48-50%. Nitrogen by injection: 360-450 kg ammonium nitrate 33.5% per feddan, with a starter dose at sowing, preferably ammonium sulphate 20.5%.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "العناصر الصغرى والكمبوست · Micronutrients and compost",
+    "h_en": "Micronutrients and compost",
+    "ar": "لوحظت استجابة الذرة للعناصر الصغرى في الأراضي الجيرية والرملية خاصة الحديد والزنك والمنجنيز، رشا مرتين: عند عمر 3 أسابيع وبعدها بنحو 20 يوما، بمعدل 100 جرام من كل عنصر أو 500 جرام من مخلوط العناصر في كل مرة. في الأراضي حديثة الاستصلاح يضاف الكمبوست 5 إلى 10 م3 للفدان أو حامض الهيوميك 2 كجم للفدان يكرر مرتين إلى ثلاث أثناء النمو.",
+    "en": "Maize responds to micronutrients on calcareous and sandy soils, especially iron, zinc and manganese, sprayed twice: at 3 weeks old and about 20 days later, at 100 g of each element or 500 g of a micronutrient mixture per spray. On newly reclaimed land add 5-10 m3 compost per feddan or 2 kg humic acid per feddan, repeated two or three times during growth.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "أراضي قديمة: الرية الأولى (المحاياة) بعد نحو ثلاثة أسابيع من الزراعة أي بعد العزقة الأولى والخف، ثم الري كل 10 إلى 12 يوما حسب التربة والجو، ويوقف قبل الحصاد بنحو أسبوعين إلى ثلاثة لمساعدة الكيزان على الجفاف وتجنب الرقاد. الري بالحوال طوال الموسم، ويمكن الري التبادلي (خط يروى وخط يترك) من الرية الثانية. الإسراف في الري أو التعطيش كلاهما يضر: الإسراف يسبب اصفرارا واختناق الجذور وغسيل الأسمدة، والتعطيش وقت تكوين الحريرة يمنع تكوين الحبوب. أراضي جديدة: تنقيط أو رش كل 1 إلى 3 أيام، وغمر كل 7 إلى 12 يوما في الأراضي الجيرية.",
+    "en": "Old lands: first irrigation after about three weeks, right after the first hoeing and thinning, then every 10-12 days depending on soil and weather, stopping 2-3 weeks before harvest so cobs dry and lodging is avoided. Irrigation runs in hawwals all season, with alternate-row irrigation possible from the second irrigation. Both over- and under-irrigation hurt: excess yellows plants, suffocates roots and leaches fertiliser; drought at silking stops grain set. New lands: drip or sprinkler every 1-3 days, flood every 7-12 days on calcareous soils.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "الحصاد · Harvest",
+    "h_en": "Harvest",
+    "ar": "الحصاد بعد 100 إلى 110 أيام من الزراعة لجميع الأصناف الموصى بها، وأهم علامة للنضج جفاف أغلفة الكيزان جفافا طبيعيا. يمكن الاستفادة من عيدان الذرة الخضراء بعد الحصاد لعمل السيلاج بدون كوز، وينتج الفدان نحو 10 إلى 15 طنا من العلف الأخضر.",
+    "en": "Harvest 100-110 days after sowing for all recommended varieties; the main maturity sign is the husks drying naturally. Green stalks left after harvest can be ensiled without cobs, giving about 10-15 tonnes of green fodder per feddan.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "أمراض الذرة · Maize diseases",
+    "h_en": "Maize diseases",
+    "ar": "عفن الجذور وموت البادرات: تسوية جيدة لمهد البذرة، تقاوي معتمدة حديثة، ومعاملة التقاوي بمطهر فطري حسب التوصيات المعتمدة. الذبول المتأخر (الشلل): تبدأ الأعراض بعد التزهير بنحو 35 يوما في صورة خطوط طولية باهتة على السلاميات السفلى ثم جفاف تدريجي من أسفل لأعلى؛ الوقاية: الزراعة المبكرة في مايو، زراعة الهجن المقاومة وترك الأصناف البلدية، الاعتدال في الري، ومقاومة الثاقبات وتجنب تجريح النباتات. التفحم العادي: جمع الأورام قبل انفجارها وحرقها في أكياس وعدم تغذية المواشي عليها. البياض الزغبي: مرض حديث في مصر ينتشر في الوجه البحري في الزراعات المتأخرة؛ الوقاية زراعة الهجن المقاومة وتجنب الأصناف البلدية.",
+    "en": "Root rot and seedling blight: a well-levelled seedbed, fresh certified seed, and seed treatment with a recommended fungicide per the approved recommendations. Late wilt (Shalal): symptoms start about 35 days after flowering as faint lengthwise stripes on the lower internodes, then progressive drying from the bottom up; prevention is early May sowing, resistant hybrids instead of local varieties, moderate irrigation, borer control and avoiding plant wounds. Common smut: collect the galls before they burst, bag and burn them, and do not feed them to livestock. Downy mildew: a recently found disease in Egypt, spreading in the northern Delta in late plantings; prevention is resistant hybrids and no local varieties.",
+    "source": "arc-maize-2023"
+   },
+   {
+    "h_ar": "الثاقبات والحشرات · Borers and insects",
+    "h_en": "Borers and insects",
+    "ar": "ثاقبات الذرة: دودة القصب الكبيرة، دودة الذرة الأوروبية، ودودة القصب الصغيرة التي فقدت أهميتها على الذرة. الوقاية المتكاملة: التخلص من أحطاب الذرة قبل مارس لقتل العذارى، جمع المخلفات وتحويلها إلى كمبوست أو حرقها، الزراعة من منتصف مايو إلى منتصف يونيو (إصابة أقل جدا)، وإزالة النباتات المصابة عند الخف. دودة الحشد الخريفية: تصيب نحو مائة عائل وقد تفقد المحصول 50% وأكثر عند الإصابة الشديدة، والاكتشاف المبكر مع الري والتسميد الجيدين يعوض ضرر الأوراق. المكافحة الميكانيكية: التبكير في الزراعة وتجنب الصيف الحار، ترك مسافات بين الخطوط، فحص الحقول مرتين أسبوعيا، جمع اليرقات باليد، والمصائد الفيرمونية للتنبؤ بشدة الإصابة. المن: يبدأ العلاج عند 10 إلى 15 حشرة غير مجنحة لكل 10 نباتات قبل ظهور النورات. العنكبوت الأحمر: يشتد في الحقول المجاورة للطرق الترابية. المنتجات والمعدلات في النشرة لم تُنقل لأن التسجيل المصري لم يُتحقق منه بعد.",
+    "en": "Maize borers: the large stem borer, the European corn borer, and the small stem borer, which has lost importance on maize. Integrated prevention: clear maize stubble before March to kill overwintering pupae, collect residues for compost or burn them, sow mid-May to mid-June (very low attack), and remove infested plants at thinning. Fall armyworm: attacks about a hundred hosts and can cost 50% or more of the crop under heavy infestation; early detection with good irrigation and fertilisation lets the plant compensate for leaf loss. Mechanical control: sow early and avoid hot summer months, keep row spacing wide, scout fields twice a week, hand-pick larvae, and use pheromone traps to forecast severity. Aphids: treat at 10-15 wingless aphids per 10 plants before tasselling. Red spider mite: worst in fields next to dirt roads. Products and rates in the bulletin are not reproduced because Egyptian registration has not been verified.",
+    "source": "arc-maize-2023"
+   }
+  ]
  },
  {
   "id": "olive",
@@ -394,10 +503,89 @@
   },
   "ecocrop_id": 1971,
   "sources": [
-   "fao-ecocrop-1971"
+   "fao-ecocrop-1971",
+   "arc-potato-2019"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt - العروة الصيفية",
+    "ar": "المساحات المبكرة في ديسمبر، ومعظم المساحات من يناير إلى منتصف فبراير، ويُنصح بالتبكير خاصة لإنتاج التقاوي. التأخير إلى أواخر فبراير ومارس يؤخر الحصاد إلى أواخر يونيو مع ارتفاع الحرارة وزيادة الإصابة بدودة درنات البطاطس والأمراض الفيروسية ولفحة الشمس وضعف القدرة التخزينية. العروة تمثل نحو 35% من المساحة السنوية وهي مصدر التقاوي للعروتين الأخريين.",
+    "en": "Early areas in December, most of the area from January to mid-February, with early sowing advised especially for seed production. Delaying to late February and March pushes harvest to late June, into heat, with more potato tuber moth, virus disease, sunscald and poor storability. The season is about 35% of the annual area and supplies seed for the other two seasons.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "country": "مصر / Egypt - العروة النيلية (الشتوية)",
+    "ar": "من منتصف أغسطس إلى نهاية أكتوبر، وأفضل ميعاد منتصف أكتوبر. تمثل نحو 55% من المساحة وتُزرع بتقاوي محلية محجوزة من العروة الصيفية السابقة بعد تخزينها في ثلاجات أو نواﻻت.",
+    "en": "Mid-August to the end of October, best in mid-October. About 55% of the area, planted with locally held seed from the previous summer season after cold or ventilated storage.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "country": "مصر / Egypt - العروة المحيرية",
+    "ar": "من منتصف أكتوبر إلى منتصف نوفمبر في محافظات التصدير مثل البحيرة والنوبارية والإسماعيلية والشرقية، بنحو 10% من المساحة، لإطالة موسم التصدير. لتفادي الصقيع: ريّ متقارب في فترة الخطر، ورش مركبات الأحماض الأمينية، وتغذية متوازنة بالعناصر الكبرى والصغرى.",
+    "en": "Mid-October to mid-November in export governorates such as Beheira, Nubaria, Ismailia and Sharqia, about 10% of the area, to extend the export season. Against frost: closer irrigation in the risk period, amino acid sprays, and balanced macro and micronutrition.",
+    "source": "arc-potato-2019"
+   }
+  ],
+  "aliases": [
+   "بطاطس",
+   "potato"
+  ],
+  "scope": {
+   "ar": "مصر: العروات الثلاث (صيفية ونيلية ومحيرية)، حسب نشرة الإرشاد الزراعي رقم 1376 لسنة 2019.",
+   "en": "Egypt: the three seasons (summer, Nile and hairi), per extension bulletin 1376 of 2019."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف حسب مدة النضج · Varieties by maturity",
+    "h_en": "Varieties by maturity",
+    "ar": "مبكرة 100 إلى 105 أيام: أكسنت، يارالا، ليسيتا. نصف مبكرة 105 إلى 110: أياكس، أرندا، أسكورت، جراتا، مارفونا، موناليزا، أسبونتا، سانتي. متوسطة 110 إلى 115: أجريا، سيكلون، دراجا، كنبك، هريمس، ليدي روزيتا، نيقوال، بيكاسو، ساتورنا. متوسطة متأخرة 115 إلى 120: ديامونت، كاردينال، ديزيريه، أسالني، أفوندال، أسنا، مارادونا، بروفنتو. متأخرة نحو 120: ألفا، بركة، كارا، فاموزا، مونديال.",
+    "en": "Early, 100-105 days: Accent, Yarala, Liseta. Mid-early, 105-110: Ajax, Arinda, Escort, Greta, Marfona, Monalisa, Spunta, Sante. Medium, 110-115: Agria, Cyclone, Draga, Kennebec, Hermes, Lady Rosetta, Nicola, Picasso, Saturna. Mid-late, 115-120: Diamond, Cardinal, Desiree, Asalni, Avondal, Asna, Maradona, Provento. Late, about 120: Alpha, Baraka, Cara, Famosa, Mondial.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "الأصناف حسب الغرض · Varieties by use",
+    "h_en": "Varieties by use",
+    "ar": "تصديرية: ديامونت، أسبونتا، كارا، مناليزا، سانتي، ليدي كرستال، وتُصدَّر تامة النضج أو مريشة مع التعبئة في بيت موس مبلل. تصنيعية: ديامونت، ليدي روزيتا، كاردينال، الكروز، هريمس، ديزيريه، أجريا، سانتانا، وتتميز بمادة جافة عالية؛ بعضها للأصابع المحمرة مثل ديامونت وكاردينال وبعضها للشيبسي مثل ليدي روزيتا وهريمس. للاستهلاك المحلي: ديامونت، أسبونتا، دراجا، ألفا، أسالني، برن، فالور، أكسنت، بيكاسو.",
+    "en": "Export: Diamond, Spunta, Cara, Monalisa, Sante, Lady Crystal, shipped mature or immature (maresh) packed in moistened peat. Processing: Diamond, Lady Rosetta, Cardinal, Elcross, Hermes, Desiree, Agria, Santana, with high dry matter; some suit red-skin table potatoes such as Diamond and Cardinal and some suit crisps such as Lady Rosetta and Hermes. Local market: Diamond, Spunta, Draga, Alpha, Asalni, Burn, Valor, Accent, Picasso.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "الجو الملائم · Climate",
+    "h_en": "Climate",
+    "ar": "البطاطس محصول جو بارد. الشهران الأولان يحتاجان جوا دافئا نسبيا 20 إلى 25 م ونهارا طويلا لتكوين مجموع خضري وجذري مناسب، ثم يلي ذلك جو يميل للبرودة 15 إلى 18 م ونهار قصير أثناء تكوين الدرنات ونموها، لأن قصر النهار وانخفاض الحرارة يسرعان صب الدرنات ويزيدان المحصول الكلي.",
+    "en": "Potato is a cool-season crop. The first two months need fairly warm weather, 20-25 C, and long days to build a good shoot and root system; then cooler weather, 15-18 C, and short days while tubers form and bulk, since short days and lower temperature speed tuber set and raise total yield.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "كمية التقاوي · Seed rate",
+    "h_en": "Seed rate",
+    "ar": "الفدان يحتاج نحو 750 إلى 800 كجم لزراعة العروة الصيفية كاملة، ونحو 1250 إلى 1750 كجم للعروتين النيلية أو المحيرية. يُفضل تقاوي أقطار 35 إلى 55 مم لتقليل الكمية المطلوبة. التقاوي المستوردة أغلبها من هولندا وبريطانيا وأيرلندا الجنوبية وفرنسا وألمانيا، وتخضع لفحص الحجر الزراعي وشهادات صحية ببلد المنشأ.",
+    "en": "A feddan needs about 750-800 kg for a full summer season and about 1250-1750 kg for the Nile or hairi seasons. Seed tubers of 35-55 mm are preferred to cut the quantity needed. Imported seed comes mostly from the Netherlands, Britain, Southern Ireland, France and Germany, under quarantine inspection and phytosanitary certificates from the country of origin.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "طرق الزراعة · Planting methods",
+    "h_en": "Planting methods",
+    "ar": "اليدوي: توضع التقاوي خلف المحراث في باطن الخط على أبعاد 20 إلى 30 سم ثم الرديم عقب الزراعة للحفاظ على رطوبة التربة. الآلي: شوتلر أو آلة ذات خطين تناسب جرارا 50 إلى 60 حصانا وتصل كفاءتها إلى 5 أو 6 خطوط، وهي توفر تقاوي وتقلل تكاليف العمالة.",
+    "en": "Manual: seed is placed behind the plough in the furrow bottom, 20-30 cm apart, then covered straight away to hold soil moisture. Mechanical: a planter with two rows suits a 50-60 hp tractor and covers 5-6 rows, saving seed and labour.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "التسميد في أراضي الوادي · Fertilisation, Valley lands",
+    "h_en": "Fertilisation, Valley lands",
+    "ar": "النيتروجين: 120 إلى 150 وحدة آزوت للتصدير أو إنتاج التقاوي، وتزيد إلى 150 إلى 180 وحدة للاستهلاك المحلي أو التصنيع، على ثلاث دفعات: جزء عند تجهيز الأرض وجزء عند الزراعة في صورة سلفات نشادر 20.6% نحو 40 وحدة أي 200 كجم، ثم بعد اكتمال الإنبات (40 إلى 45 يوما) نترات نشادر 33.5% بنحو 40 إلى 50 وحدة أي 119 إلى 149 كجم، ثم بعد ثلاثة أسابيع 70 إلى 80 وحدة أي 209 إلى 239 كجم. ويسبق ذلك السماد العضوي والفوسفاتي والمغنسيوم والكبريت عند إعداد الأرض.",
+    "en": "Nitrogen: 120-150 units per feddan for export or seed crops, rising to 150-180 units for local market or processing, in three splits: part at land preparation and part at planting as ammonium sulphate 20.6%, about 40 units or 200 kg, then after full emergence (40-45 days) ammonium nitrate 33.5% at about 40-50 units or 119-149 kg, then three weeks later 70-80 units or 209-239 kg. Organic manure, phosphate, magnesium and sulphur go on at land preparation.",
+    "source": "arc-potato-2019"
+   },
+   {
+    "h_ar": "علامات النضج والحصاد · Maturity and harvest",
+    "h_en": "Maturity and harvest",
+    "ar": "علامات النضج: اصفرار المجموع الخضري اصفرارا طبيعيا وليس مرضيا، اكتمال تكوين القشرة والتصاقها باللحم، وصول الدرنات إلى أقصى حجم، وسهولة انفصال الدرنة عن النبات الأم. الحصاد بعد 100 إلى 120 يوما للأصناف المستوردة، ويوقف الري قبل الحصاد بنحو 5 أيام، ويُجرى الحصاد في الصباح الباكر، وتُترك الدرنات ساعتين إلى ثلاث في مكان مظلل قبل النقل. للتصدير المبكر يمكن الحصاد قبل تمام النضج مع تجنب تعريض الدرنات للشمس.",
+    "en": "Maturity signs: natural yellowing of the foliage, not disease yellowing; skin fully formed and clinging to the flesh; tubers at maximum size; and tubers separating easily from the mother plant. Harvest at 100-120 days for imported varieties; stop irrigation about 5 days before; harvest early in the morning and leave tubers two to three hours in shade before moving them. For early export, harvest before full maturity but keep tubers out of the sun.",
+    "source": "arc-potato-2019"
+   }
+  ]
  },
  {
   "id": "rice",
@@ -500,10 +688,84 @@
   },
   "ecocrop_id": 720,
   "sources": [
-   "fao-ecocrop-720"
+   "fao-ecocrop-720",
+   "arc-citrus-2019"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [],
+  "aliases": [
+   "موالح",
+   "citrus",
+   "برتقال",
+   "يوسفي",
+   "ليمون",
+   "جريب فروت",
+   "mandarin",
+   "lemon",
+   "grapefruit"
+  ],
+  "scope": {
+   "ar": "مصر: إنشاء وإدارة مزارع الموالح حسب نشرة الإرشاد الزراعي 2019. النشرة تغطي الموالح كلها (برتقال ويوسفي وليمون وجريب فروت)، وسجل البرتقال هنا يمثلها.",
+   "en": "Egypt: citrus orchard establishment and management per the 2019 extension bulletin. The bulletin covers citrus as a whole (orange, mandarin, lemon, grapefruit); the orange record carries it."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف ومناطق التركيز · Varieties and regions",
+    "h_en": "Varieties and regions",
+    "ar": "الوجه البحري: البرتقال أبو سرة، البرتقال الصيفي، اليوسفي البلدي، الليمون المالح، البرتقال البلدي البذري، البرتقال السكري. مصر الوسطى: اليوسفي البلدي، الليمون المالح، البرتقال البلدي البذري، الجريب فروت. مصر العليا: نفس الأصناف الأربعة. إحصاء 2017: الموالح 444 ألف فدان (29.5% من مساحة الفاكهة) تنتج نحو 4.5 مليون طن، منها 1.6 مليون طن صادرات تمثل 80% من صادرات الفاكهة الطازجة. البرتقال أبو سرة 153 ألف فدان، الفلنسيا 120 ألفا، اليوسفي 100 ألف، الليمون المالح 35 ألفا. التركيز: النوبارية ثم البحيرة فالشرقية والإسماعيلية والقليوبية والمنوفية.",
+    "en": "Lower Egypt: Abu Sorra orange, summer orange, baladi mandarin, sour lemon, baladi seeded orange, sugary orange. Middle Egypt: baladi mandarin, sour lemon, baladi seeded orange, grapefruit. Upper Egypt: the same four. In 2017 citrus covered 444,000 feddans (29.5% of fruit area) producing about 4.5 million tonnes, of which 1.6 million tonnes exported, 80% of fresh fruit exports. Abu Sorra orange 153,000 feddans, Valencia 120,000, mandarin 100,000, sour lemon 35,000. Concentration: Nubaria first, then Beheira, Sharqia, Ismailia, Qalyubia and Menoufia.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "مواصفات الشتلات · Seedling standards",
+    "h_en": "Seedling standards",
+    "ar": "مطابقة الطعم للصنف، تطعيم على أصل مناسب للمنطقة والصنف، منطقة التطعيم على ارتفاع 25 إلى 30 سم من سطح التربة، ارتفاع الشتلة لا يقل عن 90 إلى 100 سم، خلو وسط الزراعة من التربة الزراعية لمنع انتقال النيماتودا، خلو الشتلات من الإصابات الفيروسية وشبه الفيروسية، عدم خروج أكثر من نمو واحد من عين الطعم، مجموع جذري قوي، وعمر الشتلة في المشتل من سنتين إلى سنتين ونصف حتى لا يلتف الجذر داخل الكيس.",
+    "en": "True to the variety, grafted on a rootstock suited to the area and variety, graft union 25-30 cm above soil level, seedling at least 90-100 cm tall, growing medium free of field soil to keep out nematodes, free of virus and virus-like infection, no more than one shoot from the bud, a strong root system, and a nursery age of two to two and a half years so roots have not coiled in the bag.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "إنشاء المزرعة · Orchard establishment",
+    "h_en": "Orchard establishment",
+    "ar": "زراعة في جور: أبعاد لا تقل عن 80×80×80 سم، ويخلط ناتج الحفر السطحي جيدا بنحو 4 إلى 5 مقاطف سماد عضوي جاف متحلل مع 1.5 كجم سوبر فوسفات و500 جم سلفات نشادر و250 جم سلفات بوتاسيوم و750 جم كبريت زراعي، ويُستبعد ناتج الحفر العميق (الطبقة تحت السطحية) لاحتوائه على أملاح عالية ويُستخدم في إقامة البتون. زراعة في خنادق: عمق وعرض 1 متر، ويفضل اتجاه الخطوط شمال-جنوب، ويضاف للفدان 10 إلى 15 م3 كمبوست نباتي و300 كجم سوبر فوسفات و100 كجم سلفات نشادر و50 كجم سلفات بوتاسيوم و100 كجم كبريت زراعي، ثم مصاطب بارتفاع 40 إلى 50 سم وري 7 إلى 8 ساعات يوميا لمدة أسبوع.",
+    "en": "Pit planting: pits at least 80x80x80 cm; the topsoil from the pit is mixed with about 4-5 baskets of dry rotted manure, 1.5 kg superphosphate, 500 g ammonium sulphate, 250 g potassium sulphate and 750 g agricultural sulphur; the subsoil is kept out of the pit because it is salty and is used to build the basins. Trench planting: 1 m deep and wide, rows preferably north-south, with 10-15 m3 plant compost, 300 kg superphosphate, 100 kg ammonium sulphate, 50 kg potassium sulphate and 100 kg sulphur per feddan, then beds 40-50 cm high and irrigation for 7-8 hours a day for a week.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "التربة ومياه الري · Soil and water",
+    "h_en": "Soil and water",
+    "ar": "القوام من رملي إلى طيني خفيف، صرف وتهوية جيدان، بلا طبقات صماء، ومستوى الماء الأرضي بين 120 و150 سم. الحدود المثلى: بورون لا يزيد عن 5 جزء في المليون، كلوريد لا يزيد عن 200 جزء في المليون، كربونات كالسيوم 10 إلى 12%، كربونات وبيكربونات 300 إلى 400 جزء في المليون، صوديوم لا يزيد عن 40% من مجموع القواعد الذائبة. حموضة التربة المناسبة 6.5 إلى 7.5 بينما أراضي مصر 8.3 إلى 8.5، ويُعالج ذلك بالجبس الزراعي الناعم 3 إلى 5 أطنان للفدان في دفعة واحدة (ودفعتين إذا زادت الكمية) مع حرث تحت التربة بعمق 60 سم وتكسير الطبقات الصماء ثم الغمر عدة مرات.",
+    "en": "Texture from sandy to light clay, well drained and aerated, no hardpan, water table at 120-150 cm. Optimum limits: boron no more than 5 ppm, chloride no more than 200 ppm, calcium carbonate 10-12%, carbonates and bicarbonates 300-400 ppm, sodium no more than 40% of soluble bases. Suitable soil pH is 6.5-7.5 while Egyptian soils run 8.3-8.5, corrected with fine agricultural gypsum at 3-5 tonnes per feddan in one dose (two if more) with subsoiling to 60 cm, breaking any hardpan, then repeated flooding.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "أعراض نقص العناصر · Nutrient deficiency symptoms",
+    "h_en": "Nutrient deficiency symptoms",
+    "ar": "الحديد: اصفرار عام على الأوراق الحديثة مع بقاء العروق الوسطى خضراء، والنقص الشديد يصغر الأوراق ويصفرها بالكامل عدا العروق؛ لا تظهر على الأوراق البالغة لأن الحديد غير متحرك. الزنك: بقع صفراء بين العروق على خلفية خضراء في الأوراق الحديثة (تبرقش)، مع قصر السلاميات وصغر الأوراق وتزاحم النموات الحديثة بشكل يشبه بتلات الوردة. المنجنيز: يشبه الزنك في التبرقش خاصة قرب النموات الطرفية، في صورة بقع صفراء منتشرة على الورقة. الماغنسيوم: بقع صفراء بين العروق الرئيسية وعلى جانبي العرق الوسطى مع شحوب حواف الورقة.",
+    "en": "Iron: general yellowing of young leaves while the midribs stay green; severe shortage makes leaves small and fully yellow apart from the midribs. It does not show on mature leaves because iron is immobile. Zinc: yellow patches between the veins on a green background in young leaves (mottling), with short internodes, small leaves and rosette-like bunched growth. Manganese: similar mottling to zinc, especially near shoot tips, as scattered yellow spots across the leaf. Magnesium: yellow patches between the main veins and on both sides of the midrib, with pale leaf margins.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "العيوب الفسيولوجية · Physiological disorders",
+    "h_en": "Physiological disorders",
+    "ar": "تشقق الثمار: نتيجة عدم انتظام الري (عطش شديد ثم ري)، وتفقد الثمار المتشققة قيمتها التسويقية؛ يُنظم الري ويهتم بالتسميد البوتاسي لأنه يزيد سمك القشرة، ويزيد التشقق مع خلل التوازن الغذائي ونقص الكالسيوم. التبحير: تشققات في طبقة الألبيدو تقابلها منطقة ضعيفة في القشرة فتنشق الثمار بأي ضغط، وهي صفة وراثية تتأثر بالبيئة ويقللها رش الكالسيوم (1% عند تمام العقد ثم 1.5% في منتصف يوليو وأول سبتمبر) أو الجبرلين (25 جزءا في المليون آخر مايو ثم 50 في منتصف يوليو) مع التسميد البوتاسي.",
+    "en": "Fruit splitting: caused by irregular irrigation (severe drought then irrigation); split fruit lose market value. Regular irrigation and attention to potassium help because it thickens the peel, and splitting increases with nutritional imbalance and calcium shortage. Creasing (tabheer): cracks in the albedo opposite a weak spot in the peel, so fruit splits under any pressure; it is a genetic trait affected by environment and is reduced by calcium sprays (1% at full set, then 1.5% in mid-July and early September) or gibberellin (25 ppm in late May, then 50 ppm in mid-July) with potassium fertilisation.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "التقليم · Pruning",
+    "h_en": "Pruning",
+    "ar": "يُجرى التقليم عقب جمع المحصول مباشرة، ويفضل الإنهاء قبل بداية التزهير، بما يتناسب مع مسافات الزراعة وارتفاع الأشجار. في البرتقال الصيفي يمكن التقليم من منتصف يونيو إلى منتصف يوليو بعد جمع المحصول.",
+    "en": "Pruning follows harvest directly, preferably finishing before flowering starts, matched to planting distances and tree height. Summer orange can be pruned from mid-June to mid-July after harvest.",
+    "source": "arc-citrus-2019"
+   },
+   {
+    "h_ar": "الري والتسميد · Irrigation and fertilisation",
+    "h_en": "Irrigation and fertilisation",
+    "ar": "الري بالغمر إما بالحلقات حول الشجرة أو بنظام البواكي بعرض 1 إلى 1.5 متر حسب حجم الشجرة، ويمكن عمل خطوط في الباكية البطالة لتوفير المياه. تتوقف مواعيد الري على الظروف الجوية ونوع التربة؛ في مرحلة نمو الثمار يحتاج الري على فترات منتظمة لأن عدم انتظامه يسبب التشقق، وفي مرحلة النضج تطول الفترة بين الريات إلى 15 أو 20 يوما. يُراعى تحليل الأوراق لتقييم برنامج التسميد وتعديله حسب حالة الأشجار والتربة.",
+    "en": "Flood irrigation is either by rings around the tree or by basins (bawaki) 1-1.5 m wide depending on tree size, with furrows in the empty basin possible to save water. Irrigation timing depends on weather and soil; during fruit growth trees need regular intervals because irregular watering causes splitting, and during ripening the interval stretches to 15-20 days. Leaf analysis is used to check and adjust the fertilisation programme to tree and soil condition.",
+    "source": "arc-citrus-2019"
+   }
+  ]
  },
  {
   "id": "cucumber",
@@ -553,10 +815,123 @@
   },
   "ecocrop_id": 817,
   "sources": [
-   "fao-ecocrop-817"
+   "fao-ecocrop-817",
+   "arc-cucumber-2019"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt - عروة صيفية مبكرة",
+    "ar": "منتصف فبراير، ويفضل الزراعة بالشتلات لتجنب انخفاض الحرارة. المشاكل: فيروسات موزايك الخيار والزوكيني الأصفر (تُقاوم بمقاومة المن الناقل) والبياض الزغبي (يُقاوم بالرش بمركبات النحاس).",
+    "en": "Mid-February, preferably transplanted to avoid low temperatures. Problems: cucumber mosaic and yellow zucchini viruses (controlled by controlling the vector aphids) and downy mildew (copper sprays).",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "country": "مصر / Egypt - عروة صيفية",
+    "ar": "من منتصف مارس إلى أول أبريل. المشاكل: فيروسات في البداية، ثم فيروس تقزم واعتلال النباتات في مايو ويونيو ويوليو (يُقاوم بمقاومة الذبابة البيضاء)، والبياض الدقيقي والأكاروس (الكبريت الميكروني)، ونقص الأزهار المؤنثة.",
+    "en": "Mid-March to early April. Problems: viruses early on, then the stunt and decline virus in May, June and July (controlled by controlling whitefly), powdery mildew and mites (micronised sulphur), and too few female flowers.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "country": "مصر / Egypt - عروة صيفية متأخرة",
+    "ar": "منتصف مايو إلى يونيو، وتُزرع محملة على الذرة البلدي أو داخل الصوب الشبكية. المشاكل: فيروس التقزم والاعتلال والذبابة البيضاء والبياض الدقيقي والأكاروس.",
+    "en": "Mid-May to June, grown intercropped on local maize or inside net houses. Problems: the stunt and decline virus, whitefly, powdery mildew and mites.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "country": "مصر / Egypt - عروة نيلية",
+    "ar": "يوليو وأغسطس. المشاكل: فيروس تقزم واعتلال الفرعيات، البياض الدقيقي والأكاروس، وانخفاض عدد الأزهار المؤنثة.",
+    "en": "July and August. Problems: branch stunt and decline virus, powdery mildew and mites, and fewer female flowers.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "country": "مصر / Egypt - عروة خريفية",
+    "ar": "سبتمبر، ويفضل الزراعة بالشتلات.",
+    "en": "September, preferably transplanted.",
+    "source": "arc-cucumber-2019"
+   }
+  ],
+  "aliases": [
+   "خيار",
+   "cucumber",
+   "khiar"
+  ],
+  "scope": {
+   "ar": "مصر: الزراعات المكشوفة والمحمية، حسب نشرة الإرشاد الزراعي رقم 1381 لسنة 2019.",
+   "en": "Egypt: open field and protected cultivation, per extension bulletin 1381 of 2019."
+  },
+  "details": [
+   {
+    "h_ar": "الاحتياجات البيئية · Environmental needs",
+    "h_en": "Environmental needs",
+    "ar": "الحرارة: المدى المثالي للإنبات 25 إلى 30 م ولا يحدث إنبات تحت 11 م، ولذلك يوصى بالشتلات في العروات الباردة. أفضل نمو عند 28 م نهارا و17 م ليلا. الحرارة المنخفضة تؤخر الإنبات والحصاد وتضعف حبوب اللقاح وتشوه الثمار، والمرتفعة تعجل الحصاد لكنها تقلل المحصول بموت حبوب اللقاح وزيادة الأزهار المذكرة. التربة: رملية خالية من الأملاح، ويتحمل الخيار ملوحة ماء الري حتى 1280 جزء في المليون. الرطوبة النسبية: الأمثل 85% نهارا و70% ليلا، والرطوبة المرتفعة تزيد البياض الزغبي.",
+    "en": "Temperature: germination optimum 25-30 C, with no germination below 11 C, so transplants are advised in cool seasons. Best growth at 28 C by day and 17 C at night. Low temperature delays germination and harvest, weakens pollen and deforms fruit; high temperature brings harvest forward but cuts yield through pollen death and more male flowers. Soil: sandy and salt-free; cucumber tolerates irrigation water up to 1280 ppm salinity. Humidity: 85% by day and 70% at night is best; high humidity increases downy mildew.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "كمية التقاوي · Seed quantity",
+    "h_en": "Seed quantity",
+    "ar": "الفدان يحتاج 250 إلى 400 جرام في حالة الشتلات وتزيد إلى 600 جرام في الزراعة المباشرة بالبذور، ويحتاج نحو 10 آلاف نبات. الصوبة 540 م2 تحتاج 40 إلى 50 جراما.",
+    "en": "A feddan needs 250-400 g as transplants, rising to 600 g with direct seeding, and about 10,000 plants. A 540 m2 greenhouse needs 40-50 g.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "إعداد الأرض والزراعة على السلك · Land preparation and trellising",
+    "h_en": "Land preparation and trellising",
+    "ar": "تُقام مصاطب بعرض 100 إلى 120 سم تُغطى بالبلاستيك الأسود الذي يدفئ التربة ويمنع الحشائش ويبعد الأملاح عن منطقة الجذور. في الأراضي الصحراوية تُزرع على السلك: أوتاد خشبية بطول المصطبة بارتفاع 150 سم كل 3 أمتار، وأسلاك على ارتفاعات 50 و100 و150 سم توجه عليها النباتات، والزراعة على مسافة 50 سم. ميزاتها: محصول أعلى لانخفاض الإصابة بالبياض الدقيقي والزغبي، وثمار لا تلامس التربة فترتفع نسبة الصالح للتسويق.",
+    "en": "Beds 100-120 cm wide are covered with black plastic, which warms the soil, blocks weeds and keeps salts away from the root zone. In desert lands cucumber is grown on a wire trellis: wooden stakes the length of the bed, 150 cm tall, every 3 m, with wires at 50, 100 and 150 cm to train the plants, spaced 50 cm apart. The advantages are a higher yield through less powdery and downy mildew, and fruit that never touch the soil, so more of it is marketable.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "التسميد · Fertilisation",
+    "h_en": "Fertilisation",
+    "ar": "الاحتياج الكلي للفدان يتراوح بين 75 و150 كجم نيتروجين و60 و200 كجم فسفور و50 و200 كجم بوتاسيوم حسب نوع التربة. في الأراضي الرملية بالتنقيط: قبل الزراعة 30 م3 سماد بلدي كامل التحلل و20 كجم نيتروجين و45 كجم فسفور للفدان. مبادئ البرنامج: الأصناف الأنثوية تحتاج نيتروجينا أكثر أثناء التزهير والإثمار، ويراعى زيادة البوتاسيوم مع بداية عقد الثمار لتحسين العقد والجودة، وتزيد الاحتياجات من النيتروجين والبوتاسيوم نحو 30% في فترة العقد وغزارة المحصول، والأصناف ذات الفروع الجانبية أو الثمار المتعددة تحتاج تسميدا أعلى. الجدول الأسبوعي التفصيلي في النشرة لم يُنقل لأن وحدات القياس لكل مساحة غير واضحة في المصدر.",
+    "en": "Total requirement per feddan ranges from 75-150 kg nitrogen, 60-200 kg phosphorus and 50-200 kg potassium depending on soil type. On sandy soil with drip: before planting, 30 m3 fully decomposed manure, 20 kg nitrogen and 45 kg phosphorus per feddan. Programme principles: all-female varieties need more nitrogen during flowering and fruiting; potassium rises from fruit set to improve set and quality; nitrogen and potassium needs rise about 30% at fruit set and peak harvest; varieties with side branches or multiple fruits need more fertiliser. The bulletin's detailed weekly table is not reproduced because its per-area units are not clear in the source.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "التهوية في الصوب · Ventilation in greenhouses",
+    "h_en": "Ventilation in greenhouses",
+    "ar": "زيادة الرطوبة داخل الصوبة من أكثر المشاكل: تكاثف البخار على البلاستيك وسقوطه على النباتات، وسوء عقد الثمار. التهوية الجيدة تجدد الهواء وتعيد توازن ثاني أكسيد الكربون وتخفض الرطوبة والحرارة. من سبتمبر إلى نوفمبر تُفتح الأبواب وفتحات التهوية طوال الليل والنهار لخفض الأمراض الفطرية، وفي ديسمبر حتى أوائل فبراير تتم التهوية في الأيام المشمسة فقط، ولا تُفتح الأبواب فجأة عند انخفاض الحرارة خارجا، وتُغلق جيدا عند العواصف الترابية أو الأمطار.",
+    "en": "High humidity inside the greenhouse is one of the biggest problems: water condenses on the plastic and drips onto plants, and fruit set suffers. Good ventilation renews the air, restores the carbon dioxide balance and lowers humidity and temperature. From September to November doors and vents stay open day and night to cut fungal disease; from December to early February ventilate only on sunny days; never open doors suddenly when it is cold outside, and close them in dust storms or heavy rain.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "تشوهات الثمار ونقص العناصر · Fruit deformities and nutrient deficiency",
+    "h_en": "Fruit deformities and nutrient deficiency",
+    "ar": "ثمار ملتوية على شكل واو: نقص النيتروجين، أو حشرة ثاقبة ماصة، أو تفاوت الحرارة، أو البياض الزغبي والدقيقي والأكاروس، أو ارتفاع الملوحة. ثمار كمثرية: إذا كان الطرف الرفيع هو الزهري فالسبب نقص الكالسيوم، وإذا كان المتصل بالساق فالسبب نقص البوتاسيوم. ثمار رفيعة من الوسط: نقص الرطوبة الأرضية. التنفيل (عدم عقد الثمار وذبولها وصفرتها): عدم كفاية خلايا النحل للتلقيح أو خلل في النمو نتيجة نقص التسميد. اللب الإسفنجي: نقص الكالسيوم مع الحرارة المرتفعة والرطوبة العالية قبل الحصاد ونقص الرطوبة الأرضية.",
+    "en": "Twisted W-shaped fruit: nitrogen shortage, a piercing-sucking insect, temperature swings, downy or powdery mildew and mites, or high salinity. Pear-shaped fruit: a thin blossom end means calcium shortage, a thin stem end means potassium shortage. Fruit thin in the middle: shortage of soil moisture. Poor fruit set with small yellow fruits dropping: not enough bees for pollination, or a growth imbalance from under-fertilising. Spongy end: calcium shortage together with high temperature, high humidity before harvest and low soil moisture.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "الأصناف · Varieties",
+    "h_en": "Varieties",
+    "ar": "أمكوجرين: ثمار أسطوانية خضراء ناعمة غزيرة المحصول وأصلها صنف محلي حُسّن بالخارج. أمكوجرين سي إم في آر: أطول وأغمق ومقاوم لموزايك الخيار وموسمه أطول. بيت ألفا منتخب: ثمار منتظمة تصلح للطازج والتخليل. سويت كرانش: أزهار مؤنثة فقط فيجب زراعة صنف ملقح بنسبة 10% ويتحمل البياضين والحرارة. هجين هايل: تحمل عال للفيروسات والأمراض الفطرية ومبكر. هجين برنس: مبكر غزير يتحمل البياضين والفيروس ويجود في العروتين الصيفية والنيلية. تندرجرين (كف النار): غزير لكنه غير مقاوم للموزايك. أصناف مسجلة حديثا: نيشان، مارد، أدهم، الصباح، الأمير، كارينا، ابن سينا.",
+    "en": "Amco Green: smooth cylindrical green fruit, heavy yield, originally a local variety improved abroad. Amco Green CMV-R: longer, darker, resistant to cucumber mosaic with a longer season. Beit Alpha Selected: uniform fruit for fresh use and pickling. Sweet Crunch: female flowers only, so a 10% pollinator variety is needed; tolerates both mildews and temperature extremes. Hybrid High: high tolerance to viruses and fungal diseases, early. Hybrid Prince: early and heavy, tolerates both mildews and virus, does well in summer and Nile seasons. Tender Green (Kaf El Nar): heavy but not mosaic resistant. Recently registered: Neshan, Mard, Adham, El-Sabah, El-Amir, Karina, Ibn Sina.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "علامات النضج والحصاد · Maturity and harvest",
+    "h_en": "Maturity and harvest",
+    "ar": "تُقطف الثمار عند الحجم المناسب للصنف وقبل اكتمال النمو، والبذور غضة واللحم لم يكتسب المرارة، واللون أخضر زاه أو غامق حسب الصنف، بعد نحو 45 إلى 55 يوما من الزراعة. الجمع بعد 45 إلى 60 يوما حسب العروة، كل يومين عند ارتفاع الحرارة وكل 5 إلى 6 أيام في الجو البارد، مع إزالة الثمار المشوهة أولا بأول.",
+    "en": "Fruit is picked at the size proper to the variety, before full growth, with soft seed and no bitterness, bright or dark green depending on variety, about 45-55 days from planting. Picking starts 45-60 days after planting depending on the season, every two days in heat and every 5-6 days in cold weather, removing deformed fruit as it appears.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "المحصول · Yield",
+    "h_en": "Yield",
+    "ar": "من 7 أطنان للفدان في العروة الخريفية إلى 15 طنا تحت ظروف نمو جيدة في الحقل المكشوف، ومن 10 إلى 16 طنا تحت الأقبية البلاستيكية، ومن 35 إلى 60 طنا داخل الصوب البلاستيكية. يستمر الحصاد من 1.5 إلى 2.5 شهر حسب الصنف والجو.",
+    "en": "From 7 tonnes per feddan in the autumn season to 15 tonnes under good open-field conditions, 10-16 tonnes under plastic low tunnels, and 35-60 tonnes inside plastic greenhouses. Harvest continues 1.5-2.5 months depending on variety and weather.",
+    "source": "arc-cucumber-2019"
+   },
+   {
+    "h_ar": "التخزين · Storage",
+    "h_en": "Storage",
+    "ar": "التخزين في الجو العادي نحو خمسة أيام، والتخزين المبرد بين 10 و12 م ورطوبة 90 إلى 95% لمدة أسبوعين. انخفاض الحرارة تحت 10 م من يوم إلى ثلاثة أيام يسبب أضرار برودة في صورة بقع مائية وفقدان اللون، وارتفاعها فوق 16 م يعجل الاصفرار.",
+    "en": "About five days at ambient temperature; refrigerated at 10-12 C and 90-95% humidity for two weeks. One to three days below 10 C causes chilling injury as water-soaked spots and colour loss, and above 16 C the fruit yellows quickly.",
+    "source": "arc-cucumber-2019"
+   }
+  ]
  },
  {
   "id": "date-palm",
@@ -607,13 +982,85 @@
   "ecocrop_id": 1673,
   "sources": [
    "fao-ecocrop-1673",
-   "fao-datepalm-ch4"
+   "arc-datepalm-2020"
   ],
   "reviewed": "2026-12-06",
   "planting": [],
   "notes": {
    "en": "FAO: date palm grows in arid and semi-arid regions with long hot summers, little rain and very low humidity at ripening. Growth stops below 7 C, is optimal near 32 C; it tolerates about 56 C for several days under irrigation and temperatures below 0 C, but metabolic damage starts after cold spells below 0 C and pinna margins yellow at -6 C.",
    "ar": "الفاو: ينمو نخيل البلح في المناطق الجافة وشبه الجافة ذات الصيف الطويل الحار والمطر القليل والرطوبة المنخفضة جدا وقت النضج. يتوقف النمو تحت 7 درجات مئوية ويبلغ أمثله قرب 32 درجة، ويتحمل نحو 56 درجة لعدة أيام مع الري وكذلك ما دون الصفر، لكن البرد المستمر تحت الصفر يسبب اضطرابا أيضيا وتصفر حواف الوريقات عند -6 درجات."
-  }
+  },
+  "aliases": [
+   "نخيل",
+   "بلح",
+   "تمر",
+   "date palm",
+   "dates",
+   "siwi",
+   "برحي",
+   "مجدول"
+  ],
+  "scope": {
+   "ar": "مصر: إنشاء وإدارة مزارع نخيل التمر حسب نشرة الإرشاد الزراعي 2020.",
+   "en": "Egypt: date palm orchard establishment and management per the 2020 extension bulletin."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف ومناطقها · Varieties and regions",
+    "h_en": "Varieties and regions",
+    "ar": "الصنف السيوي نصف الجاف هو أفضل الأصناف المصرية ويستحوذ على أكثر من 90% من صادرات التمر المصري، وينتشر في الجيزة (البدرشين) والفيوم والواحات والوادي الجديد وسيوة. الزغلول في رشيد وإدكو (البحيرة) ودمياط ويمتد إلى الجيزة والفيوم. الحياني (رطب) في العريش ودمياط. السماني (جاف) في أسوان. البرحي عراقي الأصل وينتشر الآن في مصر ومتوسط محصوله قد يصل إلى 250 كجم للنخلة في مرحلة الخلال. المجهول (المجدول) من الأصناف العربية الجديدة الواعدة. الأصناف الجافة تنتشر في محافظات الوجه القبلي وشرق العوينات.",
+    "en": "Siwi, a semi-dry variety, is the best Egyptian variety and holds over 90% of Egypt's date exports; it is grown in Giza (Badrashein), Fayoum, the oases, the New Valley and Siwa. Zaghloul in Rashid and Edko (Beheira) and Damietta, reaching Giza and Fayoum. Hayani (soft) in Arish and Damietta. Samani (dry) in Aswan. Barhi is Iraqi in origin and now widely grown in Egypt, with yields reaching 250 kg per palm at the khalal stage. Medjool is among the promising newer Arab varieties. Dry varieties are grown in Upper Egypt governorates and Sharq El-Owainat.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "مسافات الزراعة وعدد النخل · Spacing and density",
+    "h_en": "Spacing and density",
+    "ar": "السيوي والصعيدي: 8×8 متر، 65 نخلة للفدان. البرحي: 8×9 متر، 58 نخلة. المجهول: 7×8 متر، 75 نخلة.",
+    "en": "Siwi and Saidi: 8x8 m, 65 palms per feddan. Barhi: 8x9 m, 58 palms. Medjool: 7x8 m, 75 palms.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "إكثار الفسائل وزراعتها · Offshoots and planting",
+    "h_en": "Offshoots and planting",
+    "ar": "الطرق التقليدية هي الفسائل والبذرة، مع مشاتل حديثة تعتمد الفسائل وشتلات زراعة الأنسجة. تُزرع الفسائل أو شتلات الأنسجة على عمق أسفل سطح التربة لتجنب خروج سرطانات أو فسائل هوائية من النخلة الأم فوق سطح التربة، مع استبدال تربة الجورة برمل مغسول في الأراضي الطينية وعدم دخول ماء الري لقلب الفسيلة. بعد 5 إلى 6 سنوات تصبح جميع الفسائل تحت سطح التربة وقاعدة النخلة على السطح، مع ترديم كل خدمة شتوية وإضافة سماد عضوي. زيادة التسميد الآزوتي قد تدفع النخيل لتكوين سرطانات.",
+    "en": "Traditional propagation is by offshoots or seed, with modern nurseries using offshoots and tissue-culture plantlets. Offshoots or tissue-culture plants are planted below soil level to stop aerial offshoots or suckers forming above ground on the mother palm, replacing the pit soil with washed sand on clay and keeping irrigation water out of the offshoot heart. After 5-6 years all offshoots sit below the surface and the palm base is at soil level, with earthing up each winter service and added manure. Extra nitrogen can push palms into producing suckers.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "التلقيح · Pollination",
+    "h_en": "Pollination",
+    "ar": "النخيل ثنائي المسكن ووحيد الجنس، والتلقيح طبيعيا بالهواء لكنه غير اقتصادي في مزارع التمر، لذلك يُلقح صناعيا. الذكر يتقدم الأنثى بأسبوع إلى أسبوعين في التفتح. تؤخذ الأغاريض المذكرة عند نضجها وتجفف 2 إلى 3 أيام ثم تُجمع حبوب اللقاح. للبرحي في مصر: ترش الأغاريض المؤنثة المنشققة في اليوم التالي بمحلول حبوب اللقاح (ماء ونشا)، ثم تُحشر 8 إلى 12 شمراخا في وسط الشماريخ المؤنثة وتُربط جيدا ويُهز الأغريض، ثم يُغطى بكيس ورق مثقب 30 إلى 45 يوما لحفظ الرطوبة والتهوية والحماية من الرياح. الأغريض المؤنث الواحد يكفيه 5 جرامات بودرة لقاح مخففة بنسبة 1 إلى 5 مع مادة مالئة.",
+    "en": "Date palms are dioecious, and wind pollination is not economic in date orchards, so pollination is done by hand. Males open one to two weeks before females. Male spathes are taken at maturity, dried 2-3 days and the pollen collected. For Barhi in Egypt: split female spathes are sprayed the next day with a pollen solution (water and starch), then 8-12 male strands are inserted into the female bunch, tied, the spathe shaken, and covered with a perforated paper bag for 30-45 days to hold humidity, allow ventilation and protect from wind. One female inflorescence needs 5 g of pollen powder diluted 1:5 with a filler.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "التقليم والتشويك · Pruning and de-thorning",
+    "h_en": "Pruning and de-thorning",
+    "ar": "تقليم سنوي بإزالة الجريد الجاف مع ترك 25 سم من القاعدة للعام التالي ثم تقصيرها إلى 10 سم، والقطع مائل لأسفل حتى لا تتجمع المياه. تُزال 2 إلى 4 سورق حسب قوة النخلة، وإزالة الأوراق الخضراء من أسباب قلة المحصول. التشويك بإزالة الأشواك من قاعدة الورقة لتسهيل التلقيح والتقويس والحصاد وحماية العمال.",
+    "en": "Annual pruning removes dry fronds, leaving 25 cm of the base to be cut back to 10 cm the following year, with a downward slant so water does not collect. Two to four fronds are removed depending on palm vigour, and removing green fronds reduces yield. De-thorning removes the spines from the frond base so pollination, bunch bending and harvest are easier and workers are not injured.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "الري بالتنقيط في المزارع الرملية يوميا تقريبا في الصيف وتتباعد الفترات تدريجيا في الشتاء، على عكس الري السطحي الذي تطول فيه الفترات شتاء. الفسائل حتى 3 سنوات تزيد كميات المياه حتى تصل إلى 60 لترا للنخلة يوميا. الأشجار الأكبر من 8 سنوات تحتاج نحو 200 إلى 250 لترا يوميا في الصيف قبل تلون الثمار في يوليو. يوقف الري قبل الحصاد من 15 إلى 45 يوما حسب الصنف، ويزيد في الأصناف النصف جافة والجافة مثل السيوي والمجهول إلى 30 أو 45 يوما حتى تأخذ الثمار القوام المناسب. بعد الحصاد يُروى بغزارة لتعويض الفاقد وتنشيط البراعم الزهرية للموسم التالي.",
+    "en": "Drip in sandy orchards runs almost daily in summer with longer intervals in winter, unlike surface irrigation which stretches out in winter. Offshoots up to 3 years increase to 60 litres per palm per day. Palms over 8 years need about 200-250 litres a day in summer before fruit colouring in July. Irrigation stops 15-45 days before harvest depending on variety, rising to 30 or 45 days for semi-dry and dry varieties such as Siwi and Medjool so fruit reaches the right firmness. After harvest palms are irrigated heavily to replace losses and activate next season's flower buds.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "المحصول · Yield",
+    "h_en": "Yield",
+    "ar": "متوسط محصول النخلة الواحدة في عمر 8 سنوات: السيوي والصعيدي نحو 90 كجم، البرحي نحو 65 كجم، المجهول نحو 200 كجم.",
+    "en": "Average yield per palm at 8 years: about 90 kg for Siwi and Saidi, about 65 kg for Barhi, about 200 kg for Medjool.",
+    "source": "arc-datepalm-2020"
+   },
+   {
+    "h_ar": "الحصاد وما بعد الحصاد · Harvest and post-harvest",
+    "h_en": "Harvest and post-harvest",
+    "ar": "يُحصد السيوي في مراحل قبل اكتمال النضج ثم يُنشر ويُجفف في الشمس، وهو ما يعرضه للتلوث بالأتربة في بعض المناطق؛ لذا يُنصح بالتجفيف على صوانٍ قابلة للطي أو داخل أنفاق بلاستيكية أو مجففات تجارية تختصر التجفيف إلى 3 أو 4 أيام بدلا من 6 أو 7. تُجمع بعض الأصناف في أكياس تغطي العنق ثم تُقطع السوباطة كاملة، أو تُقطع العراجين وتُرص في كراتين 5 كجم أو تُعبأ في عبوات نصف وكيلو.",
+    "en": "Siwi is harvested before full maturity and sun-dried, which exposes it to dust contamination in some areas; drying on foldable trays, under plastic tunnels or in commercial dryers cuts drying from 6-7 days to 3-4. Some varieties are harvested by bagging the bunch, then cutting the whole stalk, or by cutting the strands and packing them in 5 kg cartons or half-kilo and kilo packs.",
+    "source": "arc-datepalm-2020"
+   }
+  ]
  }
 ]
