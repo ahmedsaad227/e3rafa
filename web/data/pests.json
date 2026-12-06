@@ -1,0 +1,23 @@
+[
+{"id":"fall-armyworm","kind":"insect","name_ar":"دودة الحشد الخريفية","name_en":"Fall armyworm","name_sci":"Spodoptera frugiperda",
+ "hosts":["maize","rice","sorghum","legumes","vegetables","cotton"],
+ "symptoms":"Young larvae skeletonize the leaf, causing the typical 'window-panning'. In maize the whorl becomes a mass of holes, ragged edges and larval frass.",
+ "spread":"Adult moth lays about 1,500 eggs on average and can fly up to 100 km in one night. Native to tropical and subtropical Americas, now established in many African countries. Feeds on more than 80 crop species.",
+ "prevention":"Intercrop maize with soybean, pigeon pea or cowpea. Clean weeds and crop residues. Deep ploughing reduces pupae survival. Balanced fertiliser with split urea. Monitor with pheromone traps. Conserve beneficial insects.",
+ "control":{"cultural_mechanical":"Hand-pick and destroy egg masses. Scout from one week after sowing: walk about 5 m in, zigzag, stop at 5 places, check 10-20 plants each.","biological":"Release Trichogramma egg parasite when egg masses are seen. Neem and Bt for 1st-2nd instar larvae.","chemical":"Not shown. Locally registered products for Egypt have not been verified yet."},
+ "sources":["fao-faw-ipm-myanmar","fao-faw-page"],"reviewed":"2026-12-06"},
+{"id":"desert-locust","kind":"insect","name_ar":"الجراد الصحراوي","name_en":"Desert locust","name_sci":"Schistocerca gregaria",
+ "hosts":["food crops","forage"],
+ "symptoms":null,
+ "spread":"One of about a dozen short-horned grasshopper species that change behaviour and form dense, highly mobile swarms or bands of wingless hoppers. FAO calls it the most dangerous migratory pest because it reproduces rapidly, migrates long distances and devastates crops.",
+ "prevention":"FAO runs a global early-warning system for monitoring and forecasting.",
+ "control":{"cultural_mechanical":null,"biological":null,"chemical":"Not shown. Locally registered products for Egypt have not been verified yet."},
+ "sources":["fao-locust-page"],"reviewed":"2026-12-06"},
+{"id":"tuta-absoluta","kind":"insect","name_ar":"حفار أوراق الطماطم","name_en":"Tomato leafminer","name_sci":"Tuta absoluta",
+ "hosts":["tomato"],
+ "symptoms":null,
+ "spread":"Originated in South America (Chile region). Reached the Mediterranean in 2006-2010 including Egypt, Tunisia, Libya, Jordan, Syria and Lebanon, helped by flight, wind, fruit trade and fast life cycle.",
+ "prevention":null,
+ "control":{"cultural_mechanical":null,"biological":null,"chemical":"Not shown. Insecticide resistance is a documented problem (IRAC); locally registered products for Egypt have not been verified yet."},
+ "sources":["irac-tuta-bmp"],"reviewed":"2026-12-06"}
+]
