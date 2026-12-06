@@ -31,3 +31,8 @@ Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
 
 ## Not built yet
 Rice and olive bulletins (sources located, not yet read), citrus pests, weeds, nutrient deficiencies as their own records, trees phase (mango, grape, apple, pomegranate, fig, banana, peach, apricot, pear, ornamentals, forest trees), Supabase schema and RLS, Cloudflare Worker and Gemini vision, MY FARM, smart calendar, MI'ZAR AI, Android build, photos.
+
+## Source notes for the next pass
+- Rice: the ARC/Central Administration for Agricultural Extension bulletin 1014 on vercon.sci.eg (http://www.vercon.sci.eg/indexUI/uploaded/Riceproduction1014/riceproduction.htm) is readable as text but dated 2006 (varieties Giza 177/178, Sakha 101-104, yields to 2005). Use it only with its publication year shown, and prefer a newer rice bulletin if one can be found; the misrelzraea portal has rice monthly notes but no full bulletin PDF so far.
+- Olive: vercon.sci.eg/extpub/Book.asp?TitleV=7202002 and kenanaonline.com/users/Caaes/downloads/78586. Not fetched yet.
+- Potato, citrus and date palm PDFs extract with letter-order corruption; read rendered pages as images when an exact number or name matters.
