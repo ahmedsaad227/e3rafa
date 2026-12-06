@@ -2,3 +2,5 @@
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Cairo,"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;line-height:1.7}
 header,main{max-width:760px;margin:auto;padding:1rem}h1{color:var(--ac);margin:.2rem 0}#q{width:100%;box-sizing:border-box;padding:.7rem;font:inherit;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg)}
 article{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:1rem;margin:.8rem 0}small{font-weight:400;color:var(--ac)}.src{font-size:.85em}a{color:var(--ac)}
+h2{margin:.4rem 0 0}h3{margin:.8rem 0 0;font-size:1rem;color:var(--ac)}p{margin:.2rem 0}p[dir=ltr]{text-align:left}.en{color:var(--ac)}.none{opacity:.7;font-size:.9em}
+.photo{border:1px dashed var(--bd);border-radius:8px;padding:1.6rem .5rem;text-align:center;font-size:.85em;opacity:.8}.src a{display:block;font-size:.85em;text-align:left;margin:.2rem 0;word-break:break-word}.src p{font-size:.85em}
