@@ -1,0 +1,492 @@
+[
+ {
+  "id": "tomato",
+  "category": "vegetables",
+  "category_ar": "خضروات",
+  "name_ar": "طماطم",
+  "name_en": "Tomato",
+  "name_sci": "Solanum lycopersicum",
+  "life_span": "annual",
+  "temperature_c": {
+   "opt_min": "20",
+   "opt_max": "27",
+   "abs_min": "7",
+   "abs_max": "35"
+  },
+  "rainfall_mm": {
+   "opt_min": "600",
+   "opt_max": "1300",
+   "abs_min": "400",
+   "abs_max": "1800"
+  },
+  "soil_ph": {
+   "opt_min": "5.5",
+   "opt_max": "6.8",
+   "abs_min": "5",
+   "abs_max": "7.5"
+  },
+  "soil_texture": {
+   "optimal": "medium, organic",
+   "absolute": "heavy, medium, light"
+  },
+  "soil_depth": {
+   "optimal": "shallow (20-50 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "low (<4 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells)"
+  },
+  "crop_cycle_days": {
+   "min_days": "70",
+   "max_days": "150"
+  },
+  "ecocrop_id": 1379,
+  "sources": [
+   "fao-ecocrop-1379"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "wheat",
+  "category": "cereals",
+  "category_ar": "حبوب",
+  "name_ar": "قمح",
+  "name_en": "Wheat",
+  "name_sci": "Triticum aestivum",
+  "life_span": "annual",
+  "temperature_c": {
+   "opt_min": "15",
+   "opt_max": "23",
+   "abs_min": "5",
+   "abs_max": "27"
+  },
+  "rainfall_mm": {
+   "opt_min": "750",
+   "opt_max": "900",
+   "abs_min": "300",
+   "abs_max": "1600"
+  },
+  "soil_ph": {
+   "opt_min": "6",
+   "opt_max": "7",
+   "abs_min": "5.5",
+   "abs_max": "8.5"
+  },
+  "soil_texture": {
+   "optimal": "medium, organic",
+   "absolute": "heavy, medium"
+  },
+  "soil_depth": {
+   "optimal": "medium (50-150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "medium (4-10 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells)"
+  },
+  "crop_cycle_days": {
+   "min_days": "90",
+   "max_days": "250"
+  },
+  "ecocrop_id": 2114,
+  "sources": [
+   "fao-ecocrop-2114",
+   "arc-wheat-2025"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": [
+   {
+    "country": "مصر / Egypt",
+    "ar": "الموعد الأمثل في مصر من 10 نوفمبر إلى 9 ديسمبر؛ الوجه البحري 15 إلى 30 نوفمبر، والوجه القبلي 10 إلى 25 نوفمبر. التبكير يضعف التفريع ويقلل عدد السنابل.",
+    "en": "Optimal sowing in Egypt is 10 Nov to 9 Dec; Delta (Lower Egypt) 15-30 Nov, Upper Egypt 10-25 Nov. Sowing too early weakens tillering and reduces spike number.",
+    "source": "arc-wheat-2025"
+   }
+  ]
+ },
+ {
+  "id": "maize",
+  "category": "cereals",
+  "category_ar": "حبوب",
+  "name_ar": "ذرة شامية",
+  "name_en": "Maize",
+  "name_sci": "Zea mays",
+  "life_span": "Plant attributes",
+  "temperature_c": {
+   "opt_min": "18",
+   "opt_max": "33",
+   "abs_min": "10",
+   "abs_max": "47"
+  },
+  "rainfall_mm": {
+   "opt_min": "600",
+   "opt_max": "1200",
+   "abs_min": "400",
+   "abs_max": "1800"
+  },
+  "soil_ph": {
+   "opt_min": "5",
+   "opt_max": "7",
+   "abs_min": "4.5",
+   "abs_max": "8.5"
+  },
+  "soil_texture": {
+   "optimal": "",
+   "absolute": ""
+  },
+  "soil_depth": {
+   "optimal": "medium (50-150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "medium (4-10 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "",
+   "absolute": ""
+  },
+  "crop_cycle_days": {
+   "min_days": "65",
+   "max_days": "365"
+  },
+  "ecocrop_id": 2175,
+  "sources": [
+   "fao-ecocrop-2175"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "olive",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "زيتون",
+  "name_en": "Olive",
+  "name_sci": "Olea europaea",
+  "life_span": "perennial",
+  "temperature_c": {
+   "opt_min": "20",
+   "opt_max": "34",
+   "abs_min": "5",
+   "abs_max": "40"
+  },
+  "rainfall_mm": {
+   "opt_min": "400",
+   "opt_max": "700",
+   "abs_min": "200",
+   "abs_max": "1200"
+  },
+  "soil_ph": {
+   "opt_min": "6",
+   "opt_max": "7",
+   "abs_min": "5.3",
+   "abs_max": "8.5"
+  },
+  "soil_texture": {
+   "optimal": "medium, light",
+   "absolute": "wide"
+  },
+  "soil_depth": {
+   "optimal": "deep (>>150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "",
+   "absolute": ""
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells), excessive (dry/moderately dry)"
+  },
+  "crop_cycle_days": {
+   "min_days": "365",
+   "max_days": "365"
+  },
+  "ecocrop_id": 1553,
+  "sources": [
+   "fao-ecocrop-1553"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "potato",
+  "category": "vegetables",
+  "category_ar": "خضروات",
+  "name_ar": "بطاطس",
+  "name_en": "Potato",
+  "name_sci": "Solanum tuberosum",
+  "life_span": "annual",
+  "temperature_c": {
+   "opt_min": "15",
+   "opt_max": "25",
+   "abs_min": "7",
+   "abs_max": "30"
+  },
+  "rainfall_mm": {
+   "opt_min": "500",
+   "opt_max": "800",
+   "abs_min": "250",
+   "abs_max": "2000"
+  },
+  "soil_ph": {
+   "opt_min": "5",
+   "opt_max": "6.2",
+   "abs_min": "4.2",
+   "abs_max": "8.5"
+  },
+  "soil_texture": {
+   "optimal": "medium, organic",
+   "absolute": "heavy, medium, light"
+  },
+  "soil_depth": {
+   "optimal": "medium (50-150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "low (<4 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells), excessive (dry/moderately dry)"
+  },
+  "crop_cycle_days": {
+   "min_days": "90",
+   "max_days": "160"
+  },
+  "ecocrop_id": 1971,
+  "sources": [
+   "fao-ecocrop-1971"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "rice",
+  "category": "cereals",
+  "category_ar": "حبوب",
+  "name_ar": "أرز",
+  "name_en": "Rice",
+  "name_sci": "Oryza sativa",
+  "life_span": "annual",
+  "temperature_c": {
+   "opt_min": "20",
+   "opt_max": "30",
+   "abs_min": "10",
+   "abs_max": "36"
+  },
+  "rainfall_mm": {
+   "opt_min": "1500",
+   "opt_max": "2000",
+   "abs_min": "1000",
+   "abs_max": "4000"
+  },
+  "soil_ph": {
+   "opt_min": "5.5",
+   "opt_max": "7",
+   "abs_min": "4.5",
+   "abs_max": "9"
+  },
+  "soil_texture": {
+   "optimal": "wide",
+   "absolute": "wide"
+  },
+  "soil_depth": {
+   "optimal": "medium (50-150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "low (<4 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "poorly (saturated >50% of year)",
+   "absolute": "poorly (saturated >50% of year)"
+  },
+  "crop_cycle_days": {
+   "min_days": "80",
+   "max_days": "180"
+  },
+  "ecocrop_id": 1574,
+  "sources": [
+   "fao-ecocrop-1574"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "orange",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "برتقال",
+  "name_en": "Sweet orange",
+  "name_sci": "Citrus sinensis",
+  "life_span": "perennial",
+  "temperature_c": {
+   "opt_min": "20",
+   "opt_max": "30",
+   "abs_min": "13",
+   "abs_max": "38"
+  },
+  "rainfall_mm": {
+   "opt_min": "1200",
+   "opt_max": "2000",
+   "abs_min": "450",
+   "abs_max": "2700"
+  },
+  "soil_ph": {
+   "opt_min": "5",
+   "opt_max": "6",
+   "abs_min": "4",
+   "abs_max": "8.3"
+  },
+  "soil_texture": {
+   "optimal": "medium, light",
+   "absolute": "heavy, medium, light"
+  },
+  "soil_depth": {
+   "optimal": "deep (>>150 cm)",
+   "absolute": "medium (50-150 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "low (<4 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells)"
+  },
+  "crop_cycle_days": {
+   "min_days": "180",
+   "max_days": "365"
+  },
+  "ecocrop_id": 720,
+  "sources": [
+   "fao-ecocrop-720"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "cucumber",
+  "category": "vegetables",
+  "category_ar": "خضروات",
+  "name_ar": "خيار",
+  "name_en": "Cucumber",
+  "name_sci": "Cucumis sativus",
+  "life_span": "annual",
+  "temperature_c": {
+   "opt_min": "18",
+   "opt_max": "32",
+   "abs_min": "6",
+   "abs_max": "38"
+  },
+  "rainfall_mm": {
+   "opt_min": "1000",
+   "opt_max": "1200",
+   "abs_min": "400",
+   "abs_max": "4300"
+  },
+  "soil_ph": {
+   "opt_min": "6",
+   "opt_max": "7.5",
+   "abs_min": "4.5",
+   "abs_max": "8.7"
+  },
+  "soil_texture": {
+   "optimal": "medium, organic",
+   "absolute": "heavy, medium, light"
+  },
+  "soil_depth": {
+   "optimal": "medium (50-150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "low (<4 dS/m)"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells)"
+  },
+  "crop_cycle_days": {
+   "min_days": "40",
+   "max_days": "180"
+  },
+  "ecocrop_id": 817,
+  "sources": [
+   "fao-ecocrop-817"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": []
+ },
+ {
+  "id": "date-palm",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "نخيل البلح",
+  "name_en": "Date palm",
+  "name_sci": "Phoenix dactylifera",
+  "life_span": "perennial",
+  "temperature_c": {
+   "opt_min": "26",
+   "opt_max": "45",
+   "abs_min": "10",
+   "abs_max": "52"
+  },
+  "rainfall_mm": {
+   "opt_min": "200",
+   "opt_max": "300",
+   "abs_min": "100",
+   "abs_max": "400"
+  },
+  "soil_ph": {
+   "opt_min": "6.5",
+   "opt_max": "8",
+   "abs_min": "6",
+   "abs_max": "8.5"
+  },
+  "soil_texture": {
+   "optimal": "medium, light",
+   "absolute": "heavy, medium, light, wide"
+  },
+  "soil_depth": {
+   "optimal": "deep (>>150 cm)",
+   "absolute": "shallow (20-50 cm)"
+  },
+  "soil_salinity": {
+   "optimal": "low (<4 dS/m)",
+   "absolute": "high (>10 dS/m))"
+  },
+  "soil_drainage": {
+   "optimal": "well (dry spells)",
+   "absolute": "well (dry spells), excessive (dry/moderately dry)"
+  },
+  "crop_cycle_days": {
+   "min_days": "365",
+   "max_days": "365"
+  },
+  "ecocrop_id": 1673,
+  "sources": [
+   "fao-ecocrop-1673",
+   "fao-datepalm-ch4"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": [],
+  "notes": {
+   "en": "FAO: date palm grows in arid and semi-arid regions with long hot summers, little rain and very low humidity at ripening. Growth stops below 7 C, is optimal near 32 C; it tolerates about 56 C for several days under irrigation and temperatures below 0 C, but metabolic damage starts after cold spells below 0 C and pinna margins yellow at -6 C.",
+   "ar": "الفاو: ينمو نخيل البلح في المناطق الجافة وشبه الجافة ذات الصيف الطويل الحار والمطر القليل والرطوبة المنخفضة جدا وقت النضج. يتوقف النمو تحت 7 درجات مئوية ويبلغ أمثله قرب 32 درجة، ويتحمل نحو 56 درجة لعدة أيام مع الري وكذلك ما دون الصفر، لكن البرد المستمر تحت الصفر يسبب اضطرابا أيضيا وتصفر حواف الوريقات عند -6 درجات."
+  }
+ }
+]

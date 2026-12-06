@@ -1,23 +1,481 @@
 [
-{"id":"fall-armyworm","kind":"insect","name_ar":"دودة الحشد الخريفية","name_en":"Fall armyworm","name_sci":"Spodoptera frugiperda",
- "hosts":["maize","rice","sorghum","legumes","vegetables","cotton"],
- "symptoms":"Young larvae skeletonize the leaf, causing the typical 'window-panning'. In maize the whorl becomes a mass of holes, ragged edges and larval frass.",
- "spread":"Adult moth lays about 1,500 eggs on average and can fly up to 100 km in one night. Native to tropical and subtropical Americas, now established in many African countries. Feeds on more than 80 crop species.",
- "prevention":"Intercrop maize with soybean, pigeon pea or cowpea. Clean weeds and crop residues. Deep ploughing reduces pupae survival. Balanced fertiliser with split urea. Monitor with pheromone traps. Conserve beneficial insects.",
- "control":{"cultural_mechanical":"Hand-pick and destroy egg masses. Scout from one week after sowing: walk about 5 m in, zigzag, stop at 5 places, check 10-20 plants each.","biological":"Release Trichogramma egg parasite when egg masses are seen. Neem and Bt for 1st-2nd instar larvae.","chemical":"Not shown. Locally registered products for Egypt have not been verified yet."},
- "sources":["fao-faw-ipm-myanmar","fao-faw-page"],"reviewed":"2026-12-06"},
-{"id":"desert-locust","kind":"insect","name_ar":"الجراد الصحراوي","name_en":"Desert locust","name_sci":"Schistocerca gregaria",
- "hosts":["food crops","forage"],
- "symptoms":null,
- "spread":"One of about a dozen short-horned grasshopper species that change behaviour and form dense, highly mobile swarms or bands of wingless hoppers. FAO calls it the most dangerous migratory pest because it reproduces rapidly, migrates long distances and devastates crops.",
- "prevention":"FAO runs a global early-warning system for monitoring and forecasting.",
- "control":{"cultural_mechanical":null,"biological":null,"chemical":"Not shown. Locally registered products for Egypt have not been verified yet."},
- "sources":["fao-locust-page"],"reviewed":"2026-12-06"},
-{"id":"tuta-absoluta","kind":"insect","name_ar":"حفار أوراق الطماطم","name_en":"Tomato leafminer","name_sci":"Tuta absoluta",
- "hosts":["tomato"],
- "symptoms":null,
- "spread":"Originated in South America (Chile region). Reached the Mediterranean in 2006-2010 including Egypt, Tunisia, Libya, Jordan, Syria and Lebanon, helped by flight, wind, fruit trade and fast life cycle.",
- "prevention":null,
- "control":{"cultural_mechanical":null,"biological":null,"chemical":"Not shown. Insecticide resistance is a documented problem (IRAC); locally registered products for Egypt have not been verified yet."},
- "sources":["irac-tuta-bmp"],"reviewed":"2026-12-06"}
+ {
+  "id": "fall-armyworm",
+  "kind": "insect",
+  "name_ar": "دودة الحشد الخريفية",
+  "name_en": "Fall armyworm",
+  "name_sci": "Spodoptera frugiperda",
+  "hosts": [
+   "maize",
+   "rice",
+   "sorghum",
+   "legumes",
+   "vegetables",
+   "cotton",
+   "ذرة",
+   "أرز"
+  ],
+  "symptoms": {
+   "en": "Young larvae skeletonize the leaf, causing the typical 'window-panning'. In maize the whorl becomes a mass of holes, ragged edges and larval frass.",
+   "ar": "اليرقات الصغيرة تكشط سطح الورقة فيظهر تلف «النوافذ» المميز. في الذرة يمتلئ قلب النبات (الغرة) بالثقوب والحواف الممزقة وفضلات اليرقات."
+  },
+  "spread": {
+   "en": "Adult moth lays about 1,500 eggs on average and can fly up to 100 km in one night. Native to tropical and subtropical Americas, now established in many African countries. Feeds on more than 80 crop species.",
+   "ar": "تضع الفراشة نحو 1500 بيضة في المتوسط وتطير حتى 100 كم في الليلة. أصلها المناطق المدارية وشبه المدارية في الأمريكتين، واستقرت الآن في دول أفريقية كثيرة. تتغذى على أكثر من 80 محصولا."
+  },
+  "prevention": {
+   "en": "Intercrop maize with soybean, pigeon pea or cowpea. Clean weeds and crop residues. Deep ploughing reduces pupae survival. Balanced fertiliser with split urea. Monitor with pheromone traps. Conserve beneficial insects.",
+   "ar": "زراعة الذرة مع فول الصويا أو اللوبيا أو بسلة الحمام. إزالة الحشائش وبقايا المحصول. الحرث العميق يقلل بقاء العذارى. تسميد متوازن مع تقسيم اليوريا. المراقبة بمصائد الفرمون. حماية الحشرات النافعة."
+  },
+  "control": {
+   "cultural_mechanical": {
+    "en": "Scout from one week after sowing: walk about 5 m in, zigzag, stop at 5 places, check 10-20 plants each. Hand-pick and destroy egg masses.",
+    "ar": "الفحص يبدأ بعد أسبوع من الزراعة: ادخل الحقل نحو 5 أمتار ثم امش بشكل متعرج وتوقف في 5 مواضع وافحص 10 إلى 20 نباتا في كل موضع. اجمع كتل البيض وأتلفها يدويا."
+   },
+   "biological": {
+    "en": "Release Trichogramma egg parasite when egg masses are seen. Neem and Bt for 1st-2nd instar larvae.",
+    "ar": "إطلاق طفيل البيض تريكوجراما عند ظهور كتل البيض. النيم والبكتيريا Bt لليرقات في العمرين الأول والثاني."
+   },
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "fao-faw-ipm-myanmar",
+   "fao-faw-page"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "desert-locust",
+  "kind": "insect",
+  "name_ar": "الجراد الصحراوي",
+  "name_en": "Desert locust",
+  "name_sci": "Schistocerca gregaria",
+  "hosts": [
+   "food crops",
+   "forage",
+   "محاصيل غذائية",
+   "أعلاف"
+  ],
+  "symptoms": null,
+  "spread": {
+   "en": "One of about a dozen short-horned grasshopper species that change behaviour and form dense, highly mobile swarms or bands of wingless hoppers. FAO calls it the most dangerous migratory pest because it reproduces rapidly, migrates long distances and devastates crops.",
+   "ar": "من نحو اثني عشر نوعا من الجراد قصير القرون يغير سلوكه ويكوّن أسرابا كثيفة شديدة الحركة أو جماعات من الحوريات عديمة الأجنحة. تعدّه الفاو أخطر الآفات المهاجرة لسرعة تكاثره وقدرته على الانتقال لمسافات طويلة وتدمير المحاصيل."
+  },
+  "prevention": {
+   "en": "FAO runs a global early-warning system for monitoring and forecasting.",
+   "ar": "تدير الفاو نظام إنذار مبكر عالميا للرصد والتنبؤ."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "fao-locust-page"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "tuta-absoluta",
+  "kind": "insect",
+  "name_ar": "حفار أوراق الطماطم",
+  "name_en": "Tomato leafminer",
+  "name_sci": "Tuta absoluta",
+  "hosts": [
+   "tomato",
+   "طماطم"
+  ],
+  "symptoms": null,
+  "spread": {
+   "en": "Originated in South America (Chile region). Reached the Mediterranean in 2006-2010 including Egypt, Tunisia, Libya, Jordan, Syria and Lebanon, helped by flight, wind, fruit trade and a fast life cycle.",
+   "ar": "نشأت في أمريكا الجنوبية (منطقة تشيلي). وصلت إلى البحر المتوسط بين 2006 و2010 ومنها مصر وتونس وليبيا والأردن وسوريا ولبنان، بمساعدة الطيران والرياح وتجارة الثمار ودورة حياة سريعة."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Insecticide resistance is documented (IRAC). Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. مقاومة المبيدات موثقة (IRAC). لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "irac-tuta-bmp"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "red-palm-weevil",
+  "kind": "insect",
+  "name_ar": "سوسة النخيل الحمراء",
+  "name_en": "Red palm weevil",
+  "name_sci": "Rhynchophorus ferrugineus",
+  "hosts": [
+   "date palm",
+   "coconut",
+   "Canary palm",
+   "نخيل البلح",
+   "نخيل"
+  ],
+  "symptoms": {
+   "en": "Attacks stems and growing points and is very hard to detect early; often found only after severe damage. Signs: holes in the crown or trunk with chewed fibres ejected (sometimes with brown viscous ooze), a crunching noise from feeding grubs when an ear is held to the trunk, a withered bud or crown.",
+   "ar": "تصيب الساق ونقطة النمو ويصعب كشفها مبكرا، وغالبا لا تُكتشف إلا بعد تلف شديد. العلامات: ثقوب في القمة أو الجذع تخرج منها ألياف ممضوغة (وقد يصاحبها سائل بني لزج)، صوت قرمشة من اليرقات المتغذية عند وضع الأذن على الجذع، وذبول البرعم أو القمة."
+  },
+  "spread": {
+   "en": "Originates in South and Southeast Asia; since the 1980s it has spread to the Near East, Mediterranean and parts of North Africa. Host range grew from 4 palm species in 1953 to over 40. Females lay over 200 eggs; flight mill studies show up to 50 km a day, though most individuals fly under 100 m.",
+   "ar": "أصلها جنوب وجنوب شرق آسيا، وانتشرت منذ الثمانينيات إلى الشرق الأدنى والمتوسط وأجزاء من شمال أفريقيا. ارتفع عدد العوائل من 4 أنواع نخيل عام 1953 إلى أكثر من 40. تضع الأنثى أكثر من 200 بيضة، وأظهرت الاختبارات طيرانا حتى 50 كم في اليوم لكن معظم الأفراد يطيرون أقل من 100 م."
+  },
+  "prevention": {
+   "en": "EPPO advises protecting all fresh wounds on palms, especially right after frond and offshoot removal (treatment product not shown here).",
+   "ar": "توصي EPPO بحماية كل الجروح الحديثة في النخلة، خاصة مباشرة بعد إزالة السعف والفسائل (لا يُعرض هنا اسم المنتج)."
+  },
+  "control": {
+   "cultural_mechanical": {
+    "en": "Inspect palms younger than 20 years every 45 days to find infested palms before adults emerge (FAO, 2020).",
+    "ar": "فحص النخيل الأقل من 20 سنة كل 45 يوما لاكتشاف المصاب قبل خروج الحشرات الكاملة (الفاو 2020)."
+   },
+   "biological": null,
+   "chemical": {
+    "en": "EPPO notes preventive chemical treatment should be limited to areas of high weevil activity, and routine periodic treatment is often unnecessary. No product or dose shown; Egyptian registration not verified.",
+    "ar": "تشير EPPO إلى حصر المعاملة الوقائية الكيميائية في مناطق النشاط العالي للسوسة، وأن المعاملة الدورية الروتينية غالبا غير ضرورية. لا يُعرض منتج أو جرعة، ولم يتم التحقق من التسجيل في مصر."
+   }
+  },
+  "sources": [
+   "eppo-rhycfe"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "cotton-leafworm",
+  "kind": "insect",
+  "name_ar": "دودة ورق القطن",
+  "name_en": "Egyptian cotton leafworm",
+  "name_sci": "Spodoptera littoralis",
+  "hosts": [
+   "cotton",
+   "maize",
+   "lucerne",
+   "soybean",
+   "vegetables",
+   "potato",
+   "tomato",
+   "قطن",
+   "ذرة",
+   "برسيم",
+   "بطاطس",
+   "طماطم"
+  ],
+  "symptoms": {
+   "en": "Larvae strip plants by feeding. On cotton leaves are heavily attacked and bolls get large holes with larval excrement protruding. On maize the stems are often mined and young grains in the ear may be injured.",
+   "ar": "اليرقات تجرد النباتات بالتغذية. في القطن تُهاجم الأوراق بشدة وتظهر ثقوب كبيرة في اللوز يبرز منها فضلات اليرقات. في الذرة تُنقب السيقان غالبا وقد تتضرر الحبوب الصغيرة في الكوز."
+  },
+  "spread": {
+   "en": "Highly polyphagous: hosts in more than 40 plant families, at least 87 economically important species. Native range is sub-Saharan Africa; common in the Middle East and Mediterranean, present in Egypt. A female lays over 3,000 eggs in masses of 20-350 on the lower leaf surface. Young larvae feed in groups; older larvae hide in soil by day and feed at night.",
+   "ar": "متعددة العوائل جدا: عوائل من أكثر من 40 فصيلة نباتية، منها 87 نوعا اقتصاديا على الأقل. موطنها الأصلي أفريقيا جنوب الصحراء، شائعة في الشرق الأوسط والمتوسط ومنها مصر. تضع الأنثى أكثر من 3000 بيضة في كتل من 20 إلى 350 على السطح السفلي للورقة. اليرقات الصغيرة تتغذى جماعات، والكبيرة تختبئ في التربة نهارا وتتغذى ليلا."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": {
+    "en": "Pheromone traps detect adults. On cotton an economic threshold of 10,000 egg masses per hectare was used to time interventions (Hosny et al., 1986).",
+    "ar": "مصائد الفرمون تكشف الفراشات. في القطن استُخدم حد اقتصادي قدره 10000 كتلة بيض للهكتار لتحديد وقت التدخل (Hosny وآخرون 1986)."
+   },
+   "biological": {
+    "en": "Parasitoids attack eggs and larvae. Bacillus thuringiensis products are common; entomopathogenic fungi, nematodes and a commercial nucleopolyhedrovirus are also used.",
+    "ar": "طفيليات تهاجم البيض واليرقات. منتجات البكتيريا Bt شائعة، كما تُستخدم فطريات ونيماتودا ممرضة للحشرات وفيروس NPV تجاري."
+   },
+   "chemical": {
+    "en": "Not shown. Insecticide resistance reported; EPPO recommends rotating modes of action. Egyptian registration not verified.",
+    "ar": "غير معروض. أُبلغ عن مقاومة للمبيدات وتوصي EPPO بالتبديل بين طرق العمل. لم يتم التحقق من التسجيل في مصر."
+   }
+  },
+  "sources": [
+   "eppo-spodli"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "whitefly",
+  "kind": "insect",
+  "name_ar": "الذبابة البيضاء",
+  "name_en": "Silverleaf / cotton whitefly",
+  "name_sci": "Bemisia tabaci",
+  "hosts": [
+   "tomato",
+   "cotton",
+   "cucurbits",
+   "vegetables",
+   "طماطم",
+   "قطن",
+   "كوسة",
+   "خضر"
+  ],
+  "symptoms": {
+   "en": "Adults and nymphs cause chlorotic spots that can merge until the whole leaf is yellow except around the veins; leaves are later shed. Honeydew covers leaves and grows sooty mould. Leaf curling, yellowing or mosaics can mean whitefly-transmitted viruses. The B biotype can cause silvering of courgette leaves and uneven ripening of tomato fruit.",
+   "ar": "تسبب الحشرات الكاملة والحوريات بقعا شاحبة قد تلتحم حتى تصفر الورقة كلها عدا حول العروق ثم تسقط. تغطي الندوة العسلية الأوراق وينمو عليها العفن الأسود. التفاف الأوراق أو اصفرارها أو التبرقش قد يدل على فيروسات تنقلها الذبابة. السلالة B قد تسبب تفضض أوراق الكوسة ونضجا غير متجانس لثمار الطماطم."
+  },
+  "spread": {
+   "en": "A complex of cryptic species of possible Indian origin, with wide host range and high genetic diversity.",
+   "ar": "مجموعة من الأنواع الخفية يُحتمل أن أصلها هندي، واسعة العوائل وعالية التنوع الوراثي."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": {
+    "en": "Inspect the underside of leaves for eggs, nymphs and pupae; yellow sticky traps are common for monitoring.",
+    "ar": "افحص السطح السفلي للأوراق بحثا عن البيض والحوريات والعذارى، والمصائد الصفراء اللاصقة شائعة للمراقبة."
+   },
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Insecticide resistance is widespread and no single treatment works long-term; EPPO calls for integrated programmes assessed per area. Egyptian registration not verified.",
+    "ar": "غير معروض. المقاومة للمبيدات منتشرة ولا توجد معاملة واحدة تنفع طويلا؛ تدعو EPPO لبرامج متكاملة تُقيَّم لكل منطقة. لم يتم التحقق من التسجيل في مصر."
+   }
+  },
+  "sources": [
+   "eppo-bemita"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "medfly",
+  "kind": "insect",
+  "name_ar": "ذبابة فاكهة البحر المتوسط",
+  "name_en": "Mediterranean fruit fly",
+  "name_sci": "Ceratitis capitata",
+  "hosts": [
+   "citrus",
+   "peach",
+   "guava",
+   "fig",
+   "pomegranate",
+   "حمضيات",
+   "خوخ",
+   "جوافة",
+   "تين",
+   "رمان"
+  ],
+  "symptoms": {
+   "en": "Fruit shows tiny egg-laying punctures, hard to see early. Damage inside the fruit, often networks of tunnels with rot, may be serious before symptoms show outside.",
+   "ar": "تظهر على الثمرة ثقوب وضع بيض دقيقة يصعب رؤيتها مبكرا. قد يكون الضرر داخل الثمرة (أنفاق متشابكة وتعفن) كبيرا قبل ظهور الأعراض خارجيا."
+  },
+  "spread": {
+   "en": "Larvae develop in a very wide range of fruits: more than 350 confirmed hosts in 70 plant families. Eggs are laid under the fruit skin; mature larvae leave the fruit and pupate in the soil.",
+   "ar": "تنمو اليرقات في مدى واسع جدا من الثمار: أكثر من 350 عائلا مؤكدا في 70 فصيلة. توضع البيضات تحت قشرة الثمرة وتغادر اليرقات الناضجة الثمرة لتتعذر في التربة."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": {
+    "en": "Sanitation: gather and destroy fallen and infested fruit. Males are attracted to trimedlure and ginger-oil lures; protein-baited traps catch both sexes. Check fruit for punctures and rear larvae to confirm.",
+    "ar": "النظافة: جمع الثمار الساقطة والمصابة وإتلافها. تنجذب الذكور لطُعم التريميدلور وزيت الزنجبيل، وتصطاد المصائد ذات الطُعم البروتيني الجنسين. افحص الثمار بحثا عن الثقوب وربِّ اليرقات للتأكيد."
+   },
+   "biological": {
+    "en": "Sterile Insect Technique is used in area-wide programmes in several countries (Portugal, Spain, Israel in the EPPO region).",
+    "ar": "تُستخدم تقنية الحشرات العقيمة في برامج على مستوى المناطق في عدة دول."
+   },
+   "chemical": {
+    "en": "Not shown. EPPO describes cover and bait sprays in general terms only. Egyptian registration not verified.",
+    "ar": "غير معروض. تصف EPPO الرش الشامل والرش بالطُعم بشكل عام فقط. لم يتم التحقق من التسجيل في مصر."
+   }
+  },
+  "sources": [
+   "eppo-certca"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "olive-fruit-fly",
+  "kind": "insect",
+  "name_ar": "ذبابة ثمار الزيتون",
+  "name_en": "Olive fruit fly",
+  "name_sci": "Bactrocera oleae",
+  "hosts": [
+   "olive",
+   "زيتون"
+  ],
+  "symptoms": {
+   "en": "Larvae feed only in olive fruit. Damage: egg-laying stings on the fruit surface, fruit drop, pulp destruction that makes fruit useless for canning, and rot and lower oil quality after microbes enter.",
+   "ar": "اليرقات تتغذى على ثمار الزيتون فقط. الضرر: لسعات وضع البيض على سطح الثمرة وتساقط الثمار وتدمير اللب بحيث لا تصلح للتعليب، وتعفن وانخفاض جودة الزيت بعد دخول الميكروبات."
+  },
+  "spread": {
+   "en": "Native to eastern Africa; the most damaging olive pest in southern Europe, North Africa and the Middle East. Uncontrolled, it has caused losses of up to 80% of oil value, and can destroy 100% of some table olive varieties. Pupae overwinter in soil; in spring adults lay eggs in unharvested fruit.",
+   "ar": "موطنها شرق أفريقيا، وهي أشد آفات الزيتون ضررا في جنوب أوروبا وشمال أفريقيا والشرق الأوسط. دون مكافحة تسببت في خسائر حتى 80% من قيمة الزيت وقد تدمر 100% من بعض أصناف زيتون المائدة. تقضي العذارى الشتاء في التربة وتضع الحشرات في الربيع بيضها في الثمار المتروكة."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "ucipm-olive-fly"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "tylcv",
+  "kind": "viral",
+  "name_ar": "فيروس تجعد واصفرار أوراق الطماطم",
+  "name_en": "Tomato yellow leaf curl virus (TYLCV)",
+  "name_sci": "Tomato yellow leaf curl virus",
+  "hosts": [
+   "tomato",
+   "bean",
+   "طماطم",
+   "فاصوليا"
+  ],
+  "symptoms": {
+   "en": "Infected plants are stunted and upright, with small leaves that curl upward, crumple and turn yellow between veins and at margins. Internodes shorten giving a bushy look. Flowers often drop. Fruit production falls sharply, with losses of 100% in heavily infected fields.",
+   "ar": "النباتات المصابة قزمة منتصبة، أوراقها صغيرة تلتف لأعلى وتتجعد وتصفر بين العروق وعلى الحواف. تقصر السلاميات فتبدو شجيرية. تسقط الأزهار غالبا وينخفض الإنتاج بشدة وقد تصل الخسارة إلى 100% في الحقول شديدة الإصابة."
+  },
+  "spread": {
+   "en": "A geminivirus spread by Bemisia whiteflies. Tomato is the host where it builds up fastest; other solanaceous crops can carry it without symptoms, as can weeds such as nightshade.",
+   "ar": "فيروس من الجيمني فيروسات تنقله الذبابة البيضاء. الطماطم أسرع عائل لتراكمه، وقد تحمله محاصيل باذنجانية أخرى وحشائش مثل عنب الذيب دون أعراض."
+  },
+  "prevention": {
+   "en": "A tomato-free period lowers virus and whitefly build-up (UC IPM describes this for California).",
+   "ar": "فترة خالية من الطماطم تقلل تراكم الفيروس والذبابة (تصف UC IPM ذلك لكاليفورنيا)."
+  },
+  "control": {
+   "cultural_mechanical": null,
+   "biological": null,
+   "chemical": {
+    "en": "Not applicable to the virus itself; control targets the whitefly vector. See whitefly record.",
+    "ar": "لا ينطبق على الفيروس نفسه؛ المكافحة تستهدف ناقله الذبابة البيضاء. انظر سجل الذبابة البيضاء."
+   }
+  },
+  "sources": [
+   "ucipm-tylcv"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "fusarium-wilt-tomato",
+  "kind": "fungal",
+  "name_ar": "ذبول فيوزاريوم الطماطم",
+  "name_en": "Fusarium wilt of tomato",
+  "name_sci": "Fusarium oxysporum f. sp. lycopersici",
+  "hosts": [
+   "tomato",
+   "طماطم"
+  ],
+  "symptoms": {
+   "en": "Branches and their leaves turn yellow and wilt, sometimes on one side only (a yellow flag). Infected plants usually die. A dark brown vascular discoloration extends far up the stem. Symptoms often start at fruit sizing.",
+   "ar": "تصفر الأفرع وأوراقها وتذبل، أحيانا في جانب واحد فقط (علم أصفر). تموت النباتات المصابة عادة. يمتد تلون بني داكن في الأوعية لأعلى الساق. تبدأ الأعراض غالبا عند تكوّن الثمار."
+  },
+  "spread": {
+   "en": "The fungus enters through rootlets and invades the xylem. It survives for years in soil as spores. Long-distance spread is by seed, transplants and soil on machinery. Favoured by warm weather. It infects only tomato and has three races. Symptoms resemble Verticillium wilt and may need lab culture to confirm.",
+   "ar": "يدخل الفطر من الجذور الدقيقة ويغزو الخشب ويعيش سنوات في التربة كجراثيم. ينتشر لمسافات بعيدة بالبذور والشتلات والتربة العالقة بالآلات. يفضل الطقس الدافئ. يصيب الطماطم فقط وله ثلاث سلالات. تشبه أعراضه ذبول فيرتسيليوم وقد يلزم التأكد معمليا."
+  },
+  "prevention": {
+   "en": "Use resistant varieties (common for race 1, many for race 2). Clean farm equipment. Avoid root-knot nematode, whose feeding can break resistance.",
+   "ar": "استخدم أصنافا مقاومة (شائعة للسلالة 1 وكثير منها للثانية). نظف آلات المزرعة. تجنب نيماتودا تعقد الجذور لأن تغذيتها قد تكسر المقاومة."
+  },
+  "control": {
+   "cultural_mechanical": {
+    "en": "Rotate out of tomato for several years; this lowers inoculum but the fungus is long-lived.",
+    "ar": "الدورة الزراعية بعيدا عن الطماطم عدة سنوات تقلل اللقاح لكن الفطر طويل البقاء."
+   },
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "ucipm-fusarium"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "powdery-mildew-cucurbits",
+  "kind": "fungal",
+  "name_ar": "البياض الدقيقي في القرعيات",
+  "name_en": "Powdery mildew of cucurbits",
+  "name_sci": "Podosphaera xanthii (=Sphaerotheca fuliginea); Golovinomyces cichoracearum",
+  "hosts": [
+   "cucumber",
+   "squash",
+   "melon",
+   "cantaloupe",
+   "watermelon",
+   "خيار",
+   "كوسة",
+   "شمام",
+   "كانتلوب",
+   "بطيخ"
+  ],
+  "symptoms": {
+   "en": "Pale yellow spots on stems, petioles and leaves grow into white, fluffy, powdery patches. Leaves become dull and yellow, may wilt in afternoon heat, and finally turn brown and papery. Less common on watermelon.",
+   "ar": "بقع صفراء شاحبة على الساق والأعناق والأوراق تكبر لتصبح طبقة بيضاء زغبية مسحوقية. تفقد الأوراق لمعانها وتصفر وقد تذبل في حر العصر ثم تصبح بنية ورقية. أقل شيوعا في البطيخ."
+  },
+  "spread": {
+   "en": "Overwinters on weeds; spores travel long distances by air. Infection is favoured by high humidity (50-90%); disease is favoured by vigorous growth and moderate temperatures.",
+   "ar": "يقضي الشتاء على الحشائش وتنتقل جراثيمه بالهواء لمسافات طويلة. تساعد الرطوبة العالية (50-90%) على العدوى، ويساعد النمو القوي والحرارة المعتدلة على المرض."
+  },
+  "prevention": {
+   "en": "Plant resistant varieties, keep good sanitation, control weeds.",
+   "ar": "زراعة أصناف مقاومة، والنظافة الجيدة، ومكافحة الحشائش."
+  },
+  "control": {
+   "cultural_mechanical": {
+    "en": "Monitor from the vegetative stage through fruit development, even on resistant varieties, since resistance-breaking races exist.",
+    "ar": "المراقبة من مرحلة النمو الخضري حتى تكوّن الثمار حتى في الأصناف المقاومة لوجود سلالات تكسر المقاومة."
+   },
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. The source lists California products and doses only; they do not apply to Egypt. Resistance to strobilurin fungicides is documented, so modes of action must be alternated. Egyptian registration not verified.",
+    "ar": "غير معروض. المصدر يسرد منتجات وجرعات كاليفورنيا فقط ولا تنطبق على مصر. مقاومة مبيدات الستروبيلورين موثقة لذا يجب التبديل بين طرق العمل. لم يتم التحقق من التسجيل في مصر."
+   }
+  },
+  "sources": [
+   "ucipm-pm-cucurbit"
+  ],
+  "reviewed": "2026-12-06"
+ },
+ {
+  "id": "root-knot-nematode",
+  "kind": "nematode",
+  "name_ar": "نيماتودا تعقد الجذور",
+  "name_en": "Root-knot nematodes",
+  "name_sci": "Meloidogyne spp.",
+  "hosts": [
+   "tomato",
+   "vegetables",
+   "fruit trees",
+   "طماطم",
+   "خضر",
+   "أشجار فاكهة"
+  ],
+  "symptoms": {
+   "en": "Galls or swellings on roots; washed roots look gnarled. Above ground: wilting in the hottest part of the day despite enough soil moisture, loss of vigour, yellowing leaves. Plants grow slowly with fewer and smaller leaves and fruit. Galls differ from legume nitrogen nodules, which rub off easily.",
+   "ar": "أورام أو انتفاخات على الجذور، والجذور المغسولة تبدو ملتوية. فوق الأرض: ذبول في أشد ساعات الحر رغم كفاية رطوبة التربة، وضعف النمو واصفرار الأوراق. تنمو النباتات ببطء بأوراق وثمار أقل وأصغر. تختلف الأورام عن عقد التثبيت الآزوتي في البقوليات التي تُزال بسهولة."
+  },
+  "spread": {
+   "en": "Nematodes spend most of their active life inside root galls and can go from egg to egg-laying adult in 3-4 weeks in warm moist soil. Worst in warm, irrigated, sandy soils. Damaged roots are open to other pathogens.",
+   "ar": "تقضي النيماتودا معظم حياتها النشطة داخل أورام الجذور وقد تكمل الدورة من البيضة إلى بالغة واضعة للبيض في 3 إلى 4 أسابيع في تربة دافئة رطبة. الضرر أشد في التربة الرملية الدافئة المروية. الجذور المتضررة معرضة لمسببات أمراض أخرى."
+  },
+  "prevention": null,
+  "control": {
+   "cultural_mechanical": {
+    "en": "Confirm with root and soil samples sent to a laboratory. A species resistant to one Meloidogyne species may still be susceptible to others.",
+    "ar": "التأكد بعينات جذور وتربة تُرسل لمعمل. النبات المقاوم لنوع من الميلويدوجين قد يكون قابلا للإصابة بأنواع أخرى."
+   },
+   "biological": null,
+   "chemical": {
+    "en": "Not shown. Locally registered products for Egypt have not been verified yet.",
+    "ar": "غير معروض. لم يتم بعد التحقق من المنتجات المسجلة محليا في مصر."
+   }
+  },
+  "sources": [
+   "ucipm-rkn"
+  ],
+  "reviewed": "2026-12-06"
+ }
 ]

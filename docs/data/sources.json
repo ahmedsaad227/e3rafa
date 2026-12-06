@@ -1,6 +1,194 @@
 [
-{"id":"fao-faw-ipm-myanmar","org":"FAO","title":"Integrated Fall Armyworm (FAW) Management (FAO Myanmar leaflet)","url":"https://openknowledge.fao.org/server/api/core/bitstreams/b05c8901-0886-42db-8f4f-df2bdf761047/content","license":"CC BY-NC-SA 3.0 IGO","retrieved":"2026-12-06"},
-{"id":"fao-faw-page","org":"FAO","title":"Fall Armyworm, Pest and Pesticide Management","url":"https://www.fao.org/pest-and-pesticide-management/ipm/fall-armyworm/en/","license":"FAO site terms","retrieved":"2026-12-06"},
-{"id":"fao-locust-page","org":"FAO","title":"Desert Locust, Pest and Pesticide Management","url":"https://www.fao.org/pest-and-pesticide-management/ipm/desert-locust/en/","license":"FAO site terms","retrieved":"2026-12-06"},
-{"id":"irac-tuta-bmp","org":"IRAC","title":"Best Management Practices to Control Tuta absoluta and Recommendations to Manage Insect Resistance (v6, 2017)","url":"https://irac-online.org/documents/bmpsbackground-controlling-tuta-absoluta-managing-resistance/","license":"IRAC publication, cited not copied","retrieved":"2026-12-06"}
+ {
+  "id": "fao-faw-ipm-myanmar",
+  "org": "FAO",
+  "title": "Integrated Fall Armyworm (FAW) Management (FAO Myanmar leaflet)",
+  "url": "https://openknowledge.fao.org/server/api/core/bitstreams/b05c8901-0886-42db-8f4f-df2bdf761047/content",
+  "license": "CC BY-NC-SA 3.0 IGO",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-faw-page",
+  "org": "FAO",
+  "title": "Fall Armyworm, Pest and Pesticide Management",
+  "url": "https://www.fao.org/pest-and-pesticide-management/ipm/fall-armyworm/en/",
+  "license": "FAO site terms",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-locust-page",
+  "org": "FAO",
+  "title": "Desert Locust, Pest and Pesticide Management",
+  "url": "https://www.fao.org/pest-and-pesticide-management/ipm/desert-locust/en/",
+  "license": "FAO site terms",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "irac-tuta-bmp",
+  "org": "IRAC",
+  "title": "Best Management Practices to Control Tuta absoluta (v6, 2017)",
+  "url": "https://irac-online.org/documents/bmpsbackground-controlling-tuta-absoluta-managing-resistance/",
+  "license": "cited, not copied",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "eppo-rhycfe",
+  "org": "EPPO",
+  "title": "EPPO Datasheet: Rhynchophorus ferrugineus",
+  "url": "https://gd.eppo.int/taxon/RHYCFE/datasheet",
+  "license": "EPPO Global Database terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "eppo-spodli",
+  "org": "EPPO",
+  "title": "EPPO Datasheet: Spodoptera littoralis",
+  "url": "https://gd.eppo.int/taxon/SPODLI/datasheet",
+  "license": "EPPO Global Database terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "eppo-bemita",
+  "org": "EPPO",
+  "title": "EPPO Datasheet: Bemisia tabaci",
+  "url": "https://gd.eppo.int/taxon/BEMITA/datasheet",
+  "license": "EPPO Global Database terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "eppo-certca",
+  "org": "EPPO",
+  "title": "EPPO Datasheet: Ceratitis capitata",
+  "url": "https://gd.eppo.int/taxon/CERTCA/datasheet",
+  "license": "EPPO Global Database terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "ucipm-olive-fly",
+  "org": "UC IPM",
+  "title": "Olive Fruit Fly (Olive, Pest Management Guidelines)",
+  "url": "https://ipm.ucanr.edu/agriculture/olive/olive-fruit-fly/",
+  "license": "UC ANR copyright, facts paraphrased and cited",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "ucipm-tylcv",
+  "org": "UC IPM",
+  "title": "Tomato Yellow Leaf Curl (Tomato, Pest Management Guidelines)",
+  "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+  "license": "UC ANR copyright, facts paraphrased and cited",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "ucipm-fusarium",
+  "org": "UC IPM",
+  "title": "Fusarium Wilt (Tomato, Pest Management Guidelines)",
+  "url": "https://ipm.ucanr.edu/agriculture/tomato/fusarium-wilt/",
+  "license": "UC ANR copyright, facts paraphrased and cited",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "ucipm-pm-cucurbit",
+  "org": "UC IPM",
+  "title": "Powdery Mildew (Cucurbits, Pest Management Guidelines)",
+  "url": "https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/",
+  "license": "UC ANR copyright, facts paraphrased and cited",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "ucipm-rkn",
+  "org": "UC IPM",
+  "title": "Root Knot Nematodes (Home and Landscape)",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/root-knot-nematodes/",
+  "license": "UC ANR copyright, facts paraphrased and cited",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-1379",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Solanum lycopersicum (id 1379)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1379",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-2114",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Triticum aestivum (id 2114)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2114",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-2175",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Zea mays (id 2175)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2175",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-1553",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Olea europaea (id 1553)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1553",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-1971",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Solanum tuberosum (id 1971)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1971",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-1574",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Oryza sativa (id 1574)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1574",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-720",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Citrus sinensis (id 720)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=720",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-817",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Cucumis sativus (id 817)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=817",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-ecocrop-1673",
+  "org": "FAO",
+  "title": "Ecocrop data sheet: Phoenix dactylifera (id 1673)",
+  "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1673",
+  "license": "FAO Ecocrop terms (to verify), cited with attribution",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "arc-wheat-2025",
+  "org": "Agricultural Research Center (Egypt), as reported by Elwatan News",
+  "title": "«البحوث الزراعية» يوصي بمواعيد زراعة القمح للموسم الجديد (20 Oct 2025)",
+  "url": "https://www.elwatannews.com/news/details/8157805",
+  "license": "news report of official recommendation; original ARC document not yet located",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "id": "fao-datepalm-ch4",
+  "org": "FAO",
+  "title": "Chapter IV: Climatic requirements of date palm (Zaid & de Wet)",
+  "url": "https://www.fao.org/4/Y4360E/y4360e08.htm",
+  "license": "FAO terms",
+  "retrieved": "2026-12-06"
+ }
 ]
