@@ -18,7 +18,11 @@ Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
 | Cucumber | arc-cucumber-2019 | environment, seed quantity, beds and trellising, fertiliser, greenhouse ventilation, fruit deformities and deficiency, varieties, harvest, yield, storage, 5 seasons |
 | Potato | arc-potato-2019 | varieties by maturity and by use, climate, seed rate, planting methods, fertiliser, maturity and harvest, 3 seasons |
 | Citrus (on the orange record) | arc-citrus-2019 | varieties by region, seedling standards, orchard establishment, soil and water limits, deficiency symptoms, physiological disorders, pruning, irrigation |
+| Rice | arc-rice-2024 (ARC Field Crops Research Institute, 2024) | varieties with yields and durations, super varieties and water saving, nursery, transplanting, fertiliser splits, broadcast rice, blood worm and stem borer thresholds, 3 sowing windows |
 | Date palm | arc-datepalm-2020 | varieties by region, spacing and density, offshoots, pollination, pruning, irrigation, yield per palm, harvest and post-harvest |
+
+## Source not yet used
+- Rice bulletin 1014 (2006) on vercon.sci.eg: readable as text, but superseded by the 2024 ARC recommendation now in the data. Kept out on purpose.
 
 ## Deliberately not shown
 - No chemical product, dose or active-ingredient rate anywhere. The ARC bulletins contain full pesticide and herbicide tables; none of it is reproduced. Every pest card says Egyptian registration is not verified.
@@ -33,6 +37,6 @@ Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
 Rice and olive bulletins (sources located, not yet read), citrus pests, weeds, nutrient deficiencies as their own records, trees phase (mango, grape, apple, pomegranate, fig, banana, peach, apricot, pear, ornamentals, forest trees), Supabase schema and RLS, Cloudflare Worker and Gemini vision, MY FARM, smart calendar, MI'ZAR AI, Android build, photos.
 
 ## Source notes for the next pass
-- Rice: the ARC/Central Administration for Agricultural Extension bulletin 1014 on vercon.sci.eg (http://www.vercon.sci.eg/indexUI/uploaded/Riceproduction1014/riceproduction.htm) is readable as text but dated 2006 (varieties Giza 177/178, Sakha 101-104, yields to 2005). Use it only with its publication year shown, and prefer a newer rice bulletin if one can be found; the misrelzraea portal has rice monthly notes but no full bulletin PDF so far.
+- Rice: DONE from the 2024 ARC Field Crops Research Institute page. The older bulletin 1014 on vercon.sci.eg (http://www.vercon.sci.eg/indexUI/uploaded/Riceproduction1014/riceproduction.htm) was not used: it is dated 2006 and its varieties and figures are superseded.
 - Olive: vercon.sci.eg/extpub/Book.asp?TitleV=7202002 and kenanaonline.com/users/Caaes/downloads/78586. Not fetched yet.
 - Potato, citrus and date palm PDFs extract with letter-order corruption; read rendered pages as images when an exact number or name matters.

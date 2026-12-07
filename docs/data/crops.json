@@ -635,10 +635,89 @@
   },
   "ecocrop_id": 1574,
   "sources": [
-   "fao-ecocrop-1574"
+   "fao-ecocrop-1574",
+   "arc-rice-2024"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt - المشتل",
+    "ar": "النص الأول من مايو. المساحة المطلوبة من 1.5 إلى 2 قيراط مشتل للفدان، و50 إلى 60 كجم تقاوى تكفي لزراعة قيراطين.",
+    "en": "The first third of May. Nursery area needed is 1.5-2 qirat per feddan, and 50-60 kg of seed is enough for two qirat.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "country": "مصر / Egypt - الشتل في الأرض المستديمة (معظم الأصناف)",
+    "ar": "خلال شهر مايو.",
+    "en": "During May.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "country": "مصر / Egypt - أصناف السوبر",
+    "ar": "أول يونيو.",
+    "en": "The first of June.",
+    "source": "arc-rice-2024"
+   }
+  ],
+  "aliases": [
+   "أرز",
+   "rice"
+  ],
+  "scope": {
+   "ar": "مصر: توصية معهد بحوث المحاصيل الحقلية لموسم 2024 (شتل وبدار). النشرة القديمة رقم 1014 (2006) لم تُستخدم لأن أرقامها وأصنافها تجاوزتها هذه التوصية.",
+   "en": "Egypt: Field Crops Research Institute recommendation for the 2024 season (transplanted and broadcast). The older bulletin 1014 (2006) was not used because this recommendation supersedes its varieties and figures."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف وإنتاجيتها · Varieties and yields",
+    "h_en": "Varieties and yields",
+    "ar": "جيزة 177: قصير الحبوب، 3.5 إلى 4 طن للفدان، 125 يوما من الزراعة للحصاد، قصير الساق، يجود في الأراضي عالية الخصوبة ولا يُنصح به في الأراضي الملحية. جيزة 178: قصير الحبوب، 4 إلى 5 أطنان، 135 يوما، يجود في الأراضي الخصبة والملحية حديثة الاستصلاح وعند مشاكل جودة مياه الري. سخا 101: أكثر من 5 أطنان، 140 يوما، أراض خصبة ومتوسطة الخصوبة. جيزة 181: طويل الحبوب، 4 إلى 5 أطنان، 145 يوما. سخا 104: 4 إلى 5 أطنان، 135 يوما، للأراضي الملحية حديثة الإصلاح ومياه الري المخلوطة. سخا 108: قصير عريض الحبوب، 4.5 إلى 5 أطنان، ارتفاع 90 إلى 95 سم، 135 يوما، تصافي التبييض 72%، حساسية متوسطة للملوحة، وبديل جيد لسخا 101. جيزة 182: طويل الحبوب، 4 إلى 5 أطنان، 125 يوما، مبكر النضج.",
+    "en": "Giza 177: short grain, 3.5-4 t per feddan, 125 days to harvest, short straw, best on highly fertile soil and not advised on saline land. Giza 178: short grain, 4-5 t, 135 days, suited to fertile and newly reclaimed saline soils and to poor or mixed irrigation water. Sakha 101: over 5 t, 140 days, fertile and medium-fertility soils. Giza 181: long grain, 4-5 t, 145 days. Sakha 104: 4-5 t, 135 days, for newly reclaimed saline soils and mixed irrigation water. Sakha 108: short wide grain, 4.5-5 t, 90-95 cm tall, 135 days, 72% milling outturn, moderately salt sensitive, a good replacement for Sakha 101. Giza 182: long grain, 4-5 t, 125 days, early maturing.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "أصناف السوبر · Super varieties",
+    "h_en": "Super varieties",
+    "ar": "أصناف السوبر المبشرة مثل سوبر 300 توفّر نحو ثلث المياه التي تستهلكها الأصناف التقليدية وتتحمل العطش مدة تصل إلى 8 أيام، بينما لا تستمر الأصناف العادية دون ماء. سخا سوبر 300 يطول إلى 137 يوما عند زراعته في الأسبوع الأخير من مايو ويحتاج 100 كجم يوريا أو 200 كجم سلفات نشادر للفدان، ويتحمل العطش حتى 12 يوما.",
+    "en": "Super varieties such as Super 300 use about a third less water than traditional varieties and tolerate up to 8 days without water, where ordinary varieties do not survive. Sakha Super 300 stretches to 137 days when sown in the last week of May and needs 100 kg urea or 200 kg ammonium sulphate per feddan, tolerating drought up to 12 days.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "المشتل · Nursery",
+    "h_en": "Nursery",
+    "ar": "يضاف 4 كجم سوبر فوسفات لكل قيراط قبل الحرث، ثم 3 كجم يوريا أو 6 كجم سلفات نشادر لكل قيراط، وبعد التلويط 1 كجم كبريتات زنك لكل قيراط مشتل مخلوطة بالرمل أو التراب الناعم. تُنقع التقاوي من يوم إلى يومين ولا تزيد، ثم تُكمَّر يوما أو يومين، ثم تُنثر في المشتل.",
+    "en": "Apply 4 kg superphosphate per qirat before ploughing, then 3 kg urea or 6 kg ammonium sulphate per qirat, and after levelling 1 kg zinc sulphate per qirat mixed with sand or fine soil. Soak the seed one to two days and no longer, incubate it another one or two days, then broadcast it in the nursery.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "الشتل في الأرض المستديمة · Transplanting",
+    "h_en": "Transplanting",
+    "ar": "بعد ملخ الشتلات تُحرث الأرض وتُسوّى جيدا بحرثتين متعامدتين مع 150 كجم سوبر فوسفات للفدان. تُفصص الشتلات ويحتوي الكن الواحد على 4 أو 5 عيدان، مع مراعاة المسافة بين الشتلات.",
+    "en": "After lifting the seedlings the field is ploughed and levelled well with two perpendicular ploughings plus 150 kg superphosphate per feddan. Seedlings are separated so each hill holds four or five plants, with proper spacing between hills.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "التسميد · Fertilisation",
+    "h_en": "Fertilisation",
+    "ar": "للأرز المشتل: الدفعة الأولى من السماد النيتروجيني بعد 15 يوما من الشتل، والثانية بعد 35 يوما بمعدل 75 كجم يوريا، وبعد 50 يوما 50 كجم سلفات بوتاسيوم، وبعد 65 يوما رش العناصر الصغرى (حديد وزنك ومنجنيز ونحاس)، وبعد 75 يوما 50 كجم يوريا للفدان. في الأراضي العادية يضاف السماد على ثلاث دفعات: الثلث الأول على الشراقي قبل الري مباشرة، ثم الدفعات التالية بعد 20 إلى 25 يوما. في الأراضي الملحية تُقسم الدفعات على 15 و30 إلى 35 و45 إلى 50 يوما من الشتل. ويُنصح بإضافة 10 كجم سلفات زنك للحقل المستديم بعد التلويط، أو الرش بزنك مخلبي عند عدم إضافته.",
+    "en": "For transplanted rice: the first nitrogen split 15 days after transplanting, the second at 35 days at 75 kg urea, then 50 kg potassium sulphate at 50 days, a micronutrient spray (iron, zinc, manganese, copper) at 65 days, and 50 kg urea per feddan at 75 days. On normal soils nitrogen goes on in three splits: the first third on the eastern side (sharqi) just before irrigation, the rest 20-25 days later. On saline soils the splits move to 15, 30-35 and 45-50 days after transplanting. Applying 10 kg zinc sulphate per feddan after levelling is advised, or a chelated zinc spray where it was not applied.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "الأرز البدار · Broadcast rice",
+    "h_en": "Broadcast rice",
+    "ar": "معدل التقاوي 60 كجم أرز شعير للفدان مع النقع والتكبير قبل النثر. تُعد الأرض كما في المشتل مع إضافة 10 م3 سماد بلدي و25 كجم سلفات زنك للفدان.",
+    "en": "Seed rate is 60 kg paddy per feddan, soaked and incubated before broadcasting. Land is prepared as for the nursery with 10 m3 farmyard manure and 25 kg zinc sulphate per feddan.",
+    "source": "arc-rice-2024"
+   },
+   {
+    "h_ar": "آفات الأرز · Rice pests",
+    "h_en": "Rice pests",
+    "ar": "الديدان الدموية (هاموش الأرز): تصيب بادرات المشتل والأرز البدار خاصة في الأراضي الملحية؛ الوقاية بنقع التقاوي وتكميرها جيدا لسرعة نمو البادرات، وعدم غمر الأرض بالمياه إلا قبل الزراعة مباشرة لتقليل وضع البيض على سطح الماء. ثاقبة الساق (دودة القصب الصغيرة): تُعالج عند وصول القلوب الميتة إلى 10% أو أكثر، بعد نحو 40 يوما من الزراعة، مع عدم صرف المياه إلا بعد أسبوع من المعالجة، وتُكرر المعاملة قبل طرد السنابل عند استمرار الإصابة خاصة في جيزة 178 وياسمين. المنتجات والمعدلات في التوصية لم تُنقل لأن التسجيل المصري لم يُتحقق منه بعد.",
+    "en": "Blood worms (rice midge): attack nursery seedlings and broadcast rice, especially on saline soils; prevention is soaking and incubating seed so seedlings grow fast, and not flooding the field except just before planting, which cuts egg-laying on the water surface. Stem borer (small or whorl maggot borer): treat when dead hearts reach 10% or more, about 40 days after sowing, keep the water in for a week after treatment, and repeat before heading if attack continues, especially on Giza 178 and Jasmine. Products and rates in the recommendation are not reproduced because Egyptian registration has not been verified.",
+    "source": "arc-rice-2024"
+   }
+  ]
  },
  {
   "id": "orange",

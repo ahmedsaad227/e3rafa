@@ -12,5 +12,5 @@ const M=C.find(c=>c.id==="maize");assert(M.details.length>=10&&M.planting.length
 const CU=C.find(c=>c.id==="cucumber");assert(CU.planting.length===5&&CU.details.length>=8);
 assert.equal(C.find(c=>c.id==="potato").planting.length,3);assert(C.find(c=>c.id==="potato").details.length>=6);
 assert(C.find(c=>c.id==="orange").details.length>=8);assert.equal(search(C,"موالح")[0].id,"orange");assert.equal(search(C,"نخيل")[0].id,"date-palm");
-assert(C.find(c=>c.id==="date-palm").details.length>=8);assert(!/leaves leaves/.test(JSON.stringify(P)));
+assert(C.find(c=>c.id==="date-palm").details.length>=8);const RI=C.find(c=>c.id==="rice");assert(RI.details.length>=6&&RI.planting.length===3&&RI.sources.includes("arc-rice-2024"));assert(!/leaves leaves/.test(JSON.stringify(P)));
 console.log("ok",P.length,"pests",C.length,"crops",S.size,"sources");
