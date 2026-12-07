@@ -987,8 +987,8 @@
   "reviewed": "2026-12-06",
   "planting": [],
   "notes": {
-   "en": "FAO: date palm grows in arid and semi-arid regions with long hot summers, little rain and very low humidity at ripening. Growth stops below 7 C, is optimal near 32 C; it tolerates about 56 C for several days under irrigation and temperatures below 0 C, but metabolic damage starts after cold spells below 0 C and pinna margins yellow at -6 C.",
-   "ar": "الفاو: ينمو نخيل البلح في المناطق الجافة وشبه الجافة ذات الصيف الطويل الحار والمطر القليل والرطوبة المنخفضة جدا وقت النضج. يتوقف النمو تحت 7 درجات مئوية ويبلغ أمثله قرب 32 درجة، ويتحمل نحو 56 درجة لعدة أيام مع الري وكذلك ما دون الصفر، لكن البرد المستمر تحت الصفر يسبب اضطرابا أيضيا وتصفر حواف الوريقات عند -6 درجات."
+   "ar": "ينمو نخيل البلح في المناطق الجافة وشبه الجافة ذات الصيف الطويل الحار والمطر القليل والرطوبة المنخفضة وقت النضج. يتوقف النمو تحت نحو 7 م ويبلغ أسرعه قرب 32 م، ويتحمل نحو 56 م لعدة أيام مع توفر الري، والبرد تحت الصفر يضر الأنسجة وتصفر حواف الوريقات قرب -6 م. الأرقام من سجل إيكوكرب وهي قيم عامة وليست توصية لمصر.",
+   "en": "Date palm grows in arid and semi-arid regions with long hot summers, little rain and very low humidity while the fruit ripens. Growth stops below about 7 C and is fastest near 32 C; palms take about 56 C for several days if irrigated, and cold below 0 C damages tissue, with leaflet margins yellowing near -6 C. The figures come from the Ecocrop record and are general values, not Egyptian recommendations."
   },
   "aliases": [
    "نخيل",
