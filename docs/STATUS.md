@@ -25,6 +25,9 @@ Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
 ## Source not yet used
 - Rice bulletin 1014 (2006) on vercon.sci.eg: readable as text, but superseded by the 2024 ARC recommendation now in the data. Kept out on purpose.
 
+| Mango | arc-mango-2022 | environment, frost protection, orchard and seedlings, irrigation, organic manure, bearing-tree fertiliser table, hoeing, pruning, varieties, harvest and ripening, alternate bearing. No planting date or spacing is stated in the bulletin, so both fields stay empty |
+| Grape | vercon-grape-training, arc-grape-grafting-633 | training and trellis systems, head and cane training, grafting methods and timings, grafting bearing vines. Planting dates, fertilisation and harvest held: bulletin 1118 is not available from an official host |
+
 ## Deliberately not shown
 - No chemical product, dose or active-ingredient rate anywhere. The ARC bulletins contain full pesticide and herbicide tables; none of it is reproduced. Every pest card says Egyptian registration is not verified.
 - No diagnosis. No camera input yet.
