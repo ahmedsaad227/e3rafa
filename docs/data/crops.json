@@ -1586,84 +1586,84 @@
   },
   "details": [
    {
-    "h_ar": "المكانة الاقتصادية والتوزيع في أسيوط · Economic weight",
+    "h_ar": "المكانة الاقتصادية والتوزيع في أسيوط",
     "h_en": "Economic weight",
     "ar": "الرمان من المحاصيل التصديرية المهمة ويعتمد عليه كثير من المزارعين كمصدر أساسي للدخل. محافظة أسيوط لها ميزة في هذا المحصول، والمساحة المنزرعة داخل دائرة المحافظة تقدر بنحو 12000 فدان، وتتركز في مراكز البداري وساحل سليم والفتح وصدفا ومنفلوط.",
     "en": "Pomegranate is an export crop that many farmers rely on as their main income. Assiut governorate has an advantage in it, with about 12,000 feddans planted within the governorate, concentrated in the Badari, Sahel Selim, Fath, Sedfa and Manfalout districts.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "الأصناف السائدة · Main varieties",
+    "h_ar": "الأصناف السائدة",
     "h_en": "Main varieties",
     "ar": "الصنف المنفلوطي متأخر النضج وينضج في أواخر سبتمبر وأول أكتوبر. والصنف الأسيوطي مبكر النضج وينضج في أواخر يوليو وأول أغسطس، وهو منخفض السكريات ومرتفع الحموضة، ويتركز في عزبة الأسيوطي بمركز الفتح.",
     "en": "Manfalouty ripens late, in late September and early October. Assiuty ripens early, in late July and early August; it is low in sugars and high in acidity, and is concentrated in Azbat Assiuty in the Fath district.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "التقليم الشتوي · Winter pruning",
+    "h_ar": "التقليم الشتوي",
     "h_en": "Winter pruning",
     "ar": "في يناير يجري التقليم الشتوي بفتح قلب الشجرة للضوء والتهوية، وإزالة الأفرع الجافة والمصابة والمكسورة وإزالة السرطانات، ثم تُرش الأشجار بعد التقليم. وفي فبراير تُستكمل عمليات الخدمة الشتوية في الحدائق مثل التقليم والرش.",
     "en": "In January the winter pruning opens the centre of the tree to light and air, removes dry, diseased and broken branches and removes suckers, and trees are sprayed after pruning. In February the remaining winter operations are completed, such as pruning and spraying.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "التسميد والري خلال الموسم · Fertilisation through the season",
+    "h_ar": "التسميد والري خلال الموسم",
     "h_en": "Fertilisation through the season",
     "ar": "في مارس يُسمد الشجر حسب العمر ثم يُروى، مع متابعة النموات الحديثة وفحص دوري لظهور المن. وفي مايو تُضاف الدفعة الثانية مع رش العناصر الصغرى والكالسيوم المخلبي، وتُفحص الأوراق ضد الحشرات والأكاروسات. وفي يوليو تُضاف الدفعة الثالثة مع الري. وتُنظم الرية بانتظام لأن العطش يؤدي إلى تشقق الثمار.",
     "en": "In March trees are fertilised according to age and then irrigated, with follow-up on new growth and regular checks for aphid. In May the second dose goes on with a spray of micronutrients and chelated calcium, and leaves are checked against insects and mites. In July the third dose goes on with irrigation. Irrigation is kept regular because letting trees go dry leads to fruit cracking.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "الخف ومتابعة الثمار · Thinning and fruit follow-up",
+    "h_ar": "الخف ومتابعة الثمار",
     "h_en": "Thinning and fruit follow-up",
     "ar": "في يونيو يجري خف الأزهار الحديثة وتقليل عدد الثمار مع ترك ثمرة إلى ثمرتين على العنقود. وفي يوليو تُتابع الأشجار من تعرض الثمار لأشعة الشمس التي تؤدي إلى لفحة الشمس وغيرها من الأمراض الفطرية والحشرية، ويُنتظم الري مع فحص دوري لدودة ثمار الرمان.",
     "en": "In June recent flowers are thinned and fruit numbers reduced, leaving one or two fruits per cluster. In July trees are watched for sun exposure of the fruit, which brings sunburn and other fungal and insect problems, irrigation is kept even, and pomegranate fruit worm is checked for regularly.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "الحصاد · Harvest",
+    "h_ar": "الحصاد",
     "h_en": "Harvest",
     "ar": "يبدأ جمع المحصول في سبتمبر عند وصول الثمار إلى مرحلة النضج مع مراعاة انتظام الري، ويستمر الجمع خلال أكتوبر ونوفمبر.",
     "en": "Picking starts in September as fruit reaches maturity, with irrigation kept even, and continues through October and November.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "الإنتاجية · Yield",
+    "h_ar": "الإنتاجية",
     "h_en": "Yield",
     "ar": "النشرة تذكر إنتاجية إرشادية: 6 إلى 8 أطنان ثمار للفدان للأشجار الأقل من 7 سنوات، ونحو 12 طنا للفدان للأشجار الأكبر من 7 سنوات.",
     "en": "The bulletin gives indicative yields of 6-8 tonnes of fruit per feddan for trees under seven years old, and about 12 tonnes per feddan for trees older than seven years.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "المواصفات التسويقية للتصدير · Marketing standards",
+    "h_ar": "المواصفات التسويقية للتصدير",
     "h_en": "Marketing standards",
     "ar": "الثمرة يجب أن تصل إلى النضج الكامل وصفات الصنف، وأن تكون خالية من الأضرار الميكانيكية مثل الكدمات والجروح، ومن الأضرار الفسيولوجية مثل التشقق ولفحة الشمس وسوء التلوين الداخلي، ومن الإصابات الفطرية والحشرية. ولا تقل نسبة السكريات عن 14% مع انخفاض الحموضة.",
     "en": "Fruit must reach full maturity and the variety's characters, and be free of mechanical damage such as bruising and cuts, of physiological damage such as cracking, sunburn and internal discolouration, and of fungal and insect injury. Sugars must be at least 14% with low acidity.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "التخزين · Storage",
+    "h_ar": "التخزين",
     "h_en": "Storage",
     "ar": "يمكن الاحتفاظ بالرمان شهرا أو شهرين في حرارة البيئة المحيطة، ويمكن تخزينه مدة أطول تصل إلى سبعة أشهر في حرارة بين صفر و5 مئوية ورطوبة بين 80 و85%. ويصبح العصير والرائحة أفضل كلما زادت مدة التخزين.",
     "en": "Pomegranate keeps one to two months at ambient temperature, and up to seven months at 0-5 C with 80-85% humidity. Juice and aroma improve the longer the fruit is stored.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "التغيرات المناخية وأثرها · Climate change",
+    "h_ar": "التغيرات المناخية وأثرها",
     "h_en": "Climate change",
     "ar": "النشرة تعرّف التغير المناخي بأنه تغير مؤثر طويل المدى في معدل حالة الطقس يشمل الحرارة والتساقط والرياح، وتذكر من أسبابه الطبيعية الدورة الشمسية ودورة المياه في المحيط، ومن أسبابه البشرية حرق الوقود الأحفوري وما ينتج عنه من غازات تحبس حرارة الشمس. ومن تبعاته تزايد الجفاف خاصة في أفريقيا، وتطرف الأمطار وخروجها عن مواعيدها، وارتفاع أسعار الغذاء مع انتقال مناطق الإنتاج، وزيادة الوفيات من الحرارة والأعاصير والفيضانات.",
     "en": "The bulletin defines climate change as a lasting change in weather patterns covering temperature, rainfall and wind, names natural causes such as the solar cycle and ocean water circulation and human causes such as burning fossil fuels and the gases that trap the sun's heat, and lists consequences: more drought especially in Africa, more extreme and mistimed rain, higher food prices as production areas shift, and more deaths from heat, storms and floods.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "توصيات مجابهة التغير المناخي · Adaptation advice",
+    "h_ar": "توصيات مجابهة التغير المناخي",
     "h_en": "Adaptation advice",
     "ar": "الحفاظ على مواعيد الري في الصباح الباكر أو المساء حتى لا تتعرض الأشجار للعطش الذي يؤدي إلى تشقق الثمار ونقص قيمتها. ومعالجات رش في مرحلة الإثمار لتقليل نسبة التشقق الذي يشوه منظر الثمار. ورش نترات البوتاسيوم للمساعدة في بناء جدار خلايا الثمار. ورش الثمار المعرضة للشمس بمحلول مخفف من الجير المطفى بمعدل 20 جراما للتر للمساعدة على الحماية من الكدمات والتشققات. وعلى مستوى السياسة: دمج البعد المناخي في خطط الوزارات، وخطط طوارئ للمحافظات المتأثرة، وإدارة الموارد المائية، والطاقة المتجددة، وإعادة تدوير المخلفات، وتعديل النمط الزراعي.",
     "en": "Keep irrigation in the early morning or evening so trees are never short of water, which cracks the fruit and cuts its value. Use ripening-stage sprays to reduce the cracking that spoils appearance. Spray potassium nitrate to help build fruit cell walls. Spray sun-exposed fruit with a dilute slaked-lime solution at 20 g per litre to help against bruising and cracking. At policy level: put climate into ministry plans, emergency plans for affected governorates, water-resource management, renewable energy, waste recycling and adjusting cropping patterns.",
     "source": "arc-pomegranate-assiut-2023"
    },
    {
-    "h_ar": "القيمة المضافة والفوائد · Added value",
+    "h_ar": "القيمة المضافة والفوائد",
     "h_en": "Added value",
     "ar": "من المنتجات ذات القيمة المضافة للرمان: العصير، والشربات، والدبس، والمربى، ومنتجات من القشرة مثل الحنة ومستحضرات البشرة، وأعلاف حيوانية من القشرة. والثمرة غنية بمضادات الأكسدة وفيتامين C.",
     "en": "Value-added products include juice, sherbet, molasses, jam, peel-based products such as henna and skin preparations, and animal feed from the peel. The fruit is rich in antioxidants and vitamin C.",
