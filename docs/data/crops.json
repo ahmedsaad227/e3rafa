@@ -1230,5 +1230,116 @@
     "source": "arc-datepalm-2020"
    }
   ]
+ },
+ {
+  "id": "mango",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "مانجو",
+  "name_en": "Mango",
+  "name_sci": "Mangifera indica",
+  "life_span": "perennial",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "arc-mango-2022"
+  ],
+  "reviewed": "2026-12-06",
+  "planting": [],
+  "aliases": [
+   "مانجو",
+   "mango",
+   "mangifera"
+  ],
+  "scope": {
+   "ar": "مصر: نشرة الإرشاد الزراعي 2022. النشرة لا تحدد ميعاد زراعة ثابتا ولا مسافات ثابتة للغرس في الأجزاء التي قُرئت، لذلك يظل حقلا مواعيد الزراعة والمسافات فارغين بدلا من تعبئتهما بالتخمين.",
+   "en": "Egypt: the 2022 extension bulletin. In the sections read, the bulletin gives no fixed planting date and no single spacing, so the planting-date and spacing fields stay empty rather than filled from memory."
+  },
+  "details": [
+   {
+    "h_ar": "الاحتياجات البيئية · Environment",
+    "h_en": "Environment",
+    "ar": "تنمو المانجو جيدا عند توفر الرطوبة الجوية والأرضية، لكن الرطوبة الجوية أثناء التزهير تمنع أو تعيق حرق حواف الأوراق وتساعد على انتشار الأمراض الفطرية مثل البياض الدقيقي، لذلك يُنصح بعدم الري في المساء وبتجنب الأمراض الفطرية في الصعيد. الأمطار خلال التزهير تغسل حبوب اللقاح وتنشط الحشرات، وقد يكون أثرها أقل في المناطق ذات الأمطار القليلة. الرياح تكسر الأغصان وتسقط الأزهار والثمار وتزيد تساقط الثمار وتقلل قيمتها التسويقية، ويُقلل ضررها بمصدات رياح حول الأشجار خاصة في الوجه البحري والغربية، تُزرع في صفين وعلى مسافات بالتبادل. الضوء أساسي: الأشجار تحتاج إلى 45% على الأقل من الضوء، والفرع المظلل من الداخل لا يعقد، والضوء مهم لتكوين صبغات الثمار، والتزهير يبدأ في الجهة القبلية الأكثر تعرضا للضوء.",
+    "en": "Mango grows well with adequate air and soil humidity, but high air humidity during flowering spreads fungal disease such as powdery mildew and harms leaf margins, so evening irrigation is avoided and fungal disease is watched in Upper Egypt. Rain during flowering washes off pollen and drives insect activity, though its effect is smaller in low-rainfall areas. Wind breaks branches, drops flowers and fruit, and lowers fruit quality; windbreaks around the orchard, especially in the Delta and the western region, planted in two staggered rows, reduce the damage. Light is essential: trees need at least 45% light, shaded inner branches do not set fruit, light drives fruit colour, and flowering starts on the side facing the light.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "الحماية من البرودة والصقيع · Frost protection",
+    "h_en": "Frost protection",
+    "ar": "أعراض البرد: اصفرار وتجدد الأفرع وتدليها على جانبي الفرع، وجفاف الأوراق وتحولها للون النحاسي، ويحدث الجفاف من أعلى الشجرة لأسفلها. وسائل الحماية: مصدات رياح في جهات هبوب الرياح، التحمل على زراعات النخيل، توفير رياح بالرشاشات فوق الأشجار في الأيام المتوقع فيها الصقيع، الري السريع ليلا، الزراعة تحت البيوت المحمية المغطاة بالبلاستيك الأبيض، التسميد الفوسفاتي مع الخدمة الشتوية، والتسميد المتوازن بالعناصر الكبرى والصغرى مع رش بعض المركبات التي تساعد على تقوية جدر الخلايا.",
+    "en": "Cold symptoms: yellowing, twig dieback drooping on both sides of the branch, leaves drying and turning copper coloured, with drying running from the top of the tree down. Protection: windbreaks on the windward side, interplanting with palms, overhead sprinklers on frost nights, fast night irrigation, growing under white plastic cover, phosphate fertiliser with the winter service, balanced macro and micronutrition, and sprays that strengthen cell walls.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "إنشاء البستان والشتلات · Orchard and seedlings",
+    "h_en": "Orchard and seedlings",
+    "ar": "يُتبع التكثيف الزراعي بنوع واحد من الأشجار بتضييق المسافات أو بأكثر من نوع، مع مراعاة الاحتياجات المائية والغذائية، وزراعة شتلات ذات أصول مقصرة أو تحميل أكثر من نوع مثل المانجو مع الموالح أو النخيل أو الزيتون، بشرط تجنب تحميل أكثر من ثلاثة أنواع وتجنب المحاصيل الحقلية أسفل أشجار الفاكهة. يشترط في الشتلات أن تكون من مصدر موثوق مطابقة للصنف وخالية من الإصابات الفيروسية والأمراض، ويُفضل شراء شتلات من مشاتل مقامة في الأراضي الجديدة، وأن تكون منطقة التطعيم على ارتفاع لا يزيد عن 40 سم من سطح الأرض.",
+    "en": "Intensive planting is used, either one species at tight spacing or several together, with water and nutrient needs respected: short-rootstock seedlings, or intercropping mango with citrus, date palm or olive, never more than three species and never field crops under fruit trees. Seedlings must come from a trusted source, true to the variety and free of virus and disease; seedlings from nurseries on new land are preferred, and the graft union should sit no more than 40 cm above soil level.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "في مرحلة تكوين الثمار يمكن للأشجار مقاومة العطش، لكن زيادة الري أو قلته تصغر الثمار وتخفض قيمتها التسويقية. إطالة الفترة بين الريات والتحكم في كمية المياه في هذه المرحلة تدفع الثمار للنضج وتزيد نسبة المواد الصلبة الذائبة، أما التعطيش النسبي فيؤدي إلى تشقق الثمار وتحول لونها إلى الأخضر الفاتح، ويؤدي التبكير وتلوين القشرة الخارجية للثمار إلى تحويل لونها إلى الأخضر الفاتح. تحتاج أشجار المانجو في الدلتا نحو 7000 م3 للفدان بالغمر، وبالتنقيط نحو 4500 م3 للفدان.",
+    "en": "During fruit formation trees can resist drought, but too much or too little water shrinks fruit and lowers its market value. Stretching the interval between irrigations and controlling water at this stage pushes fruit toward ripening and raises total soluble solids, while relative drought stress leads to fruit cracking and pale green colour. Mango in the Delta needs about 7000 m3 per feddan by flood and about 4500 m3 by drip.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "التسميد العضوي · Organic manure",
+    "h_en": "Organic manure",
+    "ar": "السماد العضوي حسب عمر الشجرة: السنة الأولى 10 م3 للشجرة، الثانية 15 م3، الثالثة 20 م3، الرابعة 30 م3، ويضاف مع السوبر فوسفات والكبريت في نوفمبر وديسمبر.",
+    "en": "Organic manure by tree age: 10 m3 per tree in year one, 15 in year two, 20 in year three and 30 in year four, applied with superphosphate and sulphur in November and December.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "برنامج التسميد الكيماوي للأشجار المثمرة · Fertiliser programme for bearing trees",
+    "h_en": "Fertiliser programme for bearing trees",
+    "ar": "الكميات لكل شجرة في السنة وتُوزع على ثلاث دفعات. في الري بالغمر: من 5 إلى 10 سنوات 1000 جرام سلفات نشادر و750 جراما سلفات بوتاسيوم؛ من 10 إلى 15 سنة 1250 و1000؛ أكثر من 15 سنة 1500 و1250. في الري بالتنقيط: من 5 إلى 10 سنوات 1500 جرام نترات نشادر و500 جرام سلفات بوتاسيوم؛ من 10 إلى 15 سنة 2250 و750؛ أكثر من 15 سنة 3000 و1000.",
+    "en": "Amounts per tree per year, split into three doses. Flood irrigation: 5-10 years 1000 g ammonium sulphate and 750 g potassium sulphate; 10-15 years 1250 and 1000; over 15 years 1500 and 1250. Drip: 5-10 years 1500 g ammonium nitrate and 500 g potassium sulphate; 10-15 years 2250 and 750; over 15 years 3000 and 1000.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "العزيق · Hoeing",
+    "h_en": "Hoeing",
+    "ar": "العزيق من العمليات المهمة في بساتين المانجو، ويُجرى سطحيا خاصة للشتلات الصغيرة، وعندما تصل الشتلات إلى سن الإثمار يُزال الحشائش الموجودة بجوار الشجرة، ويُجرى عادة في بداية موسم النمو وقبل التسميد العضوي والفوسفاتي، ويمكن استخدام مبيدات الحشائش عند الضرورة.",
+    "en": "Hoeing is one of the important operations in mango orchards: shallow, especially for young seedlings; once trees reach bearing age the weeds around the tree are removed; it is usually done at the start of the growing season and before organic and phosphate fertilisation, with herbicides only when necessary.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "التقليم · Pruning",
+    "h_en": "Pruning",
+    "ar": "تقليم التربية للشتلات في سنواتها الأولى بهدف تكوين هيكل: بداية التفريع على ارتفاع 60 سم، وتُربى الأشجار الصغيرة بهذا الارتفاع، ثم تُقصر القمة إلى 1.5 متر من سطح الأرض، ثم يُختار ثلاثة نموات قوية موزعة بمسافات متساوية على طول الساق وتُترك النموات الأخرى. تقليم الأشجار المثمرة بعد جمع الثمار: إزالة الشماريخ الزهرية والخضرية المشوهة، وإزالة الأفرع الجافة والمصابة والمتزاحمة لفتح قلب الشجرة، وإزالة الأفرع الشاردة التي تشغل المسافة بين الأشجار، وتقليل ارتفاع الأشجار. يجب استخدام المقصات والمناشير وتطهيرها، وتجبير مكان الجروح بمرهم بعد التقليم ورش الشجرة بمحلول أوكسي كلور النحاس 400 جرام في 100 لتر ماء.",
+    "en": "Training pruning in the first years to build a frame: first branching at 60 cm, the leader cut back to 1.5 m above soil, then three strong shoots chosen evenly spaced along the trunk and the rest removed. Bearing trees are pruned after harvest: remove malformed flower and vegetative panicles, dead, diseased and crowded branches to open the centre, stray branches filling the space between trees, and reduce tree height. Shears and saws must be disinfected, cuts dressed, and the tree sprayed with copper oxychloride at 400 g in 100 litres of water.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "الأصناف · Varieties",
+    "h_en": "Varieties",
+    "ar": "أصناف مستوردة: الناعومي، الكيت، الكنت، تومي أتكنز، نام دوك ماي، R2A2. أصناف محلية: عويس، زبدة، تيمور، باري، هندي خاصة، سكري ممتاز، سكري أبيس، صفري كلان، متخب القناطر، الفونس، جولك، قلب الثور.",
+    "en": "Introduced varieties: Naomi, Keitt, Kent, Tommy Atkins, Nam Doc Mai, R2A2. Local varieties: Eweiss, Zebda, Timour, Bari, Hindi Khassa, Sukkari Mumtaz, Sukkari Abis, Safri Klan, Mutakhab El-Qanater, Alphonse, Golek, Qalb El-Thour.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "جمع الثمار والنضج · Harvest and ripening",
+    "h_en": "Harvest and ripening",
+    "ar": "يختلف ميعاد الجمع حسب الغرض: للتصدير تُجمع في مرحلة اكتمال النمو مع ظهور اللون المميز وبداية المواد الصلبة الذاتية، وللاستهلاك المحلي تُجمع عند تمام النضج. يبدأ الموسم في الصعيد في يونيو بالأصناف المبكرة وينتهي في منتصف يوليو، وفي الوجه البحري يبدأ الجمع في يوليو ثم تتوالى الأصناف المتأخرة. تُجمع الثمار متجانسة في الحجم واللون وخالية من العفن والتشوهات وضربة الشمس وأضرار البرودة والإصابات الحشرية. للإنتاج الصناعي: إنضاج صناعي بـ100 جزء في المليون إيثيلين على 19 درجة مئوية ورطوبة 90%، ويتم النضج خلال نحو أسبوع.",
+    "en": "Picking time depends on purpose: for export, fruit is picked at full size with the characteristic colour and the first soluble solids; for the local market at full ripeness. The season starts in Upper Egypt in June with early varieties and ends in mid-July, while in the Lower Delta picking starts in July and late varieties follow. Fruit is picked uniform in size and colour, free of rot, deformity, sunburn, chilling injury and insect damage. For processing, artificial ripening uses 100 ppm ethylene at 19 C and 90% humidity, ripening in about a week.",
+    "source": "arc-mango-2022"
+   },
+   {
+    "h_ar": "المعاومة · Alternate bearing",
+    "h_en": "Alternate bearing",
+    "ar": "بعض أصناف المانجو تميل للمعاومة: محصول غزير عاما ثم محصول أقل أو منعدم في العام التالي. شديدة الحساسية: زبدية، جولك، محمودي، لانجرا. متوسطة: المبروكة، التور والأرومانس. خفيفة: الهندي سنارة، تيمور، الدبشة.",
+    "en": "Some mango varieties alternate: a heavy crop one year and a much lighter or no crop the next. Highly sensitive: Zebda, Golek, Mahmoudi, Langra. Moderately: Mabrouka, Tor and Awramans. Slightly: Hindi Sanara, Timour, Dabsha.",
+    "source": "arc-mango-2022"
+   }
+  ]
  }
 ]
