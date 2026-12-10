@@ -450,10 +450,99 @@
   },
   "ecocrop_id": 1553,
   "sources": [
-   "fao-ecocrop-1553"
+   "fao-ecocrop-1553",
+   "arc-olive-book"
   ],
   "reviewed": "2026-12-06",
-  "planting": []
+  "planting": [
+   {
+    "country": "مصر / Egypt - زراعة الشتلات",
+    "ar": "يمكن زراعة الشتلات في أي وقت من العام في المناطق المروية مع استبعاد أشهر الصيف يوليو وأغسطس.",
+    "en": "Seedlings can be planted at any time of year in irrigated areas, avoiding July and August.",
+    "source": "arc-olive-book"
+   },
+   {
+    "country": "مصر / Egypt - إعداد العقل",
+    "ar": "تُجهز العقل من ديسمبر إلى فبراير.",
+    "en": "Cuttings are prepared from December to February.",
+    "source": "arc-olive-book"
+   }
+  ],
+  "aliases": [
+   "زيتون",
+   "olive",
+   "olive oil",
+   "زيت زيتون"
+  ],
+  "scope": {
+   "ar": "مصر: إنشاء وإدارة بساتين الزيتون حسب الكتاب الإرشادي على شبكة المعرفة الزراعية. أرقام المساحات والإنتاج في الكتاب قديمة (حتى نحو 2000) ولم تُنقل، أما العمليات البستانية فهي الممارسة الموصى بها.",
+   "en": "Egypt: olive orchard establishment and management per the extension book on the ministry's knowledge network. The book's area and production figures are old (up to about 2000) and are not used; only the agronomic practice is taken."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف المحلية · Local varieties",
+    "h_en": "Local varieties",
+    "ar": "التفاحي: محلي منتشر في الفيوم، ثمرة كبيرة مستديرة تزن 8 إلى 16 جراما. العجيزي الشامي: محلي في الفيوم والجيزة، ثمرة كبيرة تميل للاستطالة. العجيزي العقصى: محلي في الفيوم مختلط مع الشامي ويشبهه. الحامض: محلي في واحة سيوة والعريش، ثمرة متوسطة إلى كبيرة. الوطيقن: من أصناف سيوة، ثمرة 4 إلى 6 جرامات تصلح للتخليل. المراقي: محلي في منطقة مراقيا بين سيوة والحدود الليبية.",
+    "en": "Tafahi: a local variety common in Fayoum, large round fruit of 8-16 g. Ageizi Shami: local to Fayoum and Giza, large elongated fruit. Ageizi Aqsi: local to Fayoum, grown mixed with Shami and similar to it. Hamed: local to Siwa oasis and Arish, medium to large fruit. Watiqan: a Siwa variety, fruit 4-6 g, used for pickling. Maraqi: local to the Maraqia area between Siwa and the Libyan border.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "الأصناف المستوردة · Introduced varieties",
+    "h_en": "Introduced varieties",
+    "ar": "منزانيللو: أهم الأصناف الإسبانية وأوسعها انتشارا في العالم، ثمرة متوسطة. مشن: أمريكي، ثمرة متوسطة منتفخة من الوسط 3 إلى 6 جرامات. بيكوال: إسباني، ثمرة 3 إلى 7 جرامات، النواة ملتصقة باللحم 12% من الوزن، نسبة الزيت 15 إلى 22%، يصلح للتخليل والزيت ويبدأ نضجه في أكتوبر. كلاماتا: يوناني، من أجود أصناف التخليل الأسود. دولسي: فرنسي، ثمرة 3 إلى 6 جرامات. كوراتينا: إيطالي ثبت نجاحه في مصر إنتاجا وجودة زيت. فرانتويو: إيطالي، ثمرة صغيرة 2 إلى 3 جرامات. أربيكوين: إسباني، ثمرة صغيرة 1 إلى 2 جرام. كروناكي: يوناني، ثمرة 1 إلى 1.5 جرام. شملالي: تونسي، ثمرة نحو 1 جرام.",
+    "en": "Manzanillo: the leading Spanish variety and the most widely planted worldwide, medium fruit. Mission: American, medium fruit swollen at the middle, 3-6 g. Picual: Spanish, 3-7 g, stone attached to the flesh at 12% of fruit weight, oil content 15-22%, good for pickling and oil, ripening from October. Kalamata: Greek, among the best for black pickling. Dulce: French, 3-6 g. Coratina: Italian, proven in Egypt for yield and oil quality. Frantoio: Italian, small fruit 2-3 g. Arbequina: Spanish, small fruit 1-2 g. Koroneiki: Greek, 1-1.5 g. Chemlali: Tunisian, about 1 g.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "الإكثار · Propagation",
+    "h_en": "Propagation",
+    "ar": "زراعة البذور لا تعطي نباتات مطابقة للصنف، لذلك التكاثر الخضري هو الأصل: عقل تُجهز من ديسمبر إلى فبراير، منها العقل النصف خشبية، وكذلك فصل السرطانات لإنتاج عدد محدود من الشتلات.",
+    "en": "Growing from seed does not give plants true to the variety, so vegetative propagation is the rule: cuttings prepared from December to February, including semi-hardwood cuttings, and removing suckers to produce a limited number of plantlets.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "إنشاء البستان · Orchard establishment",
+    "h_en": "Orchard establishment",
+    "ar": "مسافات الزراعة في المناطق المروية لا تقل عن 6×6 متر (120 شجرة للفدان) أو 6×7 متر (100 شجرة)، وتزيد في المناطق المطرية إلى 10×10 متر (42 شجرة). تُحفر الجور 75 سم في الاتجاهات الثلاثة، ويضاف للجورة 3 إلى 4 مقاطف سماد عضوي خال من التربة الزراعية مع 1 كجم سوبر فوسفات أحادي و0.25 كجم من السماد الآزوتي. ارتفاع الشتلة عند الاستلام 50 إلى 80 سم. يُزرع صنفان على الأقل بالتبادل بحيث لا يزيد عدد صفوف الصنف الواحد عن أربعة، لأن الزيتون يحتاج التلقيح الخلطي.",
+    "en": "Spacing in irrigated areas is at least 6x6 m (120 trees per feddan) or 6x7 m (100 trees), widening to 10x10 m (42 trees) in rainfed areas. Pits are 75 cm in all three directions, with 3-4 baskets of manure free of field soil plus 1 kg single superphosphate and 0.25 kg nitrogen fertiliser per pit. Seedlings arrive at 50-80 cm tall. At least two varieties are planted alternately with no more than four rows of one variety, because olive needs cross-pollination.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "التسميد · Fertilisation",
+    "h_en": "Fertilisation",
+    "ar": "يُسمد حسب تحليل الأوراق، والحدود المثلى للعناصر في الورقة: آزوت 1.8%، فوسفور 0.15%، بوتاسيوم 0.8%، ماغنسيوم 0.15%، كالسيوم 0.66%، وزنك 24 جزءا في المليون، ومنجنيز 36، وحديد 134، ونحاس 9، وبورون 20. يبدأ التسميد الآزوتي بعد شهرين من الزراعة بمعدل 0.5 كجم سلفات نشادر 20.6%. يفضل السماد العضوي المتحلل الخالي من التربة الزراعية في الخريف وأوائل الشتاء في خنادق. في الري بالغمر تُضاف الدفعات شهريا للأشجار الأقل من ثلاث سنوات، وفي التنقيط تُضاف مع مياه الري من أول يناير. في سنة الحمل الخفيف تُخفض المعدلات بمقدار الثلث، وفي سنة الحمل الغزير تُرفع بمقدار الثلث.",
+    "en": "Fertilisation follows leaf analysis, with these leaf sufficiency levels: nitrogen 1.8%, phosphorus 0.15%, potassium 0.8%, magnesium 0.15%, calcium 0.66%, zinc 24 ppm, manganese 36, iron 134, copper 9, boron 20. Nitrogen starts two months after planting at 0.5 kg ammonium sulphate 20.6%. Rotted manure free of field soil goes into trenches in autumn and early winter. With flood irrigation, splits are monthly for trees under three years; with drip they go through the water from the start of January. Rates drop by a third in a light-crop year and rise by a third in a heavy year.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "أهم فترات الحساسية: التحول والتكشف الزهري من ديسمبر إلى مارس، والتزهير والعقد في أبريل ومايو حيث يؤدي نقص الرطوبة أو زيادتها إلى تساقط الأزهار، ونمو الثمار في الصيف مع ارتفاع البخر والنتح. بالغمر يحتاج الفدان 3000 إلى 3500 م3 على 10 إلى 12 رية. التنقيط هو النظام المفضل ويتبع في أكثر من 80% من المزارع. يُروى مرتين أسبوعيا في يناير وفبراير ونوفمبر وديسمبر، ولا يُروى وقت الظهيرة، وتُزاد المياه 25% في التربة الرملية وتُخفض 25% في سنة الحمل الخفيف، وعند سقوط الأمطار يُروى بغزارة لطرد الأملاح خارج منطقة الجذور.",
+    "en": "The sensitive periods are flower induction and bud break from December to March, flowering and fruit set in April and May when too little or too much soil moisture drops the flowers, and summer fruit growth when evaporation is high. Flood irrigation needs 3000-3500 m3 per feddan over 10-12 irrigations. Drip is preferred and used on more than 80% of farms. Water twice a week in January, February, November and December, never at midday, raise water 25% on sandy soil, cut it 25% in a light-crop year, and after rain irrigate heavily to push salts below the root zone.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "المعاومة · Alternate bearing",
+    "h_en": "Alternate bearing",
+    "ar": "المعاومة من أكبر مشاكل الزيتون: محصول غزير في عام ثم خفيف أو معدوم. تزيد حدتها في الأصناف عالية نسبة الزيت وفي الأصناف ذات الاحتياج العالي للبرودة أو عند شتاء دافئ، وتقل في الأصناف مبكرة النضج، وتزيد إذا تأخر القطف. العلاج: تقليم متوسط إلى شبه جائر بعد سنة الحمل الخفيف، ورفع الري والتسميد بمقدار الثلث في سنة الحمل الغزير، والاهتمام بالري والتسميد الآزوتي من ديسمبر إلى مارس خلال التحول والتكشف الزهري.",
+    "en": "Alternate bearing is one of the biggest olive problems: a heavy crop one year, little or nothing the next. It is worse in high-oil varieties, in varieties with a high chilling requirement or after a warm winter, less in early-ripening varieties, and worse when picking is late. Management: moderate to fairly hard pruning after the light year, raising irrigation and fertilisation by a third in the heavy year, and attention to irrigation and nitrogen from December to March during flower induction and bud break.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "التقليم · Pruning",
+    "h_en": "Pruning",
+    "ar": "التقليم من أهم عمليات الخدمة ويُجرى بعد جمع المحصول من نوفمبر إلى يناير، ويؤجل في الزراعات الصغيرة. لا تُقلم الأشجار في سنواتها الثلاث الأولى حتى تبني مجموعا قويا، ثم تقليم تربية للأشجار الفتية وتقليم إثمار للأشجار المثمرة. تُزال أو تُقصّر الأفرع الرأسية التي تزيد عن 4 أمتار، ويُقرب الإثمار من محيط الأشجار عند توجهه للخارج. بعد التقليم تُرش الأشجار بمركب نحاسي.",
+    "en": "Pruning is one of the most important operations and is done after harvest from November to January, delayed in young plantings. Trees are not pruned in their first three years so they build a strong frame; then training pruning for young trees and fruiting pruning for bearing ones. Vertical shoots over 4 m are removed or shortened, and fruiting is brought back toward the tree's centre when it drifts outward. A copper spray follows pruning.",
+    "source": "arc-olive-book"
+   },
+   {
+    "h_ar": "القطف · Harvest",
+    "h_en": "Harvest",
+    "ar": "تُقطف الثمار للتخليل الأخضر عند اكتمال حجمها وتحول لونها. طرق القطف: اليدوي وهو الأفضل ولا يضر الأشجار ولا الثمار، بالعصا، بالهز، وبالأمشاط.",
+    "en": "Fruit for green pickling is picked when it reaches full size and begins to change colour. Methods are by hand, which is best and harms neither tree nor fruit, with a stick, by shaking, and with combs.",
+    "source": "arc-olive-book"
+   }
+  ]
  },
  {
   "id": "potato",

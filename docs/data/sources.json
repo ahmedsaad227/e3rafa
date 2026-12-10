@@ -254,5 +254,13 @@
   "url": "http://ccicrees.arc.sci.eg/Recommendations/Details/c4a49c81-fc9f-4cc8-94b3-3a1295f391b9",
   "license": "Official ARC institute recommendation page. Reuse terms not stated; facts paraphrased and cited. Pesticide product names and rates on the page are deliberately not reproduced.",
   "retrieved": "2026-12-06"
+ },
+ {
+  "id": "arc-olive-book",
+  "org": "Ministry of Agriculture and Land Reclamation (Egypt), Agricultural Knowledge Network (vercon.sci.eg)",
+  "title": "زراعة الزيتون - كتاب إرشادي، أ.د. إكرام سعد الدين (منشور على شبكة المعرفة الزراعية المصرية)",
+  "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=7202002",
+  "license": "Official Egyptian extension book on the ministry's knowledge network. Reuse terms not stated; facts paraphrased and cited. Statistics inside stop around 2000, so area and production figures from it are not used; only agronomic practice is taken.",
+  "retrieved": "2026-12-06"
  }
 ]

@@ -18,6 +18,7 @@ Updated 2026-12-06. Live at https://ahmedsaad227.github.io/e3rafa/
 | Cucumber | arc-cucumber-2019 | environment, seed quantity, beds and trellising, fertiliser, greenhouse ventilation, fruit deformities and deficiency, varieties, harvest, yield, storage, 5 seasons |
 | Potato | arc-potato-2019 | varieties by maturity and by use, climate, seed rate, planting methods, fertiliser, maturity and harvest, 3 seasons |
 | Citrus (on the orange record) | arc-citrus-2019 | varieties by region, seedling standards, orchard establishment, soil and water limits, deficiency symptoms, physiological disorders, pruning, irrigation |
+| Olive | arc-olive-book (Egyptian extension book, vercon.sci.eg) | local and introduced varieties, propagation, orchard establishment and spacing, leaf-analysis fertilisation levels, irrigation by system, alternate bearing, pruning, harvest methods, 2 planting windows. The book's area and production statistics are old and are not used |
 | Rice | arc-rice-2024 (ARC Field Crops Research Institute, 2024) | varieties with yields and durations, super varieties and water saving, nursery, transplanting, fertiliser splits, broadcast rice, blood worm and stem borer thresholds, 3 sowing windows |
 | Date palm | arc-datepalm-2020 | varieties by region, spacing and density, offshoots, pollination, pruning, irrigation, yield per palm, harvest and post-harvest |
 
@@ -38,5 +39,5 @@ Rice and olive bulletins (sources located, not yet read), citrus pests, weeds, n
 
 ## Source notes for the next pass
 - Rice: DONE from the 2024 ARC Field Crops Research Institute page. The older bulletin 1014 on vercon.sci.eg (http://www.vercon.sci.eg/indexUI/uploaded/Riceproduction1014/riceproduction.htm) was not used: it is dated 2006 and its varieties and figures are superseded.
-- Olive: vercon.sci.eg/extpub/Book.asp?TitleV=7202002 and kenanaonline.com/users/Caaes/downloads/78586. Not fetched yet.
+- Olive: DONE from the vercon.sci.eg extension book. The kenanaonline 2014 article was not needed.
 - Potato, citrus and date palm PDFs extract with letter-order corruption; read rendered pages as images when an exact number or name matters.
