@@ -63,7 +63,7 @@ async function main(){
    <label>طريقة الري · Irrigation<select id="firr"><option value="flood">غمر · flood</option><option value="drip">تنقيط · drip</option><option value="sprinkler">رش · sprinkler</option><option value="other">أخرى · other</option></select></label>
    <button class="chip" id="fadd">إضافة · Add</button></div></article>`;
   const irr={flood:"غمر · flood",drip:"تنقيط · drip",sprinkler:"رش · sprinkler",other:"أخرى · other"};
-  const fmtDate=iso=>{if(!iso)return "";const dt=new Date(iso+"T00:00:00");if(isNaN(dt))return esc(iso);try{return new Intl.DateTimeFormat("ar-EG",{day:"numeric",month:"long",year:"numeric"}).format(dt)}catch(e){return esc(iso)}};
+  const fmtDate=iso=>{if(!iso)return "";const dt=new Date(iso+"T00:00:00");if(isNaN(dt))return esc(iso);try{return new Intl.DateTimeFormat("ar-EG-u-nu-latn",{day:"numeric",month:"long",year:"numeric"}).format(dt)}catch(e){return esc(iso)}};
   const plots=farm.plots.map(p=>{const d=daysSince(p.planted);const ts=tasksFor(p);
    const meta=[["المساحة · Area",p.area?esc(p.area)+" فدان":""],["الزراعة · Planted",fmtDate(p.planted)],["العمر · Age",d!==null&&d>=0?d+" يوم":""],["الري · Irrigation",p.irrigation?esc(irr[p.irrigation]||p.irrigation):""]].filter(x=>x[1]);
    return `<article><h2>${cname(cb,p.crop)}</h2>
