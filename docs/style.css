@@ -1,8 +1,12 @@
 :root{--bg:#f6f4ee;--fg:#1f2a1f;--card:#fff;--ac:#3f6b3a;--bd:#d9d5c7}@media(prefers-color-scheme:dark){:root{--bg:#161c16;--fg:#e8eadf;--card:#212921;--ac:#8fbf88;--bd:#34402f}}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Cairo,"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;line-height:1.7}
 header,main{max-width:760px;margin:auto;padding:1rem}h1{color:var(--ac);margin:.2rem 0}#q{width:100%;box-sizing:border-box;padding:.7rem;font:inherit;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg)}
-article{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:1rem;margin:.8rem 0}small{font-weight:400;color:var(--ac)}.src{font-size:.85em}a{color:var(--ac)}
+article{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:1rem;margin:.8rem 0;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}small{font-weight:400;color:var(--ac)}.src{font-size:.85em}a{color:var(--ac)}
 h2{margin:.4rem 0 0}h3{margin:.8rem 0 0;font-size:1rem;color:var(--ac)}p{margin:.2rem 0}p[dir=ltr]{text-align:left}.en{color:var(--ac)}.none{opacity:.7;font-size:.9em}
 .photo{border:1px dashed var(--bd);border-radius:8px;padding:1.6rem .5rem;text-align:center;font-size:.85em;opacity:.8}.src a{display:block;font-size:.85em;text-align:left;margin:.2rem 0;word-break:break-word}.src p{font-size:.85em}
 .sub{margin:.2rem 0 .6rem}nav{display:flex;gap:.5rem;margin:.4rem 0}nav button,.chip{font:inherit;padding:.45rem .8rem;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--fg);cursor:pointer}nav button.on,.chip.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
 #chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}.tag{color:var(--ac);font-size:.85em}table{width:100%;border-collapse:collapse;font-size:.85em;margin:.3rem 0}th,td{border:1px solid var(--bd);padding:.3rem .4rem;text-align:start}.note{font-size:.8em;opacity:.8}
+.op{margin:.7rem 0;border-top:1px solid var(--bd);padding-top:.5rem}.op h4{margin:.2rem 0;color:var(--ac);font-size:.95em}.op h4 label{display:flex;gap:.5rem;align-items:center;cursor:pointer}
+.grid{display:grid;gap:.6rem;margin:.6rem 0}.grid label{display:grid;gap:.2rem;font-size:.9em}.grid input,.grid select{font:inherit;padding:.5rem;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);width:100%;box-sizing:border-box;max-width:100%}
+input[type=checkbox]{width:1.1rem;height:1.1rem;accent-color:var(--ac)}nav{flex-wrap:wrap}
+html,body{max-width:100%;overflow-x:hidden}.grid label{min-width:0}

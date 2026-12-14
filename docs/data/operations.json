@@ -1,0 +1,778 @@
+[
+ {
+  "id": "tomato-summer-early",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "ar": "العروة الصيفية المبكرة: أواخر يناير حتى أوائل مارس في شمال ووسط الصعيد وبعض المناطق الساحلية.",
+  "en": "Early summer season: late January to early March in northern and central Upper Egypt and some coastal areas.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "tomato-summer",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "ar": "العروة الصيفية العادية: أواخر مارس حتى أوائل مايو في وسط وغرب وشمال الدلتا.",
+  "en": "Main summer season: late March to early May in central, western and northern Delta.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "tomato-late-summer",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   6,
+   7
+  ],
+  "ar": "الصيفية المتأخرة أو الخريفية المبكرة: أواخر يونيو إلى أواخر يوليو في الفيوم وبني سويف والمنيا وغرب النوبارية والإسماعيلية.",
+  "en": "Late summer or early autumn: late June to late July in Fayoum, Beni Suef, Minya, west Nubaria and Ismailia.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "tomato-autumn",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   8,
+   9
+  ],
+  "ar": "الخريفية العادية أو المتأخرة: أوائل أغسطس حتى منتصف سبتمبر في النوبارية والفيوم والمنيا وأسيوط والأقصر وقنا وسوهاج.",
+  "en": "Main or late autumn: early August to mid-September in Nubaria, Fayoum, Minya, Assiut, Luxor, Qena and Sohag.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "tomato-winter",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   9,
+   10
+  ],
+  "ar": "العروة الشتوية: أواخر سبتمبر إلى أوائل أكتوبر في جنوب وشرق ووسط الدلتا والوجه القبلي.",
+  "en": "Winter season: late September to early October in southern, eastern and central Delta and Upper Egypt.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "tomato-protected",
+  "crop": "tomato",
+  "kind": "planting",
+  "months": [
+   11,
+   12
+  ],
+  "ar": "العروة المحمية في النفق البلاستيكي: أواخر نوفمبر إلى أوائل ديسمبر في شمال سيناء والإسماعيلية ووادي النطرون.",
+  "en": "Protected tunnel season: late November to early December in north Sinai, Ismailia and Wadi El Natrun.",
+  "source": "arc-tomato-2025"
+ },
+ {
+  "id": "wheat-sow",
+  "crop": "wheat",
+  "kind": "planting",
+  "months": [
+   11
+  ],
+  "ar": "الوجه البحري من 15 إلى 30 نوفمبر، والوجه القبلي من 10 إلى 25 نوفمبر. التأخير يخفض المحصول بما لا يقل عن 25%.",
+  "en": "Lower Egypt 15-30 November, Upper Egypt 10-25 November. Late sowing cuts yield by at least 25%.",
+  "source": "arc-wheat-old-2022"
+ },
+ {
+  "id": "wheat-harvest",
+  "crop": "wheat",
+  "kind": "harvest",
+  "months": [
+   4
+  ],
+  "ar": "يبدأ الحصاد في أواخر أبريل في الوجهين البحري والقبلي عند النضج التام، مع وقف الري قبله بنحو 10 إلى 15 يوما.",
+  "en": "Harvest starts in late April in both Lower and Upper Egypt at full maturity, with irrigation stopped 10-15 days before.",
+  "source": "arc-wheat-old-2022"
+ },
+ {
+  "id": "maize-old-lands",
+  "crop": "maize",
+  "kind": "planting",
+  "months": [
+   5
+  ],
+  "ar": "أراضي قديمة: أنسب ميعاد خلال شهر مايو؛ التبكير يقلل الإصابة بالثاقبات والتأخير يرفع الحرارة وقت تكوين الحبوب.",
+  "en": "Old lands: May is the best time; early sowing cuts borer damage and late sowing brings heat at grain filling.",
+  "source": "arc-maize-2023"
+ },
+ {
+  "id": "maize-new-lands",
+  "crop": "maize",
+  "kind": "planting",
+  "months": [
+   5,
+   6
+  ],
+  "ar": "أراضي جديدة (الطريق الصحراوي ومحور الضبعة ومستقبل مصر): من منتصف مايو حتى منتصف يونيو.",
+  "en": "New lands (Desert Road, Dabaa axis, Mostakbal Misr): mid-May to mid-June.",
+  "source": "arc-maize-2023"
+ },
+ {
+  "id": "maize-south-valley",
+  "crop": "maize",
+  "kind": "planting",
+  "months": [
+   7,
+   8
+  ],
+  "ar": "جنوب الوادي (توشكى وشرق العوينات والوادي الجديد ووادي الصعايدة): من 15 يوليو إلى 20 أغسطس.",
+  "en": "South Valley (Toshka, East Oweinat, New Valley, Saayda): 15 July to 20 August.",
+  "source": "arc-maize-2023"
+ },
+ {
+  "id": "potato-summer",
+  "crop": "potato",
+  "kind": "planting",
+  "months": [
+   12,
+   1,
+   2
+  ],
+  "ar": "العروة الصيفية: المساحات المبكرة في ديسمبر، ومعظم المساحات من يناير إلى منتصف فبراير، ويُنصح بالتبكير لإنتاج التقاوي.",
+  "en": "Summer season: early areas in December, most area January to mid-February, early planting advised for seed production.",
+  "source": "arc-potato-2019"
+ },
+ {
+  "id": "potato-nile",
+  "crop": "potato",
+  "kind": "planting",
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "ar": "العروة النيلية الشتوية: من منتصف أغسطس إلى نهاية أكتوبر، وأفضل ميعاد منتصف أكتوبر.",
+  "en": "Nile winter season: mid-August to end of October, best in mid-October.",
+  "source": "arc-potato-2019"
+ },
+ {
+  "id": "potato-mahairia",
+  "crop": "potato",
+  "kind": "planting",
+  "months": [
+   10,
+   11
+  ],
+  "ar": "العروة المحيرية: من منتصف أكتوبر إلى منتصف نوفمبر في محافظات التصدير (البحيرة والنوبارية والإسماعيلية والشرقية).",
+  "en": "Mahairia season: mid-October to mid-November in export governorates (Beheira, Nubaria, Ismailia, Sharqia).",
+  "source": "arc-potato-2019"
+ },
+ {
+  "id": "rice-nursery",
+  "crop": "rice",
+  "kind": "planting",
+  "months": [
+   5
+  ],
+  "ar": "المشتل في النصف الأول من مايو: من 1.5 إلى 2 قيراط مشتل للفدان و50 إلى 60 كجم تقاوى لقيراطين.",
+  "en": "Nursery in the first half of May: 1.5-2 qirat of nursery per feddan, 50-60 kg seed for two qirat.",
+  "source": "arc-rice-2024"
+ },
+ {
+  "id": "rice-transplant",
+  "crop": "rice",
+  "kind": "planting",
+  "months": [
+   5
+  ],
+  "ar": "الشتل في الأرض المستديمة لمعظم الأصناف خلال شهر مايو.",
+  "en": "Transplanting for most varieties during May.",
+  "source": "arc-rice-2024"
+ },
+ {
+  "id": "rice-super",
+  "crop": "rice",
+  "kind": "planting",
+  "months": [
+   6
+  ],
+  "ar": "أصناف السوبر تُشتل في أول يونيو.",
+  "en": "Super varieties are transplanted in early June.",
+  "source": "arc-rice-2024"
+ },
+ {
+  "id": "cucumber-early",
+  "crop": "cucumber",
+  "kind": "planting",
+  "months": [
+   2
+  ],
+  "ar": "عروة صيفية مبكرة: منتصف فبراير، ويفضل الشتلات لتجنب انخفاض الحرارة.",
+  "en": "Early summer season: mid-February, transplants preferred against low temperature.",
+  "source": "arc-cucumber-2019"
+ },
+ {
+  "id": "cucumber-summer",
+  "crop": "cucumber",
+  "kind": "planting",
+  "months": [
+   3,
+   4
+  ],
+  "ar": "عروة صيفية: من منتصف مارس إلى أول أبريل.",
+  "en": "Summer season: mid-March to early April.",
+  "source": "arc-cucumber-2019"
+ },
+ {
+  "id": "cucumber-late",
+  "crop": "cucumber",
+  "kind": "planting",
+  "months": [
+   5,
+   6
+  ],
+  "ar": "عروة صيفية متأخرة: منتصف مايو إلى يونيو، محملة على الذرة أو داخل الصوب الشبكية.",
+  "en": "Late summer season: mid-May to June, intercropped with maize or in net houses.",
+  "source": "arc-cucumber-2019"
+ },
+ {
+  "id": "cucumber-nile",
+  "crop": "cucumber",
+  "kind": "planting",
+  "months": [
+   7,
+   8
+  ],
+  "ar": "عروة نيلية: يوليو وأغسطس.",
+  "en": "Nile season: July and August.",
+  "source": "arc-cucumber-2019"
+ },
+ {
+  "id": "cucumber-autumn",
+  "crop": "cucumber",
+  "kind": "planting",
+  "months": [
+   9
+  ],
+  "ar": "عروة خريفية: سبتمبر، ويفضل الشتلات.",
+  "en": "Autumn season: September, transplants preferred.",
+  "source": "arc-cucumber-2019"
+ },
+ {
+  "id": "olive-cuttings",
+  "crop": "olive",
+  "kind": "other",
+  "months": [
+   12,
+   1,
+   2
+  ],
+  "ar": "تجهيز العقل من ديسمبر إلى فبراير.",
+  "en": "Cuttings prepared from December to February.",
+  "source": "arc-olive-book"
+ },
+ {
+  "id": "olive-organic",
+  "crop": "olive",
+  "kind": "fertilising",
+  "months": [
+   10,
+   11,
+   12
+  ],
+  "ar": "السماد العضوي المتحلل في الخريف وأوائل الشتاء في خنادق.",
+  "en": "Rotted organic manure in autumn and early winter in trenches.",
+  "source": "arc-olive-book"
+ },
+ {
+  "id": "olive-pruning",
+  "crop": "olive",
+  "kind": "pruning",
+  "months": [
+   11,
+   12,
+   1
+  ],
+  "ar": "التقليم بعد جمع المحصول من نوفمبر إلى يناير؛ لا تُقلم الأشجار في سنواتها الثلاث الأولى.",
+  "en": "Pruning after harvest from November to January; trees are not pruned in their first three years.",
+  "source": "arc-olive-book"
+ },
+ {
+  "id": "olive-irrigation-winter",
+  "crop": "olive",
+  "kind": "irrigation",
+  "months": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "ar": "ري مرتين أسبوعيا في يناير وفبراير ونوفمبر وديسمبر، مع الاهتمام بالري من ديسمبر إلى مارس وقت التحول والتكشف الزهري.",
+  "en": "Irrigation twice a week in January, February, November and December, with care from December to March during bud break.",
+  "source": "arc-olive-book"
+ },
+ {
+  "id": "olive-bearing-year",
+  "crop": "olive",
+  "kind": "fertilising",
+  "months": [
+   11,
+   12,
+   1
+  ],
+  "ar": "في سنة الحمل الغزير يُرفع الري والتسميد بمقدار الثلث، مع الاهتمام بالآزوت من ديسمبر إلى مارس.",
+  "en": "In a heavy-crop year raise irrigation and fertiliser by a third, with attention to nitrogen from December to March.",
+  "source": "arc-olive-book"
+ },
+ {
+  "id": "citrus-pruning",
+  "crop": "orange",
+  "kind": "pruning",
+  "months": [
+   6,
+   7
+  ],
+  "ar": "في البرتقال الصيفي يمكن التقليم من منتصف يونيو إلى منتصف يوليو بعد جمع المحصول، ويُفضل الإنهاء قبل التزهير.",
+  "en": "Summer orange can be pruned from mid-June to mid-July after harvest, finishing before flowering.",
+  "source": "arc-citrus-2019"
+ },
+ {
+  "id": "citrus-calcium",
+  "crop": "orange",
+  "kind": "other",
+  "months": [
+   7,
+   9
+  ],
+  "ar": "رش الكالسيوم لتقليل التبحير: عند تمام العقد ثم في منتصف يوليو وأول سبتمبر.",
+  "en": "Calcium sprays against creasing: at fruit set, then mid-July and early September.",
+  "source": "arc-citrus-2019"
+ },
+ {
+  "id": "datepalm-irrigation",
+  "crop": "date-palm",
+  "kind": "irrigation",
+  "months": [
+   7
+  ],
+  "ar": "قبل تلون الثمار في يوليو تحتاج النخلة الأكبر من 8 سنوات نحو 200 إلى 250 لترا يوميا في الصيف، ويُوقف الري قبل الحصاد 15 إلى 45 يوما حسب الصنف.",
+  "en": "Before fruit colouring in July, palms over eight years need about 200-250 litres a day in summer, and irrigation stops 15-45 days before harvest depending on variety.",
+  "source": "arc-datepalm-2020"
+ },
+ {
+  "id": "mango-organic",
+  "crop": "mango",
+  "kind": "fertilising",
+  "months": [
+   11,
+   12
+  ],
+  "ar": "السماد العضوي مع السوبر فوسفات والكبريت في نوفمبر وديسمبر.",
+  "en": "Organic manure with superphosphate and sulphur in November and December.",
+  "source": "arc-mango-2022"
+ },
+ {
+  "id": "mango-harvest-upper",
+  "crop": "mango",
+  "kind": "harvest",
+  "months": [
+   6,
+   7
+  ],
+  "ar": "في الصعيد يبدأ الجمع في يونيو بالأصناف المبكرة وينتهي في منتصف يوليو.",
+  "en": "In Upper Egypt harvest starts in June with early varieties and ends mid-July.",
+  "source": "arc-mango-2022"
+ },
+ {
+  "id": "mango-harvest-delta",
+  "crop": "mango",
+  "kind": "harvest",
+  "months": [
+   7,
+   8
+  ],
+  "ar": "في الوجه البحري يبدأ الجمع في يوليو ثم تتوالى الأصناف المتأخرة.",
+  "en": "In Lower Egypt harvest starts in July and later varieties follow.",
+  "source": "arc-mango-2022"
+ },
+ {
+  "id": "apple-plant",
+  "crop": "apple",
+  "kind": "planting",
+  "months": [
+   1,
+   2
+  ],
+  "ar": "الزراعة في يناير وفبراير قبل خروج العيون وقبل بدء نشاط النمو.",
+  "en": "Planting in January and February, before bud break and before growth starts.",
+  "source": "arc-apple-745"
+ },
+ {
+  "id": "apple-pruning",
+  "crop": "apple",
+  "kind": "pruning",
+  "months": [
+   11,
+   12
+  ],
+  "ar": "التقليم الشتوي بعد تساقط الأوراق في نوفمبر وديسمبر، مع تقليم صيفي لخف الأفرع المتزاحمة.",
+  "en": "Winter pruning after leaf fall in November and December, with summer pruning to thin crowded branches.",
+  "source": "arc-apple-745"
+ },
+ {
+  "id": "apple-dormancy",
+  "crop": "apple",
+  "kind": "other",
+  "months": [
+   11,
+   12
+  ],
+  "ar": "تعجيل إسقاط الأوراق في النصف الثاني من نوفمبر، ثم بدء معاملات كسر السكون من منتصف ديسمبر حسب ظروف كل منطقة.",
+  "en": "Leaf fall brought forward in the second half of November, then dormancy-breaking treatments from mid-December according to local conditions.",
+  "source": "arc-apple-745"
+ },
+ {
+  "id": "apple-irrigation",
+  "crop": "apple",
+  "kind": "irrigation",
+  "months": [
+   1
+  ],
+  "ar": "رية غزيرة في أواخر يناير لطرد الأملاح من منطقة انتشار الجذور، مع عدم إيقاف الري في السكون من نوفمبر إلى يناير.",
+  "en": "A heavy irrigation in late January to flush salts from the root zone, with irrigation not stopped in dormancy from November to January.",
+  "source": "arc-apple-745"
+ },
+ {
+  "id": "apple-harvest",
+  "crop": "apple",
+  "kind": "harvest",
+  "months": [
+   7
+  ],
+  "ar": "صنف أنا يستمر جمعه حتى نهاية يوليو.",
+  "en": "Anna is picked until the end of July.",
+  "source": "arc-apple-745"
+ },
+ {
+  "id": "peach-budding",
+  "crop": "peach",
+  "kind": "other",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "ar": "التطعيم بالعين أثناء موسم النمو من مايو إلى سبتمبر على ارتفاع 15 إلى 20 سم.",
+  "en": "Budding through the growing season from May to September at 15-20 cm above ground.",
+  "source": "arc-peach-784"
+ },
+ {
+  "id": "peach-topgraft",
+  "crop": "peach",
+  "kind": "other",
+  "months": [
+   1,
+   2
+  ],
+  "ar": "القلم القمي في يناير وفبراير قبل تحرك البراعم، ويُستخدم لتغيير الصنف.",
+  "en": "Top grafting in January and February before bud break, used to change variety.",
+  "source": "arc-peach-784"
+ },
+ {
+  "id": "peach-analysis",
+  "crop": "peach",
+  "kind": "other",
+  "months": [
+   4,
+   5
+  ],
+  "ar": "تحليل التربة والأوراق في أبريل ومايو قبل وضع برنامج التسميد.",
+  "en": "Soil and leaf analysis in April and May before setting the fertilisation programme.",
+  "source": "arc-peach-784"
+ },
+ {
+  "id": "peach-harvest",
+  "crop": "peach",
+  "kind": "harvest",
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "ar": "الأصناف المبكرة تُجمع من الأسبوع الثاني من أبريل (الموج) إلى الأسبوع الأول من يونيو (سويليغ وتروبك سويت).",
+  "en": "Early varieties are picked from the second week of April (Mog) to the first week of June (Sweeling, Tropical Sweet).",
+  "source": "arc-peach-784"
+ },
+ {
+  "id": "pear-plant",
+  "crop": "pear",
+  "kind": "planting",
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "ar": "الزراعة من يناير إلى منتصف مارس في سكون الشتلات وبعد تساقط الأوراق.",
+  "en": "Planting from January to mid-March while plants are dormant and leafless.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "pear-dormancy",
+  "crop": "pear",
+  "kind": "other",
+  "months": [
+   1
+  ],
+  "ar": "رش مادة كاسرة للسكون في النصف الثاني من يناير لتبكير خروج البراعم الزهرية.",
+  "en": "A dormancy-breaking spray in the second half of January to bring flower buds out earlier.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "pear-irrigation",
+  "crop": "pear",
+  "kind": "irrigation",
+  "months": [
+   2,
+   3
+  ],
+  "ar": "رية غزيرة في أواخر فبراير وأوائل مارس لدفع البراعم الزهرية، ثم تُترك الأرض بدون ري حتى تمام العقد.",
+  "en": "A heavy irrigation in late February and early March to push flower buds, then no irrigation until fruit set.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "pear-set",
+  "crop": "pear",
+  "kind": "other",
+  "months": [
+   2,
+   3
+  ],
+  "ar": "رش حامض الجبريلك عند 30% تزهير ثم عند 70% لزيادة نسبة العقد.",
+  "en": "Gibberellic acid at 30% flowering and again at 70% to raise fruit set.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "pear-pruning",
+  "crop": "pear",
+  "kind": "pruning",
+  "months": [
+   11,
+   12
+  ],
+  "ar": "التقليم الموسمي المتدرج في نوفمبر وديسمبر، وتُزال السرطانات في طور السكون فقط.",
+  "en": "Gradual seasonal pruning in November and December, with suckers removed only in dormancy.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "pear-harvest",
+  "crop": "pear",
+  "kind": "harvest",
+  "months": [
+   8
+  ],
+  "ar": "النضج خلال أغسطس، والجمع قبل النضج التام عند نحو 135 يوما من الإزهار الكامل.",
+  "en": "Ripening during August, picked before full ripeness at about 135 days from full bloom.",
+  "source": "menoufia-pear-2018"
+ },
+ {
+  "id": "banana-plant-traditional",
+  "crop": "banana",
+  "kind": "planting",
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "ar": "الشتلات التقليدية من منتصف فبراير إلى منتصف أبريل.",
+  "en": "Traditional suckers from mid-February to mid-April.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "banana-plant-spring",
+  "crop": "banana",
+  "kind": "planting",
+  "months": [
+   3,
+   4
+  ],
+  "ar": "شتلات الأنسجة لعروة الربيع في مارس وأبريل.",
+  "en": "Tissue-culture plants for the spring season in March and April.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "banana-plant-nile",
+  "crop": "banana",
+  "kind": "planting",
+  "months": [
+   7,
+   8
+  ],
+  "ar": "شتلات الأنسجة للعروة النيلية في يوليو وأغسطس.",
+  "en": "Tissue-culture plants for the Nile season in July and August.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "banana-nursery",
+  "crop": "banana",
+  "kind": "other",
+  "months": [
+   12,
+   1
+  ],
+  "ar": "تجهيز أرض المشتل من ديسمبر ويناير، والقلع في فبراير من العام التالي.",
+  "en": "Nursery ground prepared in December and January, plants lifted the following February.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "banana-leaves",
+  "crop": "banana",
+  "kind": "other",
+  "months": [
+   3,
+   7
+  ],
+  "ar": "إزالة الأوراق الجافة في مارس بعد الشتاء والحصاد، وفي يوليو لكشف الخلفات المرباة.",
+  "en": "Dry leaves removed in March after winter and harvest, and in July to expose the selected suckers.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "banana-bagging",
+  "crop": "banana",
+  "kind": "other",
+  "months": [
+   11,
+   12,
+   1
+  ],
+  "ar": "تغطية السباطات بأكياس زرقاء من نوفمبر إلى يناير.",
+  "en": "Bunches bagged in blue polyethylene from November to January.",
+  "source": "arc-banana-production"
+ },
+ {
+  "id": "pom-pruning",
+  "crop": "pomegranate",
+  "kind": "pruning",
+  "months": [
+   1
+  ],
+  "ar": "التقليم الشتوي بفتح قلب الشجرة وإزالة الأفرع الجافة والمصابة والسرطانات، ثم الرش بعد التقليم.",
+  "en": "Winter pruning opens the tree centre and removes dry, damaged branches and suckers, then trees are sprayed.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-winter-ops",
+  "crop": "pomegranate",
+  "kind": "other",
+  "months": [
+   2
+  ],
+  "ar": "استكمال عمليات الخدمة الشتوية مثل التقليم والرش.",
+  "en": "Remaining winter operations completed, such as pruning and spraying.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-fert-1",
+  "crop": "pomegranate",
+  "kind": "fertilising",
+  "months": [
+   3
+  ],
+  "ar": "التسميد حسب العمر ثم الري، مع متابعة النموات الحديثة وفحص دوري للمن.",
+  "en": "Fertiliser by tree age then irrigation, with follow-up on new growth and regular aphid checks.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-inspect",
+  "crop": "pomegranate",
+  "kind": "other",
+  "months": [
+   4
+  ],
+  "ar": "فحص الأوراق والأزهار والثمار ضد المن والتربس.",
+  "en": "Leaves, flowers and fruit checked against aphid and thrips.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-fert-2",
+  "crop": "pomegranate",
+  "kind": "fertilising",
+  "months": [
+   5
+  ],
+  "ar": "الدفعة الثانية من التسميد مع رش العناصر الصغرى والكالسيوم المخلبي، وفحص الأوراق ضد الحشرات والأكاروسات.",
+  "en": "Second fertiliser dose with micronutrients and chelated calcium, and leaf checks against insects and mites.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-thinning",
+  "crop": "pomegranate",
+  "kind": "other",
+  "months": [
+   6
+  ],
+  "ar": "خف الأزهار الحديثة وتقليل عدد الثمار مع ترك ثمرة إلى ثمرتين على العنقود.",
+  "en": "Recent flowers thinned and fruit numbers cut, leaving one or two fruits per cluster.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-fert-3",
+  "crop": "pomegranate",
+  "kind": "fertilising",
+  "months": [
+   7
+  ],
+  "ar": "الدفعة الثالثة من التسميد مع الري، ومتابعة لفحة الشمس والأمراض.",
+  "en": "Third fertiliser dose with irrigation, watching for sunburn and disease.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-irrigation",
+  "crop": "pomegranate",
+  "kind": "irrigation",
+  "months": [
+   8
+  ],
+  "ar": "تنظيم الري والرش الدوري لمتابعة دودة ثمار الرمان.",
+  "en": "Irrigation kept even, with regular checks for pomegranate fruit worm.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "pom-harvest",
+  "crop": "pomegranate",
+  "kind": "harvest",
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "ar": "بداية الجمع في سبتمبر عند وصول الثمار للنضج، ويستمر خلال أكتوبر ونوفمبر مع انتظام الري.",
+  "en": "Picking starts in September as fruit mature and continues through October and November with even irrigation.",
+  "source": "arc-pomegranate-assiut-2023"
+ },
+ {
+  "id": "grape-budding",
+  "crop": "grape",
+  "kind": "other",
+  "months": [
+   8,
+   9
+  ],
+  "ar": "التطعيم بالعين من منتصف أغسطس إلى منتصف سبتمبر على شتلات منزرعة بالمشتل.",
+  "en": "Bud grafting from mid-August to mid-September on seedlings in the nursery.",
+  "source": "arc-grape-grafting-633"
+ },
+ {
+  "id": "grape-bench",
+  "crop": "grape",
+  "kind": "other",
+  "months": [
+   2
+  ],
+  "ar": "التركيب المنضدي في أواخر الشتاء، وتُخزن التراكيب في غرف مدفأة.",
+  "en": "Bench grafting in late winter, with grafts kept in heated rooms.",
+  "source": "arc-grape-grafting-633"
+ }
+]
