@@ -38,21 +38,21 @@ async function main(){
   const items=st.tab==="pests"?pests:crops;const rs=search(items,$("#q").value,st.kind);
   $("#count").textContent=`${rs.length} / ${items.length}`;
   const kinds=[...new Set(items.map(p=>p.kind||p.category))];
-  $("#chips").innerHTML=[""].concat(kinds).map(k=>`<button class="chip${st.kind===k?" on":""}" data-kind="${k}">${k?(KIND[k]||k):"الكل · All"}</button>`).join("");
+  $("#chips").className="";$("#chips").innerHTML=[""].concat(kinds).map(k=>`<button class="chip${st.kind===k?" on":""}" data-kind="${k}">${k?(KIND[k]||k):"الكل · All"}</button>`).join("");
   $("#out").replaceChildren(...(rs.length?rs:[{empty:1}]).map(p=>{const d=document.createElement("article");if(p.empty){d.textContent="لا نتائج · No results";return d;}d.innerHTML=st.tab==="pests"?pestCard(p,sm):cropCard(p,sm);return d;}));
  };
  const renderCalendar=()=>{
   $("#searchwrap").style.display="none";
   const list=ops.filter(o=>o.months.includes(st.month));
   $("#count").textContent=`${list.length} / ${ops.length}`;
-  $("#chips").innerHTML=monthChips(st);
+  $("#chips").className="months";$("#chips").innerHTML=monthChips(st);
   const byCrop={};list.forEach(o=>{(byCrop[o.crop]=byCrop[o.crop]||[]).push(o)});
   const ids=Object.keys(byCrop).sort((a,b)=>(cb[a]?cb[a].name_ar:a).localeCompare(cb[b]?cb[b].name_ar:b));
   $("#out").innerHTML=ids.length?ids.map(cid=>`<article><h2>${cname(cb,cid)}</h2>${byCrop[cid].map(o=>opBlock(o,sm)).join("")}</article>`).join(""):`<article>لا توجد عمليات موثقة لهذا الشهر · <span dir="ltr">No sourced operations for this month</span></article>`;
  };
  const renderFarm=()=>{
   $("#searchwrap").style.display="none";
-  $("#chips").innerHTML=monthChips(st);
+  $("#chips").className="months";$("#chips").innerHTML=monthChips(st);
   $("#count").textContent=`${farm.plots.length}`;
   const opts=crops.map(c=>`<option value="${esc(c.id)}">${esc(c.name_ar)} · ${esc(c.name_en)}</option>`).join("");
   const form=`<article><h2>إضافة محصول · Add a crop</h2>
@@ -63,9 +63,11 @@ async function main(){
    <label>طريقة الري · Irrigation<select id="firr"><option value="flood">غمر · flood</option><option value="drip">تنقيط · drip</option><option value="sprinkler">رش · sprinkler</option><option value="other">أخرى · other</option></select></label>
    <button class="chip" id="fadd">إضافة · Add</button></div></article>`;
   const irr={flood:"غمر · flood",drip:"تنقيط · drip",sprinkler:"رش · sprinkler",other:"أخرى · other"};
+  const fmtDate=iso=>{if(!iso)return "";const dt=new Date(iso+"T00:00:00");if(isNaN(dt))return esc(iso);try{return new Intl.DateTimeFormat("ar-EG",{day:"numeric",month:"long",year:"numeric"}).format(dt)}catch(e){return esc(iso)}};
   const plots=farm.plots.map(p=>{const d=daysSince(p.planted);const ts=tasksFor(p);
+   const meta=[["المساحة · Area",p.area?esc(p.area)+" فدان":""],["الزراعة · Planted",fmtDate(p.planted)],["العمر · Age",d!==null&&d>=0?d+" يوم":""],["الري · Irrigation",p.irrigation?esc(irr[p.irrigation]||p.irrigation):""]].filter(x=>x[1]);
    return `<article><h2>${cname(cb,p.crop)}</h2>
-    <p class="tag">${p.area?esc(p.area)+" فدان · feddan":""} ${p.irrigation?" · "+esc(irr[p.irrigation]||p.irrigation):""}${p.planted?" · "+esc(p.planted):""}${d!==null&&d>=0?" · "+d+" يوم · days":""}</p>
+    <p class="meta">${meta.map(x=>`<span><b>${x[0]}</b>${x[1]}</span>`).join("")}</p>
     <p class="note" lang="ar" dir="rtl">مهام ${MONTHS[st.month-1][0]} من المصادر الرسمية، بالمواعيد كما وردت لا بيوم مخترع.</p>
     ${ts.length?ts.map(o=>{const k=`${p.id}|${o.id}|${new Date().getFullYear()}-${st.month}`;const done=!!farm.done[k];
       return `<section class="op"><h4><label><input type="checkbox" data-done="${esc(k)}"${done?" checked":""}> ${esc((OPT[o.kind]||[o.kind])[0])} · <span dir="ltr">${esc((OPT[o.kind]||["",o.kind])[1])}</span></label></h4><p lang="ar" dir="rtl">${esc(o.ar)}</p><p class="en" dir="ltr">${esc(o.en)}</p><p class="note" dir="ltr">Source: ${esc(sm[o.source]?sm[o.source].org:o.source)}</p></section>`}).join(""):`<p class="none">لا توجد عمليات موثقة لهذا المحصول في هذا الشهر · <span dir="ltr">No sourced operations for this crop this month</span></p>`}
