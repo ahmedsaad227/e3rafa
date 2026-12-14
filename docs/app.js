@@ -7,7 +7,7 @@ const KIND={cereals:"حبوب",vegetables:"خضروات",trees:"أشجار وب�
 const bi=(l,v)=>`<section><h3>${l}</h3>`+(v?`<p lang="ar" dir="rtl">${esc(v.ar)}</p><p class="en" lang="en" dir="ltr">${esc(v.en)}</p>`:`<p class="none">لا توجد بيانات موثقة بعد · <span dir="ltr">No sourced data yet</span></p>`)+`</section>`;
 const srcs=(p,sm)=>`<section class="src"><h3>المصادر · Sources</h3>`+p.sources.map(i=>`<a dir="ltr" href="${esc(sm[i].url)}">${esc(sm[i].org)}: ${esc(sm[i].title)}</a>`).join("")+`<p>آخر مراجعة · Reviewed: <span dir="ltr">${p.reviewed}</span></p></section>`;
 const photo=`<div class="photo">لا توجد صورة موثقة بعد · No verified photo yet</div>`;
-const head=p=>`${photo}<h2>${esc(p.name_ar)}</h2><p class="en" dir="ltr">${esc(p.name_en)} · <i>${esc(p.name_sci)}</i></p>`;
+const head=p=>`${photo}<h2>${esc(p.name_ar)}</h2><p class="en" dir="ltr">${esc(p.name_en)}${p.name_sci?` · <i>${esc(p.name_sci)}</i>`:""}</p>`;
 const rg=(l,r,u)=>r?`<tr><th>${l}</th><td dir="ltr">${r.opt_min}–${r.opt_max} ${u}</td><td dir="ltr">${r.abs_min}–${r.abs_max} ${u}</td></tr>`:"";
 const ad=(l,r)=>r?`<tr><th>${l}</th><td dir="ltr">${esc(r.optimal)}</td><td dir="ltr">${esc(r.absolute)}</td></tr>`:"";
 function pestCard(p,sm){return head(p)+`<p class="tag">${KIND[p.kind]||p.kind} · ${p.kind}</p>`+bi("الأعراض · Symptoms",p.symptoms)+bi("الانتشار · Spread",p.spread)+bi("الوقاية · Prevention",p.prevention)+bi("مكافحة زراعية · Cultural",p.control.cultural_mechanical)+bi("مكافحة حيوية · Biological",p.control.biological)+bi("كيميائية · Chemical",p.control.chemical)+(p.local||[]).map(x=>`<section><h3>في مصر · In Egypt</h3><p lang="ar" dir="rtl">${esc(x.ar)}</p><p class="en" dir="ltr">${esc(x.en)}</p></section>`).join("")+srcs(p,sm);}
