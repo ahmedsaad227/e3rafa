@@ -1670,5 +1670,290 @@
     "source": "arc-pomegranate-assiut-2023"
    }
   ]
+ },
+ {
+  "id": "banana",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "موز",
+  "name_en": "Banana",
+  "name_sci": "Musa spp.",
+  "life_span": "perennial",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "arc-banana-production"
+  ],
+  "reviewed": "2026-12-14",
+  "planting": [
+   {
+    "country": "مصر / Egypt (شتلات تقليدية)",
+    "ar": "الشتلات التقليدية تُزرع في الأرض المستديمة من منتصف فبراير إلى منتصف أبريل حسب ظروف المنطقة.",
+    "en": "Traditional suckers go into permanent ground from mid-February to mid-April depending on local conditions."
+   },
+   {
+    "country": "مصر / Egypt (شتلات أنسجة - عروة الربيع)",
+    "ar": "شتلات زراعة الأنسجة تُزرع في مارس وأبريل، وتزهر من منتصف أغسطس إلى نهاية أكتوبر في العام نفسه.",
+    "en": "Tissue-culture plantlets for the spring season are planted in March and April and flower from mid-August to the end of October the same year."
+   },
+   {
+    "country": "مصر / Egypt (شتلات أنسجة - العروة النيلية)",
+    "ar": "شتلات زراعة الأنسجة للعروة النيلية تُزرع في يوليو وأغسطس، وتزهر في يوليو وأغسطس من العام التالي.",
+    "en": "Tissue-culture plantlets for the Nile season are planted in July and August and flower in July and August of the following year."
+   }
+  ],
+  "aliases": [
+   "موز",
+   "banana",
+   "bananas",
+   "Musa"
+  ],
+  "scope": {
+   "ar": "مصر. المحتوى من مادة إرشادية رسمية على شبكة المعرفة الزراعية لمعهد بحوث وقاية النبات. أسماء المبيدات والجرعات الواردة في المادة لم تُنقل، وبند المكافحة الكيميائية يبقى فارغا حتى التحقق من التسجيل المصري.",
+   "en": "Egypt. Content comes from official extension material on the ministry's knowledge network by the Plant Protection Research Institute. Pesticide names and doses in the source are not carried over, and chemical-control detail stays empty until Egyptian registration is verified."
+  },
+  "details": [
+   {
+    "h_ar": "التقسيم النباتي والأصناف · Classification and varieties",
+    "h_en": "Classification and varieties",
+    "ar": "الموز Musa يتبع أربعة أقسام هي Rodchlamys وEumusa وCallimusa وAustralimusa، وأصناف الزراعة تتبع Musa Cavendishii. تُقسم الأصناف المصرية حسب طول الساق الكاذبة: أصناف قصيرة مثل الهندي بساق مترين وسباطة 15 إلى 18 كجم، والبسراى بساق 2.25 متر وسباطة 18 إلى 20 كجم. وأصناف طويلة مثل المغربي بساق 3.5 متر وسباطة 25 إلى 30 كجم، والوليامز بساق 2.75 متر وسباطة 30 إلى 35 كجم، وجراندنين بساق 2.5 متر وسباطة 30 إلى 35 كجم، والفاليري والبويو وهما قريبان من الصنف المحلي. وهناك أصناف طويلة جدا مثل البراديكا والسنديهي والإمبل غير تجارية ورديئة الصفات وتُستخدم كمصدات رياح.",
+    "en": "Banana, Musa, is divided into four sections: Rodchlamys, Eumusa, Callimusa and Australimusa, with cultivated varieties in Musa Cavendishii. Egyptian varieties are grouped by pseudostem height: short ones such as Hindi at 2 m with 15-18 kg bunches and Bisraawi at 2.25 m with 18-20 kg; tall ones such as Maghrabi at 3.5 m with 25-30 kg, Williams at 2.75 m with 30-35 kg, Grand Nain at 2.5 m with 30-35 kg, and Valery and Poyo which resemble the local variety; and very tall ones such as Baradika, Sundihi, Emble and Sandawalish, which are non-commercial and poor and are used as windbreaks.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "العوامل البيئية · Climate and site",
+    "h_en": "Climate and site",
+    "ar": "الموز يحتاج مناطق لا تنخفض فيها الحرارة عن 15 ولا تزيد على 45 مئوية، ويعتبر متوسط 21 مئوية شهريا الحد الأدنى للنمو. انخفاض الرطوبة عن 60% لساعات طويلة نهارا يؤدي إلى جفاف الأوراق، والصقيع الطويل يحرق الأوراق ويجفف الساق الكاذبة ويمتد ضرره إلى القمة النامية والنورة. الرياح الشديدة تمزق الأوراق والجذور وتكسر السيقان، ولذلك تُزرع مصدات من الكازوارينا أو الكافور، أو سياج من البوص أو الغاب بارتفاع لا يقل عن 3.5 متر، مع دعائم خشبية أو معدنية على شكل حرف Y لسند السباطات، ويُتجنب زراعة الأصناف الطويلة في المناطق المكشوفة خاصة الأراضي المستصلحة حديثا.",
+    "en": "Banana needs areas where temperature does not fall below 15 C or exceed 45 C, with a monthly mean of 21 C as the minimum for growth. Humidity below 60% for long daytime hours dries the leaves, and long frost burns leaves, dries the pseudostem and damages the growing point and flower. Strong wind tears leaves and roots and breaks stems, so windbreaks of Casuarina or Eucalyptus are planted, or a reed fence at least 3.5 m high, with wooden or metal Y-shaped props under the bunches, and tall varieties are avoided in exposed ground, especially newly reclaimed land.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "التربة · Soil",
+    "h_en": "Soil",
+    "ar": "أفضل الأراضي للموز هي الرملية المستصلحة حديثا والسلتية الخالية من الطفلة، والتي لا توجد تحتها طبقة صماء تحبس الماء ولا يرتفع فيها منسوب الماء الأرضي. ويُراعى خلو الأرض من النيماتودا لخطورتها على الموز، ولذلك لا تُزرع الأرض بالموز مرتين متتاليتين.",
+    "en": "The best banana soils are newly reclaimed sandy and silty soils free of clay, without a hardpan underneath that traps water and without a high water table. The ground should be free of nematodes because of their danger to banana, which is why the same land is not planted with banana twice in succession.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "الإكثار التقليدي والمشتل · Traditional propagation and nursery",
+    "h_en": "Traditional propagation and nursery",
+    "ar": "لا يُستخدم الإكثار بالبذرة إلا في برامج التربية، وأصناف مصر لا تعطي بذورا. وسائل الإكثار: البزوز بطول 20 إلى 30 سم، والخلفات وتُقسم إلى سيفية بطول 30 إلى 50 سم وهي أنسب وسيلة للمشتل، ومائية سطحية بأوراق عريضة لا يُنصح بها، وبالغة مكتملة النمو. وعند استخدام الخلفات تُقرط على ارتفاع 10 سم من قمة الكورمة ويُزال البرعم الطرفي لخروج أكبر عدد من الخلفات. والكورمات تُزرع بعد قطعها. ويُنشأ المشتل في أرض صفراء خفيفة جيدة الصرف خالية من النيماتودا تُجهز من ديسمبر ويناير، وتُقلع الشتلات في فبراير من العام التالي بعد إزالة الأوراق ما عدا الورقة الملفوفة. ويُشترط في الفسيلة الجيدة طول 80 إلى 100 سم من قمة الكورمة إلى تفرع الأوراق في الأصناف القصيرة، وساق كاذبة مخروطية، وقلقاسة كبيرة ممتلئة، وخلوها من الفيروس والنيماتودا.",
+    "en": "Seed propagation is used only in breeding, and Egyptian varieties set no seed. Traditional means are bizouz 20-30 cm long; suckers, split into sword suckers 30-50 cm long which are the best nursery material, surface water suckers with broad leaves which are not recommended, and mature suckers; and corms. Suckers are cut back to 10 cm above the corm top and the apical bud removed so more suckers form. Corms are planted after cutting. The nursery is made on light yellow, well-drained, nematode-free ground prepared in December and January, and plants are lifted the following February after all leaves but the rolled one are removed. A good sucker is 80-100 cm from corm top to leaf crown in short varieties, with a conical pseudostem, a large full corm and no virus or nematode.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "شتلات زراعة الأنسجة · Tissue-culture plantlets",
+    "h_en": "Tissue-culture plantlets",
+    "ar": "الإكثار الحديث يقوم على زراعة الأنسجة من القمم النامية. بعد خروج النباتات من المعمل تُغسل من بقايا البيئة الغذائية وتُزرع في قصارٍ قطرها 5 سم مملوءة بالرمل المغسول أو البيت موس، وتوضع في صوبة مغطاة بالبلاستيك مع رش نصف دقيقة كل ساعة. يبدأ تكوين الجذور بعد أسبوع ويصبح المجموع الجذري جيدا بعد شهر، وتبدأ التقسية بعد 25 يوما بفتح الغطاء تدريجيا من نصف ساعة يوميا حتى إزالته. بعد 45 إلى 60 يوما يصبح طول النبات نحو 10 سم بخمس أوراق فيُنقل إلى صوبة شبكية تظليلها 63% في أكياس مخلوط بيت موس ورمل، ويُسمد أسبوعيا، ويخرج بعد 60 إلى 75 يوما بطول 40 إلى 50 سم. ويجب استبعاد أي نباتات تختلف في شكل الأوراق أو لونها أو الطول لأنها تعطي نباتات غير مرغوبة.",
+    "en": "Modern propagation uses tissue culture from growing points. After leaving the lab, plantlets are washed free of medium and planted in 5 cm pots of washed sand or peat moss and kept in a plastic-covered house with misting for half a minute every hour. Roots start in a week and a good root system forms in a month; hardening starts at 25 days by opening the cover gradually from half an hour a day until it is removed. After 45-60 days plants reach about 10 cm with five leaves and move to a 63% shade house in bags of peat and sand, fertilised weekly, and leave after 60-75 days at 40-50 cm. Any plants differing in leaf shape, colour or height are discarded because they give off-types.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "مسافات الزراعة · Spacing",
+    "h_en": "Spacing",
+    "ar": "في أراضي الوادي المروية غمرا تُزرع الشتلات التقليدية على 3.5 في 3.5 متر للأصناف القصيرة مثل الهندي والبسراى، وعلى 4 في 4 متر للأصناف الطويلة. وفي الأراضي الرملية المروية بالتنقيط تُزرع شتلات الأنسجة غالبا على 3.5 في 3 متر. والزراعات الضيقة في الوادي تُزرع على 2 في 2 متر للقصيرة و2.5 في 2.5 متر للطويلة، وفي الرملية يمكن الزراعة على 3.5 في 3 متر بنباتين في الجورة يبعد أحدهما عن الآخر 50 سم فيحتاج الفدان 800 نبات في السنة الأولى، أو 4 في 2.5 متر بنباتين فيحتاج 840 نباتا، أو 3 في 2.5 متر بنبات واحد يحتاج 560 نباتا تُربى بجوارها نباتات لاحقا. والتكثيف في السنة الأولى يزيد إنتاجها فيعوض تكلفة الإنشاء.",
+    "en": "In valley land under flood irrigation, traditional suckers go at 3.5 by 3.5 m for short varieties such as Hindi and Bisraawi and 4 by 4 m for tall ones. In sandy land under drip, tissue-culture plants usually go at 3.5 by 3 m. Tight plantings in the valley use 2 by 2 m for short and 2.5 by 2.5 m for tall varieties; on sandy land options are 3.5 by 3 m with two plants per hole 50 cm apart needing 800 plants per feddan in year one, 4 by 2.5 m with two plants needing 840, or 3 by 2.5 m with one plant needing 560 and later plants trained beside it. Denser first-year planting raises first-year output and offsets establishment cost.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "التسميد · Fertilisation",
+    "h_en": "Fertilisation",
+    "ar": "في أراضي الوادي الطميية الصفراء تُسمد الجورة التي بها خلفة واحدة في السنة الأولى بـ 2 كجم سلفات نشادر تُضاف على دفعات. وفي الأراضي الرملية يُسمد الموز وفق نظام التنقيط بمعدلات أعلى، ويحتاج فدان الموز الرملي نحو 1200 كجم نترات نشادر و1600 كجم سلفات بوتاسيوم في السنة، أي نحو 400 وحدة آزوت و800 وحدة بوتاسيوم، وقد تزيد أو تنقص حسب التربة وحالة النبات. ويُضاف السماد البلدي بمعدل لا يقل عن 40 مترا مكعبا للفدان في الشتاء. والمادة الإرشادية تعرض أيضا التركيزات الحرجة للعناصر في الأوراق كأساس لبرنامج التسميد.",
+    "en": "In valley silty yellow soils a hole with one sucker gets 2 kg of ammonium sulphate in the first year, applied in splits. On sandy land under drip, rates are higher: a feddan needs about 1,200 kg ammonium nitrate and 1,600 kg potassium sulphate a year, roughly 400 nitrogen units and 800 potassium units, varying with soil and plant condition. Farmyard manure is added at not less than 40 cubic metres per feddan in winter. The material also gives critical leaf nutrient concentrations as the basis for a fertilisation programme.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "الموز حساس للماء، وجفاف الأرض يمزق الجذور اللحمية. بالغمر تُروى مزارع الوادي كل 5 إلى 8 أيام صيفا وكل 15 إلى 20 يوما شتاء. والتنقيط ضروري في الأراضي الرملية التي لا ينجح فيها الغمر. والاحتياج المائي اليومي للفدان يبدأ من 10 إلى 15 مترا مكعبا في يناير، ويزيد إلى 30 إلى 40 في يونيو وإلى 40 إلى 50 في يوليو وأغسطس، ثم ينخفض إلى 35 إلى 40 في سبتمبر و25 إلى 35 في أكتوبر و15 إلى 20 في نوفمبر و10 إلى 15 في ديسمبر. ويُتجنب الري وقت الظهيرة صيفا ويُروى على فترتين صباحا ومساء، مع مرور دوري على النقاطات والخراطيم والمحابس ومراعاة الضغوط ونظافة الفلاتر.",
+    "en": "Banana is sensitive to water, and dry soil tears its fleshy roots. Under flood, valley orchards are irrigated every 5-8 days in summer and every 15-20 days in winter. Drip is essential on sandy land, where flood does not work. Daily water need per feddan runs from 10-15 cubic metres in January to 30-40 in June and 40-50 in July and August, then down to 35-40 in September, 25-35 in October, 15-20 in November and 10-15 in December. Midday irrigation is avoided in summer, watering is split between morning and evening, and emitters, lines and valves are checked regularly with attention to pressure and clean filters.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "التربية والانتخاب وخدمة الأرض · Suckering and field care",
+    "h_en": "Suckering and field care",
+    "ar": "الانتخاب هو اختيار العدد المناسب من الخلفات حول الأم لإعطاء محصول العام التالي وإزالة ما عداها. مع الشتلات التقليدية تظهر البزوز بعد نحو شهرين وتُترك حتى يوليو ثم يُجرى الانتخاب، ومع شتلات الأنسجة تظهر بعد نحو شهر وتُزال حتى نهاية يونيو. ومن السنة الثانية تُضم كل جورة 2 إلى 3 نباتات كبيرة في الزراعات الواسعة ونبات واحد في الضيقة. ويُراعى أن تكون الخلفات المختارة موزعة بانتظام حول الأم وقريبة منها وغير ملتصقة بها، وتُزال الخلفات التي تظهر في وسط الجورة، ولا تُختار الخلفات المائية ذات الأوراق العريضة الخارجة من كورمات قديمة. والعزيق سطحي لأن نحو 40% من الجذور الشعرية الماصة في أول 20% من سطح التربة. والقلقسة إزالة قلقاسات الأمهات القديمة وردم مكانها. والتوريقة إزالة الأوراق الجافة في مارس بعد الشتاء والحصاد، وفي يوليو لكشف الخلفات المرباة.",
+    "en": "Selection means keeping the right number of suckers around the mother plant for next year's crop and removing the rest. With traditional suckers, bizouz appear after about two months, are left until July and then selected; with tissue-culture plants they appear after about a month and are removed until the end of June. From the second year each hole carries 2-3 large plants in wide plantings and one in tight ones. Chosen suckers should be evenly spread around the mother, close to it but not touching, suckers appearing in the middle of the hole are removed, and broad-leaved water suckers from old corms are not chosen. Hoeing is shallow because about 40% of feeding roots sit in the top 20% of the soil. Corms of old mothers are removed and the space filled, and dry leaves are cleared in March after winter and harvest and in July to expose the selected suckers.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "قطع الكوز الزهرى والتكييس · Removing the male bud and bagging",
+    "h_en": "Removing the male bud and bagging",
+    "ar": "قطع الكوز الزهرى هو إزالة الأزهار المذكرة من العنقود، ويتم في إحدى ثلاث مراحل: إزالة الثلث السفلي من البرعم بعد تفتح أول كف، أو إزالة النصف السفلي بعد تفتح الكف الخامس، أو إزالة البرعم بالكامل بعد تفتح جميع الكفوف مع ترك جزء من الحامل لا يقل عن طول معين. والتكييس تغطية السباطات بأكياس بولي إثيلين زرقاء طولها 120 إلى 150 سم وسمك 70 ميكرونا، تُربط من أعلى عند العنق وتُترك مفتوحة من أسفل ويمكن تخريمها بثقوب قطرها 1 سم، لتوفير جو مناسب من الحرارة والرطوبة خلال نوفمبر إلى يناير.",
+    "en": "Removing the male bud takes the male flowers off the bunch, done at one of three stages: the lower third of the bud after the first hand opens, the lower half after the fifth hand opens, or the whole bud after all hands open while leaving part of the stalk. Bagging covers bunches with blue polyethylene bags 120-150 cm long and 70 microns thick, tied at the neck, left open at the bottom and optionally perforated with 1 cm holes, to hold heat and humidity from November to January.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "المحصول وعلامات القطع · Yield and harvest signs",
+    "h_en": "Yield and harvest signs",
+    "ar": "محصول الأمهات من الشتلات التقليدية منخفض في السنة الأولى ويتراوح بين 2 و5 أطنان للفدان، ويزيد تدريجيا في السنوات التالية حتى 10 إلى 15 طنا حسب نظام الري والخدمة. وتُقطع الثمار خضراء ولا تُترك لتنضج على النبات لأن الناضجة على النبات تفقد صفاتها وتتحمل التداول أقل. ومن علامات اكتمال النمو عدد الأيام من التزهير: 100 إلى 120 يوما للسباطات التي تزهر في يوليو، و125 إلى 150 يوما، و130 إلى 180 يوما للتي تزهر في سبتمبر، مع تقارب الكفوف واندماج السباطة واستدارة الأصابع. وأقل درجة قطع هي استدارة ثلاثة أرباع، ودرجة ممتلئ نوعا تصلح للتصدير، وممتلئ تماما للسوق المحلي فقط.",
+    "en": "Mother-plant yield from traditional suckers is low in the first year at 2-5 tonnes per feddan and rises over the following years to 10-15 tonnes depending on irrigation and management. Fruit is cut green and not left to ripen on the plant, because fruit ripening on the plant loses eating and keeping quality. Signs of maturity include days from flowering: 100-120 days for bunches flowering in July, 125-150 days, and 130-180 days for September flowering, along with hands closing up, the bunch filling out and fingers rounding. The minimum cutting grade is three-quarters round; 'fairly full' suits export and 'fully full' only the local market.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "القطع والتخزين والإنضاج · Cutting, storage and ripening",
+    "h_en": "Cutting, storage and ripening",
+    "ar": "يُجرى القطع والتحميل بفردين مدربين، وتُقطع السباطة بجزء من حاملها بطول 15 إلى 20 سم ولا تُوضع على الأرض بل تُستقبل على حامل خاص. وتُخزن الثمار الخضراء على 13 إلى 14 مئوية ورطوبة 85 إلى 90% لمدة 3 إلى 4 أسابيع مع إزالة ما بدأ نضجه، وتُخزن الناضجة على 15 مئوية ورطوبة 85% لأسبوع على الأكثر. والإنضاج في غرف خاصة: أفضل حرارة 18 إلى 20 مئوية ورطوبة 90%، ويُستخدم غاز الإثيلين أو الأسيتيلين بتركيز 1000 جزء في المليون لمدة يوم إلى يومين مع تهوية بعدها، وتنضج الثمار بعد 3 إلى 7 أيام حسب درجة اكتمال النمو والموسم. ودليل اللون يمتد من أخضر غامق إلى أصفر ببقع بنية، ويُسوق عادة عند الدرجة الثالثة أو الرابعة.",
+    "en": "Cutting and carrying is done by two trained workers; the bunch is cut with 15-20 cm of stalk and never set on the ground but received on a special carrier. Green fruit is stored at 13-14 C and 85-90% humidity for 3-4 weeks with ripening fruit removed, and ripe fruit at 15 C and 85% humidity for a week at most. Ripening is done in special rooms: best at 18-20 C and 90% humidity, with ethylene or acetylene at 1000 ppm for one to two days followed by ventilation, and fruit ripens in 3-7 days depending on maturity and season. The colour guide runs from dark green to fully yellow with brown spots, and fruit is usually marketed at stage three or four.",
+    "source": "arc-banana-production"
+   },
+   {
+    "h_ar": "تدوير مخلفات المزرعة · Using banana waste",
+    "h_en": "Using banana waste",
+    "ar": "مخلفات مزرعة الموز من أوراق وسيقان كاذبة يمكن تحويلها إلى سماد عضوي: مساحة 2.5 في 1.5 متر لكل طن مخلفات في حفرة منخفضة 10 إلى 15 سم مع دك القاع، وتقطيع المخلفات وتقسيمها عشرة أقسام، وإضافة 250 كجم سماد بلدي أو روث لكل طن، ومخلوط من سلفات النشادر وسوبر الفوسفات ومنشط ميكروبي. تُبنى الكومة في طبقات وتُترك 6 أسابيع مع رش الماء للحفاظ على رطوبة 60%، ثم تُقلب بعد الأسبوع السادس وبعد 4 أسابيع ثم بعد أسبوعين، ويتحول المخلف إلى سماد متحلل بعد 3 إلى 5 شهور.",
+    "en": "Banana farm waste, leaves and pseudostems, can be turned into compost: allow 2.5 by 1.5 m per tonne of waste in a pit 10-15 cm below ground with a tamped floor, chop the waste and split it into ten parts, add 250 kg of manure per tonne, and a mix of ammonium sulphate, superphosphate and a microbial activator. The heap is built in layers and left six weeks with watering to hold 60% moisture, then turned after week six, again after four weeks and again after two, and the waste becomes finished compost in three to five months.",
+    "source": "arc-banana-production"
+   }
+  ]
+ },
+ {
+  "id": "peach",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "خوخ ونكتارين",
+  "name_en": "Peach and nectarine",
+  "name_sci": "Prunus persica",
+  "life_span": "perennial",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "arc-peach-784"
+  ],
+  "reviewed": "2026-12-14",
+  "planting": [],
+  "aliases": [
+   "خوخ",
+   "نكتارين",
+   "peach",
+   "peaches",
+   "nectarine",
+   "Prunus persica",
+   "خوخ ونكتارين"
+  ],
+  "scope": {
+   "ar": "مصر. المحتوى من النشرة الإرشادية الرسمية 784 لسنة 2003 لمعهد بحوث البساتين، وهي نشرة قديمة ويظهر تاريخها مع كل بند، والأصناف والأسعار والمواصفات فيها تعود لتاريخ النشر. أسماء المبيدات وجرعاتها لم تُنقل، وبند المكافحة الكيميائية يبقى فارغا حتى التحقق من التسجيل المصري.",
+   "en": "Egypt. Content comes from official extension bulletin 784/2003 of the Horticulture Research Institute; the bulletin is old, its date is shown with each item, and the varieties and figures are those of its publication year. Pesticide names and doses are not carried over, and chemical-control detail stays empty until Egyptian registration is verified."
+  },
+  "details": [
+   {
+    "h_ar": "الأهمية الاقتصادية · Economic importance",
+    "h_en": "Economic importance",
+    "ar": "الخوخ من أكثر الفاكهة نموا في شمال وجنوب المناطق المعتدلة، ويحتل المركز الأول بين الفاكهة متساقطة الأوراق في مصر من حيث المساحة والأهمية الاقتصادية. وأوروبا أكبر مناطق الإنتاج بنحو 49% من إنتاج العالم تليها آسيا بنحو 21%. وميزة مصر التصديرية في إمكانية تصدير الخوخ إلى أوروبا والخليج في أبريل ومايو حين تكون المنافسة محدودة، ولهذا تُختار الأصناف المبكرة في زراعات التصدير.",
+    "en": "Peach grows across the temperate zones north and south and ranks first among deciduous fruit in Egypt by area and economic weight. Europe is the largest producing region at about 49% of world output, followed by Asia at about 21%. Egypt's export advantage is the April-May window when competition is limited, which is why early varieties are chosen for export plantings.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "التربة وملوحة الماء · Soil and water salinity",
+    "h_en": "Soil and water salinity",
+    "ar": "يفضل ألا تزيد ملوحة التربة عن نحو 1100 جزء في المليون، وأن تكون مياه الري أقل من نحو 800 جزء في المليون، لأن المحصول يقل بزيادة الملوحة. وتجود الزراعة في الأراضي الخفيفة جيدة الصرف، والنشرة تعرض جدول نسب نقص المحصول عند مستويات مختلفة من ملوحة التربة ومياه الري.",
+    "en": "Soil salinity should stay below about 1,100 ppm and irrigation water below about 800 ppm, because yield falls as salinity rises. Peach does best on light, well-drained soils, and the bulletin gives a table of yield loss at different soil and water salinity levels.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "احتياجات البرودة والحرارة · Chilling and heat",
+    "h_en": "Chilling and heat",
+    "ar": "تتباين الأصناف في احتياجها للبرودة من أقل من 100 ساعة تحت 7 مئوية مثل فلورداجراند إلى أكثر من 950 ساعة مثل ردهافن ورليانس. والأصناف عالية الاحتياج لا تنجح في المناطق الدافئة مثل مصر، إذ يتأخر تفتح البراعم الخضرية والزهرية ويصبح غير منتظم ويقل عدد الأوراق. ويحتاج الخوخ كذلك إلى وحدات حرارية مناسبة لكل صنف لنضج الثمار مبكرا وتحسين صفاتها، ويتأثر خشب الأشجار في السكون بدرجات ما تحت التجمد.",
+    "en": "Varieties range from under 100 chilling hours below 7 C, such as Flordagrand, to over 950 hours, such as Redhaven and Reliance. High-chill varieties fail in warm areas such as Egypt: leaf and flower buds open late and unevenly and leaf numbers fall. Peach also needs the right heat units for each variety to ripen early and well, and dormant wood is damaged by freezing temperatures.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "الأصناف المحلية · Local varieties",
+    "h_en": "Local varieties",
+    "ar": "توجد سلالات كثيرة ناتجة من أشجار بذرية لخوخ ميت غمر في الدقهلية، تتباين في مواعيد النضج ومواصفات الثمار بين مبكرة ومتوسطة ومتأخرة، ومنها الشامي والحجازي والسلطاني ولون لبها أبيض. وخوخ سيناء المبكر ثماره ملتصقة النواة كبيرة الحجم، وخوخ سيناء المتأخر سائب النواة صغير الحجم.",
+    "en": "Many strains come from seedling trees of the Mit Ghamr peach in Dakahlia, varying in ripening time and fruit from early to late, among them Shami, Hegazi and Sultani with white flesh. The early Sinai peach is clingstone and large, the late Sinai peach freestone and small.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "أصناف الخوخ الأجنبية · Foreign peach varieties",
+    "h_en": "Foreign peach varieties",
+    "ar": "الموج: لحم أبيض سائب النواة صغير الحجم مبكر ينضج الأسبوع الثاني من أبريل ومحصوله 10 إلى 12 طنا للفدان. فلوريدا برنس: يحتاج 150 ساعة برودة، لحم أصفر متوسط الحجم ملتصق النواة صلب، ينضج منتصف أبريل، ومحصوله 8 إلى 10 أطنان. إيرلي جراند: لحم أصفر كبير صلب، ينضج الأسبوع الأول من مايو بعد 81 يوما من الإزهار الكامل. دزرت رد: أحمر كبير لحم أصفر، ينضج الأسبوع الثالث من مايو، عالي المحصول 10 إلى 12 طنا. تروبيك سنو: لحم أبيض سائب النواة، ينضج نهاية مايو وأول يونيو، 10 إلى 12 طنا. سويلنج: سكر 17% وحموضة 0.02%، ينضج الأسبوع الأول من يونيو. تروبك سويت: ينضج 7 يونيو. سمرست: يحتاج 550 ساعة برودة وينضج في سبتمبر وأكتوبر ويحتاج معاملات لكسر السكون.",
+    "en": "Mog has white freestone flesh, is small and early, ripening in the second week of April at 10-12 tonnes per feddan. Florida Prince needs 150 chilling hours, has yellow flesh, medium size, clingstone and firm, ripens mid-April at 8-10 tonnes. Early Grand has large firm yellow flesh and ripens in the first week of May, 81 days from full bloom. Desert Red is large and red with yellow flesh, ripens in the third week of May at 10-12 tonnes. Tropical Snow has white freestone flesh and ripens in late May and early June at 10-12 tonnes. Sweeling reaches 17% sugar with 0.02% acidity and ripens in the first week of June. Tropical Sweet ripens on 7 June. Somerset needs 550 chilling hours, ripens in September and October and needs dormancy-breaking treatments.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "أصناف النكتارين · Nectarine varieties",
+    "h_en": "Nectarine varieties",
+    "ar": "فلوردا 7/2 مبكر جدا ينضج الأسبوع الأول من مايو، ثمرته مستديرة ولبها أصفر. فلوردا 5/14 غزير المحصول ينضج الأسبوع الأول من يونيو، كروي الشكل أحمر الجلد أصفر اللحم. فلوردا 6/3 وصن رد متوسطا التبكير، كبيرا الحجم سائبا النواة أصفر اللحم. أرمكينج متأخر وحساس جدا للبياض الدقيقي، ثماره كمثرية الشكل جيدة المذاق صفراء اللحم. بانامينت متأخر النضج غزير الحمل كروي قرمزي اللون.",
+    "en": "Florida 7/2 is very early, ripening in the first week of May with round fruit and yellow flesh. Florida 5/14 is heavy-cropping, ripening in the first week of June, round with red skin and yellow flesh. Florida 6/3 and Sun Red are mid-early, large, freestone with yellow flesh. Armking is late and very sensitive to powdery mildew, with pear-shaped, good-flavoured yellow flesh. Panamint is late and heavy-cropping with round crimson fruit.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "الأصول · Rootstocks",
+    "h_en": "Rootstocks",
+    "ar": "شتلات خوخ ميت غمر البذرية أصل جيد متوافق يعطي نموا قويا ومحصولا جيدا. ولا يُنصح بالمشمش أصلا رغم مقاومته للنيماتودا لأن عدم التوافق يظهر مع تقدم العمر، ولا بالبرقوق المريانا لعدم التوافق وضعف الأشجار. ويُستخدم اللوز المر والحلو في الأراضي الجيرية والمناطق المطرية لقوة جذوره وعمقه. ومن الأصول الأجنبية: أوكيناوا مقاوم للنيماتودا متوافق ونموه قوي، ونيماجارد من الخوخ الصيني مقاوم للنيماتودا ويحتاج برودة عالية، ونيمارد أوراقه حمراء يسهل تمييزه وبرودته قليلة، وفلورداجراند لا يتحمل الجير ويبكر التزهير، والخوخ الصيني دافيديانا قوي النمو ويحتاج نحو 700 ساعة برودة، وميسوري عالي الاحتياج للبرودة يؤخر تحرك البراعم، وهانسن هجين لوز وخوخ بسلالتين 536 و2168، وGF 305 منتخب في فرنسا مقاوم للنيماتودا ومتوافق مع جميع الأصناف.",
+    "en": "Mit Ghamr seedling peach is a good, compatible rootstock giving strong growth and good yield. Apricot is not recommended despite nematode resistance because incompatibility appears with age, and Mariana plum is not recommended because of incompatibility and weak trees. Bitter and sweet almond are used on calcareous soils and in rainfed areas for their deep, strong roots. Foreign stocks include Okinawa, nematode-resistant, compatible and vigorous; Nemaguard, from Chinese peach, nematode-resistant with a high chilling need; Nemared with red leaves, easy to identify and low-chill; Flordaguard, which does not tolerate lime and brings flowering forward; Prunus davidiana, vigorous and needing about 700 chilling hours; Missouri, high-chill and delaying bud break; Hansen, an almond-peach hybrid in two lines, 536 and 2168; and GF 305, selected in France, nematode-resistant and compatible with all varieties.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "الإكثار والتطعيم · Propagation and grafting",
+    "h_en": "Propagation and grafting",
+    "ar": "تُكاثر الأصول البذرية بإنبات البذور في خطوط المشتل بعد كمر بارد في وسط رطب على 5 مئوية لمدة 30 إلى 90 يوما حسب الأصل. ويُكاثر الخوخ بالتطعيم على هذه الأصول. والتطعيم بالعين يجري أثناء موسم النمو من مايو إلى سبتمبر على ارتفاع 15 إلى 20 سم من سطح الأرض، والرقطة في مايو ويونيو، والكشط في مايو ويونيو بنسبة نجاح عالية، والقلم القمي في يناير وفبراير قبل تحرك البراعم ويُستخدم لتغيير الصنف. ومن أسباب فشل التطعيم: عدم التوافق، وضعف التحام الكامبيوم، والوضع العكسي للطعام، والتوقيت الخاطئ، وإصابة الأصل أو الطعم، وجفاف الطعم أو تعرضه للصقيع، وعدم سكون الطعم، وعدم التغطية الكاملة بالشمع، والتظليل، وتأخر إزالة الأربطة.",
+    "en": "Seedling rootstocks are raised by sowing after cold stratification at 5 C for 30-90 days depending on the stock, and peach is propagated by grafting onto them. Budding runs through the growing season from May to September at 15-20 cm above ground; patch budding in May and June; chip budding in May and June with a high take; and top grafting in January and February before bud break, used to change variety. Graft failures come from incompatibility, poor cambium contact, an inverted scion, wrong timing, pest or disease on stock or scion, a dried or frosted scion, a scion not dormant, incomplete wax cover, shading, and ties left on too long.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "إنشاء البستان · Orchard planning",
+    "h_en": "Orchard planning",
+    "ar": "عند إنشاء البستان تُراعى جملة أمور: اختيار الأصناف وملاءمتها لخطة المزرعة، وموعد ظهور المحصول وملاءمة كميته لخطة التسويق، ومسافات الزراعة المناسبة للتربة والمياه وطريقة التربية، ومواصفات شبكة الري، وطريقة إعداد الأرض في جور أو خنادق، وكميات الأسمدة والمحسنات، وعدد الشتلات ومواصفاتها، والإنشاءات اللازمة لطرق تربية غير الكأسية أو للإنتاج للتصدير، ومصدات الرياح، والميزانية التقديرية للإنشاء والمصروفات الجارية. والمسافة بين الأشجار تتوقف على نوع التربة والصنف وطريقة التربية، وفي المزارع الجديدة بالتنقيط تُجهز الشبكة قبل الزراعة.",
+    "en": "Setting up an orchard means choosing varieties that fit the farm plan, checking when the crop comes and whether its volume suits the marketing plan, matching spacing to soil, water and training method, specifying the irrigation network, deciding pit or trench preparation, planning manure and amendments, plant numbers and quality, the structures needed for non-vase training or export production, windbreaks, and the capital and running budget. Spacing depends on soil, variety and training, and on new drip-irrigated farms the network goes in before planting.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "كسر سكون البراعم · Breaking dormancy",
+    "h_en": "Breaking dormancy",
+    "ar": "أكثر من 90% من مساحة الخوخ في مصر أصناف منخفضة الاحتياج للبرودة بين 150 و400 ساعة تحت 7.2 مئوية، ولهذا تُتبع معاملات لكسر السكون. ويُساعد عليها تجنب التسميد الآزوتي المتأخر، وتنظيم الري بعد الجمع وعدم الإسراف فيه، والتقليم المبكر والمتوازن.",
+    "en": "More than 90% of Egypt's peach area is planted with low-chill varieties needing 150-400 hours below 7.2 C, so dormancy-breaking treatments are used. These work better with no late nitrogen, controlled irrigation after harvest without excess, and early, balanced pruning.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "التسميد · Fertilisation",
+    "h_en": "Fertilisation",
+    "ar": "قبل وضع برنامج التسميد يُجرى تحليل تربة وتحليل أوراق في أبريل ومايو لمقارنة العناصر بالمستوى الأمثل، والنشرة تعرض جدول المستوى الأمثل وأعراض نقص النيتروجين والفوسفور والبوتاسيوم والبورون والحديد والمنجنيز والزنك والمغنسيوم والكبريت والنحاس. وتوضع الأسمدة العضوية والكيميائية في أكتوبر ونوفمبر في خندقين على جانبي الجذع بالتبادل سنة بعد أخرى حول محيط انتشار الجذور. وفي الأشجار المروية بالتنقيط تُضاف الأسمدة مع ماء الري: عند انتفاخ البراعم، وبعد تمام العقد ووصول الثمار إلى خمس حجمها، وبعد الجمع، بمعدلات مختلفة لكل مرحلة، مع رش ورقى للحديد والمنجنيز والزنك واليوريا بعد العقد واكتمال خروج الأوراق.",
+    "en": "Before setting a fertilisation programme, soil and leaf analysis in April and May are compared against optimum levels, and the bulletin gives the optimum table plus deficiency symptoms for nitrogen, phosphorus, potassium, boron, iron, manganese, zinc, magnesium, sulphur and copper. Organic and chemical fertilisers go on in October and November in two trenches either side of the trunk, alternating sides year by year, around the root spread. On drip, fertiliser goes through the water at bud swell, after fruit set when fruit reach a fifth of their size, and after harvest, at different rates for each stage, with a foliar spray of iron, manganese, zinc and urea after set once leaves are out.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "كمية الري وعدد الريات تتوقف على التربة والمنطقة والحرارة. وفي بساتين الغمر يُفضل الري على البارد لتتخلل المياه طبقات التربة، ويُوقف الري أثناء التزهير ولا يُروى عند الضرورة القصوى إلا رية خفيفة، مع عمل حلقات أو باكية حول الشجرة لمنع وصول الماء إلى الجذع. وبعد التزهير والعقد لا تزيد الفترات بين الريات عن 15 إلى 20 يوما حسب التربة والصرف والحرارة، والأشجار الصغيرة تحتاج رطوبة مستمرة. وبعد الجمع تُعطى ريتان إلى ثلاث ريات ثم تُترك الأشجار بدون ري من أول ديسمبر إلى آخر يناير. وفي الأراضي الجديدة بالتنقيط تحدد الكمية بحسب المنطقة والتربة وعمر الشجرة والحرارة، وتعرض النشرة جدولا باللترات لكل شجرة يوميا.",
+    "en": "Water amount and frequency depend on soil, region and temperature. In flood orchards watering is done slowly so water works through the soil, irrigation stops during flowering with only a light emergency watering, and rings or basins keep water off the trunk. After flowering and set, intervals do not exceed 15-20 days depending on soil, drainage and heat, and young trees need constant moisture. After harvest two or three irrigations are given, then trees go without irrigation from the start of December to the end of January. On new drip land the amount depends on region, soil, tree age and heat, and the bulletin gives a table of litres per tree per day.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "التربية والتقليم · Training and pruning",
+    "h_en": "Training and pruning",
+    "ar": "التقليم نوعان: تقليم تربية للأشجار الصغيرة لبناء هيكل قوي يعطي إثمارا عاليا مبكرا، وتقليم صيانة سنوي للأشجار الكبيرة لتجديد وحدات الإثمار والتحكم في موعد الإثمار. وطرق التربية تشمل الكأسية والقائد الوسطى والوسطى المحور والقائد الوسطى المزدوج والريشية والتربية على أسلاك في الزراعة المكثفة مثل تاتورا. وفي مصر يُفضل الكأسية: تُقرط الأشجار عند الغرس إلى 60 أو 80 سم، ويُختار من الأفرع ما يبني الهيكل في الشتاء، ويُجرى تقليم صيفي لانتخاب الأفرع الداخلية وغير المرغوبة دون مغالاة. وفي تقليم الإثمار تُزال الأفرع الجافة والمكسورة والمريضة والمصابة والمتعارضة والنامية للداخل، وتُقصر الأفرع المختارة بمقدار الربع أو الثلث حسب قوتها.",
+    "en": "Pruning is of two kinds: training young trees to build a strong frame that fruits early and heavily, and annual maintenance pruning of older trees to renew fruiting wood and control timing. Training methods include the open vase, central leader, modified central leader, double central leader, the feather method, and trellis systems such as Tatura for dense plantings. Egypt favours the open vase: trees are cut back at planting to 60-80 cm, branches are chosen in winter to build the frame, and summer pruning selects or removes inner and unwanted branches without overdoing it. Fruiting pruning removes dry, broken, diseased, pest-damaged, crossing and inward branches and shortens chosen branches by a quarter to a third according to vigour.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "خف الثمار · Fruit thinning",
+    "h_en": "Fruit thinning",
+    "ar": "الغرض من الخف الحصول على ثمار كبيرة تصلح للتصدير وتلوين جيد وثمار متماثلة الأحجام وإزالة غير المرغوب فيها، لأن زيادة سطح الأوراق المخصصة لكل ثمرة تزيد الحجم والتلوين. والخف اليدوي مفضل رغم تكلفته لأنه يسمح باستبعاد الثمار غير المرغوب فيها، وكلما بكّر الخف زاد حجم الثمار وقصرت مدة تكوينها. والخف الكيميائي لم يعط نتائج ثابتة، والخف الميكانيكي بالطرق على الأفرع يُستخدم عند ارتفاع تكلفة العمالة في المزارع الكبيرة.",
+    "en": "Thinning aims at large export-grade fruit, good colour, even sizes and removal of unwanted fruit, because more leaf area per fruit means bigger, better-coloured fruit. Hand thinning is preferred despite its cost because unwanted fruit can be removed, and the earlier it is done the larger the fruit and the shorter its finishing time. Chemical thinning has not given consistent results, and mechanical thinning by striking branches is used where labour is costly on large farms.",
+    "source": "arc-peach-784"
+   },
+   {
+    "h_ar": "الجمع والتسويق · Harvest and marketing",
+    "h_en": "Harvest and marketing",
+    "ar": "تُقطف الثمار عند اكتمال تكوينها بستانيا مع قدرتها على إكمال النضج والتلوين بعد القطف. ودلائل النضج: عدد الأيام من التزهير الكامل، وحجم ووزن الصنف، وسهولة فصل الثمرة، وقلة الصلابة، ولون القشرة واللب، وسهولة انفصال اللحم عن النواة، وارتفاع المواد الصلبة الذائبة، وانخفاض الحموضة، ولا يُعتمد على دليل واحد منها. ويُجرى الجمع في الصباح البكر بعد تطاير الندى في عبوات بلاستيكية دون هز الأشجار، بمقصات خاصة أو باليد بلف الثمرة. وللتسويق تُستخدم عبوات كرتون أو خشب مبطنة في طبقتين، أو أطباق سعة 1 إلى 2 كجم في طبقة واحدة تغطى بالسلوفان المثقب، ولا تُخلط الأصناف. ومن عوامل التلف: العفن البني، والثمار الزائدة النضج، وتكاثف الرطوبة بعد الثلاجات، والأضرار الميكانيكية، وخلط درجات النضج والحجم والتلوين، والحرارة العالية، وفقد الرطوبة، وتصاعد الإثيلين في المخازن، والمواد الكيميائية، والتخزين تحت 10 مئوية مدة طويلة.",
+    "en": "Fruit is picked when botanically complete but able to finish ripening and colouring off the tree. Maturity signs are days from full bloom, the variety's size and weight, how easily fruit separates, low firmness, skin and flesh colour, how easily flesh leaves the stone, rising soluble solids and falling acidity, and no single sign is used alone. Picking is done early in the morning after the dew, into plastic containers, without shaking trees, with special clippers or by hand with a twist. For market, lined cartons or wooden boxes hold two layers, or 1-2 kg trays hold a single layer under perforated film, and varieties are not mixed. Damage comes from brown rot, over-ripe fruit, condensation after cold storage, mechanical injury, mixing ripeness, size and colour, high heat, moisture loss, ethylene building up in stores, chemical injury, and long storage below 10 C.",
+    "source": "arc-peach-784"
+   }
+  ]
  }
 ]
