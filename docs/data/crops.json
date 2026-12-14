@@ -2245,5 +2245,253 @@
     "source": "arc-trees-home"
    }
   ]
+ },
+ {
+  "id": "onion",
+  "category": "vegetables",
+  "category_ar": "خضروات",
+  "name_ar": "بصل",
+  "name_en": "Onion",
+  "name_sci": "Allium cepa",
+  "life_span": "annual",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "arc-onion-923"
+  ],
+  "reviewed": "2026-12-14",
+  "planting": [
+   {
+    "country": "مصر / Egypt (الوجه القبلي)",
+    "ar": "مشتل العروة الشتوية من منتصف أغسطس إلى نهاية سبتمبر، والشتل في الأرض المستديمة من منتصف أكتوبر إلى منتصف نوفمبر.",
+    "en": "Winter-season nursery in Upper Egypt from mid-August to the end of September, transplanting to permanent ground from mid-October to mid-November."
+   },
+   {
+    "country": "مصر / Egypt (الوجه البحري)",
+    "ar": "مشتل العروة الشتوية من أول أكتوبر إلى نهاية نوفمبر، والشتل من أول ديسمبر، ويمتد في الزراعات المتأخرة والتحميل إلى آخر يناير وأوائل فبراير.",
+    "en": "Winter-season nursery in Lower Egypt from the start of October to the end of November, transplanting from the start of December, running to late January and early February in late and intercropped plantings."
+   }
+  ],
+  "aliases": [
+   "بصل",
+   "onion",
+   "onions",
+   "Allium cepa",
+   "بصل فتيل"
+  ],
+  "scope": {
+   "ar": "مصر. المحتوى من النشرة الإرشادية الرسمية 923 لسنة 2004، وهي نشرة قديمة ويظهر تاريخها مع كل بند، والأصناف والكميات فيها تعود لتاريخ النشر. أسماء المبيدات وجرعاتها لم تُنقل، وبند المكافحة الكيميائية يبقى فارغا حتى التحقق من التسجيل المصري.",
+   "en": "Egypt. Content comes from official extension bulletin 923 (2004); the bulletin is old and its date is shown with each item, so the varieties and rates are those of its publication year. Pesticide names and doses are not carried over, and chemical-control detail stays empty until Egyptian registration is verified."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف · Varieties",
+    "h_en": "Varieties",
+    "ar": "جيزة 6 محسن يزرع في الوجه القبلي خاصة العروة الشتوية، أبصاله صفراء ذهبية مبططة، جيد التخزين ويصلح للتصدير والتجفيف، ولا يجود في الوجه البحري. وجيزة 20 يزرع في الوجهين في العروات الشتوية والصيفية المبكرة، وفير المحصول وجيد التخزين ولونه أدكن. وشندويل 1 مبكر النضج يبكر نحو أسبوعين عن جيزة 6 محسن ويصلح للتصدير المبكر. والبحيري الأحمر (الطنطاوي) لون القشرة واللحم أحمر، يجود في الوجه البحري ولا يصلح للتجفيف ويُصدَّر إلى الدول العربية.",
+    "en": "Giza 6 Mohsen is grown in Upper Egypt, especially the winter season: golden-yellow flattened bulbs, good keeping, suitable for export and drying, and it does not do well in the Delta. Giza 20 is grown in both regions in winter and early summer seasons, heavy yielding and good keeping with darker bulbs. Shandawil 1 ripens about two weeks earlier than Giza 6 Mohsen and suits early export. Beheiri red (Tantaoui) has red skin and flesh, does well in the Delta, is not suitable for drying and is exported to Arab countries.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "طرق إنتاج الأبصال · Three production routes",
+    "h_en": "Three production routes",
+    "ar": "تُنتج الأبصال بثلاث طرق: الشتل (البصل الفتيل)، وزراعة البذرة مباشرة في الحقل المستديم، وإنتاج البصيلات ثم زراعتها. والطريقة الشائعة في مصر هي الشتل لأنها تعطي محصولا منتظما وتسمح بانتقاء الشتلات.",
+    "en": "Bulbs are produced three ways: transplanting (the seedling method), sowing seed direct in permanent ground, and growing sets and planting them. Transplanting is the common Egyptian method because it gives an even crop and allows selection of seedlings.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "مشتل البصل · The nursery",
+    "h_en": "The nursery",
+    "ar": "أرض المشتل صفراء خفيفة أو ثقيلة خالية من الأملاح ولا تزيد نسبة الكالسيوم بها عن 10% حتى لا يتشقق سطحها وتجف الجذور. والزراعة إما في أحواض 3 في 4 أمتار بمعدل 40 إلى 45 كجم بذرة للفدان، أو على خطوط بمعدل 14 خطا في القصبتين مع الزراعة على الريشتين الشرقية والغربية في الثلث العلوي، أو على مصاطب بعرض متر بمعدل 30 كجم للفدان، أو على سطور 10 إلى 15 سم في المساحات الكبيرة. وتجري رية الزراعة على البارد حتى لا تجرف المياه البذور.",
+    "en": "Nursery ground is light or heavy yellow soil free of salts with no more than 10% calcium, so the surface does not crack and dry the roots. Sowing is in 3 by 4 m basins at 40-45 kg seed per feddan, on ridges at 14 ridges per two qasabas with seed sown on the eastern and western slopes in the upper third, on one-metre beds at 30 kg per feddan, or in rows 10-15 cm apart on large areas. The sowing irrigation is run slowly so water does not wash the seed away.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "تسميد المشتل وتقليع الشتلات · Nursery fertilising and lifting",
+    "h_en": "Nursery fertilising and lifting",
+    "ar": "يضاف الفوسفور بمعدل 30 كجم فو2أ5 للفدان أو 200 كجم سوبر فوسفات أحادي أثناء الخدمة، والآزوت 60 كجم للفدان من سلفات أو نترات النشادر. وتُقلع الشتلات بعد 50 إلى 60 يوما في المشاتل المبكرة وبعد نحو 70 يوما في المتأخرة. والمهم أن تكون الشتلة في حجم القلم الرصاص ولم تكن قد كونت رؤوسا، لأن الشتلات التي كونت رؤوسا تزيد نسبة الأبصال المزدوجة والحنبوط، وتُستبعد الشتلات الرفيعة والمصابة. ويمكن حفظ الشتلات 2 إلى 3 أسابيع حتى تجهيز الأرض مع استبعاد ما كوّن رؤوسا.",
+    "en": "Phosphorus goes on at 30 kg P2O5 per feddan, or 200 kg single superphosphate, during land preparation, with 60 kg nitrogen per feddan as ammonium sulphate or nitrate. Seedlings are lifted after 50-60 days from early nurseries and about 70 days from late ones. The seedling should be pencil-thick and must not have formed a bulb, because seedlings that bulbed raise the share of double and bolted bulbs, and thin or infested seedlings are discarded. Seedlings keep 2-3 weeks while the land is prepared, discarding any that bulb in that time.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "التسميد في الأرض المستديمة · Field fertilising",
+    "h_en": "Field fertilising",
+    "ar": "يفضل عدم استخدام السماد البلدي تجنبا لجلب الحشائش وجراثيم الأمراض وخاصة في الأراضي حديثة الاستصلاح، ويُعتمد على برنامج كيماوي. في الأراضي الصفراء الطينية يضاف 45 كجم فو2أ5 مع الخدمة و90 إلى 120 وحدة آزوت على دفعتين بعد شهر وشهرين من الشتل. وفي الأراضي الرملية أو الصفراء الخفيفة يضاف 45 إلى 60 كجم فو2أ5 أو 300 إلى 400 كجم سوبر فوسفات مع الخدمة و50 كجم سلفات بوتاسيوم 48%، والآزوت حتى 150 كجم للفدان على دفعات صغيرة متزايدة مع رية بالسماد والتي تليها بدون. ولا مبرر اقتصادي لزيادة الآزوت عن ذلك، ويجب عدم تأخير التسميد الآزوتي عن أواخر فبراير في الصعيد حتى لا يتأخر النضج.",
+    "en": "Farmyard manure is best avoided because it brings weeds and disease spores, especially on newly reclaimed land, and a chemical programme is used instead. On yellow clay soils 45 kg P2O5 goes on at land preparation and 90-120 nitrogen units in two doses a month and two months after transplanting. On sandy or light yellow soils 45-60 kg P2O5 or 300-400 kg superphosphate goes on with 50 kg of 48% potassium sulphate, and nitrogen up to 150 kg per feddan in small increasing doses, applied with an irrigation followed by one without. There is no economic case for more nitrogen than that, and in Upper Egypt nitrogen should not go on later than the end of February or maturity is delayed.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "البصل من النباتات الحساسة للري، فيجب أن تكون فترات الري منتظمة وألا تُعطش النباتات ثم تُروى، لأن ذلك يزيد نسبة الأبصال المزدوجة والمقشورة. وتتوقف الفترات على نوع التربة، وهي أقصر في الرملية وأطول في الطينية، ويُوقف الري قبل التقليع بشهر على الأقل لتجف الأبصال وتتحسن قدرتها على التخزين.",
+    "en": "Onion is sensitive to irrigation: intervals must be regular, and plants must not dry out and then be watered heavily, which raises the share of double and split bulbs. Intervals depend on soil, shorter on sand and longer on clay, and irrigation stops at least a month before lifting so bulbs dry and store better.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "النضج والتقليع والتسميط · Maturity, lifting and curing",
+    "h_en": "Maturity, lifting and curing",
+    "ar": "يعتبر المحصول ناضجا عند رقاد نحو 50% من العرش. والتقليع قبل هذه المرحلة يعطي أبصالا خضراء ذات أعناق سميكة تتعرض للأمراض الفطرية، وترك الأبصال بعد النضج يعرضها للتلف. ويُمنع الري قبل التقليع بشهر، وتُقلع الأبصال عند تمام النضج وتُتجنب الجروح، ثم تُسمّط وتُجفف وتُخزن في مخازن جافة جيدة التهوية على حرارة منخفضة.",
+    "en": "The crop is mature when about 50% of the tops have gone down. Lifting earlier gives green bulbs with thick necks that catch fungal disease, and leaving bulbs after maturity exposes them to loss. Irrigation stops a month before lifting, bulbs are lifted at full maturity without wounding, then topped, dried and stored in dry, well-ventilated stores at low temperature.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "الزراعة بالبذرة مباشرة · Direct seeding",
+    "h_en": "Direct seeding",
+    "ar": "تزرع البذرة مباشرة في الحقل المستديم من منتصف نوفمبر. ويفضل جيزة 6 محسن في الزراعات المبكرة وجيزة 20 في المتأخرة بالوجه البحري. والتربة الصفراء الخفيفة أو الرملية مع تجنب الكلسية لأن الكالسيوم فوق 10% يتماسك بعد الري ويؤثر على الإنبات وتكوين الأبصال. ويحتاج الفدان 1 كجم بذرة بآلة زراعة مع المسافة بين السطور 20 سم، ويفضل الري بالرش في الأراضي الجديدة مع ري كل يومين أو ثلاثة أثناء الإنبات. ويضاف 100 إلى 150 كجم سوبر فوسفات مع الخدمة و50 إلى 100 كجم سلفات بوتاسيوم عند رية المحاياة، والآزوت 70 إلى 90 كجم على دفعات.",
+    "en": "Seed goes direct into permanent ground from mid-November, Giza 6 Mohsen preferred early and Giza 20 late in the Delta. Light yellow or sandy soil is used, avoiding calcareous ground because calcium above 10% sets hard after irrigation and spoils germination and bulb formation. A feddan needs 1 kg of seed drilled at 20 cm between rows, with sprinkler irrigation preferred on new land and watering every two or three days during germination. 100-150 kg superphosphate goes on at preparation with 50-100 kg potassium sulphate at the first irrigation, and 70-90 kg nitrogen in splits.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "البصيلات وإنتاج التقاوي · Sets and seed production",
+    "h_en": "Sets and seed production",
+    "ar": "تُزرع بذور البصيلات من آخر يناير إلى منتصف فبراير، وتُستخدم البصيلات لإنتاج الأبصال والبصل الأخضر والتخليل. ولإنتاج التقاوي تُختار الأبصال وتُستبعد المزدوجة المفتوحة والمقفولة والمخالفة للون والصنف والسمكية العنق وغير المنتظمة والمسلوقة أو العرقانة والتي بدأت في التزريع والمكسورة أو المجروحة أو المقشورة والمصابة بالأمراض والحشرات. ويبلغ متوسط محصول الفدان من البذور 2 إلى 4 أردب.",
+    "en": "Seed for sets is sown from late January to mid-February, and sets are used for bulbs, green onions and pickling. For seed production bulbs are selected, rejecting open and closed doubles, off-colour and off-type bulbs, thick-necked, irregular, boiled or ribbed bulbs, bulbs that have started to bolt, broken, cut or peeled bulbs, and bulbs with pests or disease. Average seed yield is 2-4 ardab per feddan.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "الأمراض · Diseases",
+    "h_en": "Diseases",
+    "ar": "من أمراض البصل المهمة: التفحم، وعفن الجذور القرنفلي، والفيوزاريوم وموت البادرات، والعفن الأبيض، والبياض الزغبي واللطعة الأرجوانية، وعفن الرقبة. والمقاومة زراعية في الأساس: عدم زراعة المشتل في أرض ظهر بها التفحم لخمس سنوات على الأقل، والزراعة في الميعاد، والتخلص من الشتلات المصابة وحرقها، والاهتمام بالتسميد الفوسفاتي والآزوتي والبوتاسي، وتغطية التربة بالبلاستيك شهرا في الصيف الحار ضد القرنفلي، وعدم زراعة البصل أو الثوم في أرض مصابة بالعفن الأبيض، والحجر الزراعي الداخلي، وعدم نقل تربة من حقول ملوثة، وحرق بقايا المحصول المصاب والدورة الزراعية والزراعة في أرض جيدة الصرف، ومنع الري قبل التقليع بشهر والتقليع عند تمام النضج وتجنب الجروح والتخزين الجاف الجيد التهوية.",
+    "en": "Important onion diseases are smut, pink root, fusarium and seedling blight, white rot, downy mildew and purple blotch, and neck rot. Control is mainly cultural: no nursery on land where smut appeared for at least five years, sowing on time, removing and burning infected seedlings, attention to phosphate, nitrogen and potassium, covering soil with plastic for a month in hot summer against pink root, no onion or garlic on land with white rot, internal agricultural quarantine, never moving soil from contaminated fields, burning infected residues, rotation and well-drained land, and for neck rot no irrigation for a month before lifting, lifting at full maturity, avoiding wounds and dry, well-ventilated storage.",
+    "source": "arc-onion-923"
+   },
+   {
+    "h_ar": "الآفات · Pests",
+    "h_en": "Pests",
+    "ar": "من آفات البصل: الحفار، والدودة القارضة، ودودة القطن أو الدودة الخضراء، والتربس، وذبابة البصل الصغيرة التي تشتد من نوفمبر إلى مارس، وذبابة البصل الكبيرة. والمقاومة زراعية في الأساس: العزيق وإزالة الحشائش، وعدم المغالاة في السماد العضوي غير المتحلل، وعدم زراعة المشاتل أو الأرض بجوار قطن أو برسيم ما أمكن، والزراعة المبكرة في سبتمبر، وزراعة المشتل في سطور أو خطوط بدلا من النثر، واستبعاد الشتلات المصابة وإعدامها، وجمع النباتات المصابة وإعدامها، وفحص البصيلات عند التقليع، والعناية بنظافة المخازن.",
+    "en": "Onion pests include mole cricket, cutworm, cotton leafworm, thrips, the small onion fly which is worst from November to March, and the large onion fly. Control is mainly cultural: hoeing and weed removal, no excess unrotted manure, no nursery or field next to cotton or clover where possible, early sowing in September, sowing the nursery in rows or ridges rather than broadcasting, discarding and destroying infested seedlings, collecting and destroying infested plants, checking bulbs at lifting, and keeping stores clean.",
+    "source": "arc-onion-923"
+   }
+  ]
+ },
+ {
+  "id": "pepper",
+  "category": "vegetables",
+  "category_ar": "خضروات",
+  "name_ar": "فلفل",
+  "name_en": "Pepper",
+  "name_sci": "Capsicum annuum",
+  "life_span": "annual",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "arc-pepper-production"
+  ],
+  "reviewed": "2026-12-14",
+  "planting": [
+   {
+    "country": "مصر / Egypt (صيفي مبكر)",
+    "ar": "الشتل في الأرض المستديمة في أوائل مارس.",
+    "en": "Transplanting to permanent ground in early March."
+   },
+   {
+    "country": "مصر / Egypt (صيفي)",
+    "ar": "الشتل خلال شهري أبريل ومايو.",
+    "en": "Transplanting through April and May."
+   },
+   {
+    "country": "مصر / Egypt (نيلي)",
+    "ar": "الشتل خلال شهري يوليو وأغسطس.",
+    "en": "Transplanting through July and August."
+   }
+  ],
+  "aliases": [
+   "فلفل",
+   "pepper",
+   "peppers",
+   "فلفل رومي",
+   "فلفل حلو",
+   "شطة",
+   "Capsicum"
+  ],
+  "scope": {
+   "ar": "مصر. المحتوى من مادة إرشادية رسمية على شبكة المعرفة الزراعية. أسماء المبيدات وجرعاتها لم تُنقل، وبند المكافحة الكيميائية يبقى فارغا حتى التحقق من التسجيل المصري.",
+   "en": "Egypt. Content comes from official extension material on the ministry's knowledge network. Pesticide names and doses are not carried over, and chemical-control detail stays empty until Egyptian registration is verified."
+  },
+  "details": [
+   {
+    "h_ar": "الأصناف والهجن · Varieties and hybrids",
+    "h_en": "Varieties and hybrids",
+    "ar": "الفلفل الحلو والحريف يتبعان العائلة الباذنجانية وجنس Capsicum annuum، ومنه مجموعة الفلفل الحلو التي تشمل كاليفورنيا ووندر وأصنافا وهجنا مثل بولوندر وجانيت وماركوني وهجين جديون وبانتا وماجنا ولامويو وزاركو وجلاكس وأورابل وسومار، تختلف في التبكير ومقاومة موزايك الطباق وطول الثمرة وسماكة اللحم والصلاحية للتصدير أو الحشو. ومجموعة الفلفل الحريف تشمل أصنافا للصلصة والتخليل والتصدير تختلف في درجة الحراقة وطول الثمرة وحجمها.",
+    "en": "Sweet and hot peppers belong to the Solanaceae and to Capsicum annuum. The sweet group includes California Wonder and hybrids such as Polounder, Janette, Marconi, Gideon, Banta, Magna, Lamuyo, Zarco, Glax, Orabel and Somar, differing in earliness, tobacco mosaic resistance, fruit length, flesh thickness and fitness for export or stuffing. The hot group includes sauce, pickling and export types differing in heat, fruit length and size.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "الحرارة والرطوبة · Temperature and humidity",
+    "h_en": "Temperature and humidity",
+    "ar": "درجة الحرارة المثلى في النمو الخضري 23 إلى 27 مئوية نهارا و18 إلى 20 ليلا، وألا تقل حرارة التربة عن 18. وفي التزهير 25 إلى 30 نهارا و18 إلى 26 ليلا وحرارة تربة 20 إلى 25. والرطوبة النسبية لا تقل عن 65% في جميع مراحل النمو الخضري والثمري.",
+    "en": "Optimum temperature in vegetative growth is 23-27 C by day and 18-20 C at night, with soil temperature not below 18. At flowering it is 25-30 C by day, 18-26 C at night and 20-25 C in the soil. Relative humidity stays at 65% or above through both vegetative and fruiting stages.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "المشتل · The nursery",
+    "h_en": "The nursery",
+    "ar": "تُزرع المشاتل في أراض طينية أو خفيفة: في الطينية تُجهز الأحواض وتُروى رية على الحامي بعد الزراعة مباشرة، وفي الخفيفة تُعمل سطور بعمق 1 سم بمسافة 15 سم وتُسر البذرة وتُغطى بغطاء خفيف وتُروى ببطء. ويمكن استخدام الصواني ببيئة البيت موس مع عمل حفرة في العين بعمق لا يزيد على 1.5 مرة حجم البذرة. وتُجرى عمليات التقسية قبل النقل، ويُنقع بذور الفلفل في ماء جار 12 ساعة قبل الزراعة، والفترة المثلى للإنبات خمسة أيام.",
+    "en": "Nurseries are made on clay or light soil: on clay the basins are prepared and irrigated gently straight after sowing; on light soil rows are opened 1 cm deep and 15 cm apart, seed is drilled, covered lightly and watered slowly. Trays of peat moss can be used, with a hole no deeper than 1.5 times the seed size. Hardening is done before transplanting, pepper seed is soaked in running water for 12 hours before sowing, and the best germination period is five days.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "الزراعة في أراضي الوادي · Planting in valley land",
+    "h_en": "Planting in valley land",
+    "ar": "تُجهز الأرض وتُضاف 150 كجم سوبر فوسفات الكالسيوم و100 كجم سلفات بوتاسيوم و50 كجم سلفات أمونيوم، وتكون مسافات الزراعة 25 إلى 30 سم بين النباتات.",
+    "en": "The land is prepared with 150 kg calcium superphosphate, 100 kg potassium sulphate and 50 kg ammonium sulphate, and plants go 25-30 cm apart.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "التسميد في أراضي الوادي · Valley fertilisation",
+    "h_en": "Valley fertilisation",
+    "ar": "بعد شهر من النقل يضاف 200 كجم سلفات أمونيوم، وبعد شهرين يضاف 200 كجم سلفات أمونيوم و50 كجم سلفات بوتاسيوم، وعند تزهير 60% تُضاف دفعة أخرى. ويوضع السماد تكبيشا بجوار النبات ثم يُروى مباشرة، مع عدم تغريق التربة حتى لا تنتشر أعفان التربة.",
+    "en": "A month after transplanting 200 kg ammonium sulphate goes on; two months after, 200 kg ammonium sulphate with 50 kg potassium sulphate; and at 60% flowering another dose. Fertiliser is placed in a band beside the plant and watered in at once, without waterlogging the soil, which spreads soil rots.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "الملوحة · Salinity",
+    "h_en": "Salinity",
+    "ar": "للتربة حد مسموح به للزراعة، وما فوق 2600 جزء في المليون يصبح عالي الملوحة وغير صالح لزراعة الخضر عامة. وللري حد مسموح به، وما زاد على 1460 جزء في المليون يصبح غير صالح لري الخضر.",
+    "en": "Soil has an allowable salinity limit, and above 2,600 ppm it is too saline for vegetables in general. Irrigation water also has a limit, and above 1,460 ppm it is unfit for irrigating vegetables.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "الأمراض · Diseases",
+    "h_en": "Diseases",
+    "ar": "من أمراض الفلفل: العفن الطري وسقوط البادرات، وذبول الفيوزاريوم، والبياض الدقيقي، وتبقعات الأوراق، والأنثراكنوز، والعفن الرمادي، والعفن الإسكليروتيني، ونيماتودا تعقد الجذور. والمقاومة زراعية في الأساس: دورة زراعية ثلاثية أو خماسية، وأراض جيدة التهوية والاعتدال في الري، وزراعة شتلات سليمة من مصدر موثوق، والزراعة على مصاطب وتحسين الصرف، وجمع المخلفات وحرقها بعيدا، وعدم تكثيف النباتات وانتظام الري وزراعة أصناف مقاومة، واستخدام سماد عضوي مكمور جيدا وتعقيم أرض الصوبة، وحماية النباتات من الرطوبة العالية وتهوية الصوب وعدم المغالاة في التسميد الآزوتي.",
+    "en": "Pepper diseases include damping off, fusarium wilt, powdery mildew, leaf spot, anthracnose, grey mould, sclerotinia and root-knot nematode. Control is mainly cultural: a three or five year rotation, well-aerated land and moderate irrigation, healthy transplants from a trusted source, planting on raised beds with better drainage, collecting and burning residues away from the field, avoiding dense planting and keeping irrigation even, resistant varieties, well-rotted compost, sterilising greenhouse soil, protecting plants from high humidity, ventilating houses and avoiding excess nitrogen.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "العيوب الفسيولوجية · Physiological disorders",
+    "h_en": "Physiological disorders",
+    "ar": "عفن الطرف الزهري يزداد مع نقص رطوبة التربة ونقص الكالسيوم وزيادة الماغنسيوم، ومقاومته بغرس الشتلات بعمق نسبي وتجنب خلخلة الجذور بالعزيق عند بدء الإثمار والاهتمام بالري المنتظم والتسميد بالكالسيوم. ولسعة الشمس تظهر على الثمار المعرضة للشمس وتُقاوم بعدم تعطيش النباتات.",
+    "en": "Blossom-end rot increases with low soil moisture, low calcium and high magnesium; it is limited by planting transplants a little deep, avoiding root disturbance by hoeing at the start of fruiting, keeping irrigation regular and fertilising with calcium. Sun scald hits exposed fruit and is limited by never letting plants go short of water.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "الحصاد والفرز والتعبئة · Harvest, grading and packing",
+    "h_en": "Harvest, grading and packing",
+    "ar": "يُجمع الفلفل في أوقات النهار المنخفضة الحرارة، ويُفرز وتُستبعد الثمار غير الصالحة، ثم يُدرج إلى رتبتين: الأولى لا تزيد فيها نسبة العيوب التجارية عن 3% بالوزن، والثانية أعلى من ذلك. ويُتجنب استخدام الجول الجوت أو البولي بروبلين في التعبئة، ويُجرى التبريد السريع ثم التخزين والتداول السليم.",
+    "en": "Pepper is picked in the cooler parts of the day, graded with unfit fruit removed, then sorted into two grades: first grade with no more than 3% commercial defects by weight, second grade above that. Jute or polypropylene sacks are not used for packing; rapid cooling follows, then proper storage and handling.",
+    "source": "arc-pepper-production"
+   },
+   {
+    "h_ar": "نقاط عملية · Practical points",
+    "h_en": "Practical points",
+    "ar": "من النقاط التي ترفع المحصول: نقع البذور 12 ساعة قبل الزراعة، والفترة المثلى للإنبات خمسة أيام، ورش الأسمدة الورقية قبل الإزهار والعقد، وترك 3 أيام بين الرش بالمبيدات والأسمدة الورقية، واستخدام معايير مضبوطة لمعايرة ما يُرش، وفرز الثمار المصابة واستبعادها للحفاظ على باقي المحصول.",
+    "en": "Points that raise yield: soak seed 12 hours before sowing, germination takes about five days, foliar feed before flowering and set, leave three days between sprays and foliar feeds, calibrate spraying equipment, and sort out infected fruit to protect the rest of the crop.",
+    "source": "arc-pepper-production"
+   }
+  ]
  }
 ]

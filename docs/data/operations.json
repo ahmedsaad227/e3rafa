@@ -774,5 +774,92 @@
   "ar": "التركيب المنضدي في أواخر الشتاء، وتُخزن التراكيب في غرف مدفأة.",
   "en": "Bench grafting in late winter, with grafts kept in heated rooms.",
   "source": "arc-grape-grafting-633"
+ },
+ {
+  "id": "onion-nursery",
+  "crop": "onion",
+  "kind": "planting",
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "ar": "المشتل: الوجه القبلي من منتصف أغسطس إلى نهاية سبتمبر، والوجه البحري من أول أكتوبر إلى نهاية نوفمبر.",
+  "en": "Nursery: Upper Egypt mid-August to end of September, Lower Egypt start of October to end of November.",
+  "source": "arc-onion-923"
+ },
+ {
+  "id": "onion-transplant",
+  "crop": "onion",
+  "kind": "planting",
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "ar": "الشتل في الأرض المستديمة: الوجه القبلي من منتصف أكتوبر إلى منتصف نوفمبر، والوجه البحري من أول ديسمبر ويمتد في المتأخر والتحميل إلى آخر يناير وأوائل فبراير.",
+  "en": "Transplanting: Upper Egypt mid-October to mid-November; Lower Egypt from the start of December, running to late January and early February in late and intercropped plantings.",
+  "source": "arc-onion-923"
+ },
+ {
+  "id": "onion-direct",
+  "crop": "onion",
+  "kind": "planting",
+  "months": [
+   11
+  ],
+  "ar": "الزراعة بالبذرة مباشرة في الحقل المستديم من منتصف نوفمبر بمعدل 1 كجم بذرة للفدان.",
+  "en": "Direct seeding in permanent ground from mid-November at 1 kg of seed per feddan.",
+  "source": "arc-onion-923"
+ },
+ {
+  "id": "onion-sets",
+  "crop": "onion",
+  "kind": "planting",
+  "months": [
+   1,
+   2
+  ],
+  "ar": "زراعة بذور البصيلات من آخر يناير إلى منتصف فبراير.",
+  "en": "Sowing set seed from late January to mid-February.",
+  "source": "arc-onion-923"
+ },
+ {
+  "id": "pepper-early",
+  "crop": "pepper",
+  "kind": "planting",
+  "months": [
+   3
+  ],
+  "ar": "العروة الصيفية المبكرة: الشتل في الأرض المستديمة أوائل مارس.",
+  "en": "Early summer season: transplanting to permanent ground in early March.",
+  "source": "arc-pepper-production"
+ },
+ {
+  "id": "pepper-summer",
+  "crop": "pepper",
+  "kind": "planting",
+  "months": [
+   4,
+   5
+  ],
+  "ar": "العروة الصيفية: الشتل خلال أبريل ومايو.",
+  "en": "Summer season: transplanting through April and May.",
+  "source": "arc-pepper-production"
+ },
+ {
+  "id": "pepper-nile",
+  "crop": "pepper",
+  "kind": "planting",
+  "months": [
+   7,
+   8
+  ],
+  "ar": "العروة النيلية: الشتل خلال يوليو وأغسطس.",
+  "en": "Nile season: transplanting through July and August.",
+  "source": "arc-pepper-production"
  }
 ]

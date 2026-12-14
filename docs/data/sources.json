@@ -358,5 +358,21 @@
   "url": "http://monofeya.gov.eg/HaykalTanzemy/moderity/Agriculture/info/disp_news.aspx?ID=244",
   "license": "Official Egyptian governorate agricultural directorate page, dated 23 August 2021. Reuse terms not stated; facts paraphrased and cited.",
   "retrieved": "2026-12-14"
+ },
+ {
+  "id": "arc-onion-923",
+  "org": "Ministry of Agriculture and Land Reclamation (Egypt), Agricultural Research Center",
+  "title": "زراعة وإنتاج البصل - نشرة رقم 923 لسنة 2004، مركز البحوث الزراعية",
+  "url": "http://www.vercon.sci.eg/indexUI/uploaded/basal923/basal.htm",
+  "license": "Official Egyptian extension bulletin 923/2004 on the ministry's knowledge network. Published 2004 and labelled as such in the app. Reuse terms not stated; facts paraphrased and cited. Pesticide names and doses are not carried over.",
+  "retrieved": "2026-12-14"
+ },
+ {
+  "id": "arc-pepper-production",
+  "org": "Ministry of Agriculture and Land Reclamation (Egypt), Agricultural Knowledge Network (vercon.sci.eg)",
+  "title": "إنتاج الفلفل - مادة إرشادية، مركز البحوث الزراعية",
+  "url": "http://www.vercon.sci.eg/indexUI/uploaded/felfelproduction/felfelproduction.htm",
+  "license": "Official Egyptian extension material on the ministry's knowledge network. Publication year not stated on the page. Reuse terms not stated; facts paraphrased and cited. Pesticide names and doses are not carried over.",
+  "retrieved": "2026-12-14"
  }
 ]
