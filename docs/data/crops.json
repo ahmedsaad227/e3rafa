@@ -1955,5 +1955,109 @@
     "source": "arc-peach-784"
    }
   ]
+ },
+ {
+  "id": "pear",
+  "category": "trees",
+  "category_ar": "أشجار وبساتين",
+  "name_ar": "كمثرى",
+  "name_en": "Pear",
+  "name_sci": "Pyrus communis",
+  "life_span": "perennial",
+  "temperature_c": {},
+  "rainfall_mm": {},
+  "soil_ph": {},
+  "soil_texture": {},
+  "soil_depth": {},
+  "soil_salinity": {},
+  "soil_drainage": {},
+  "crop_cycle_days": {},
+  "ecocrop_id": null,
+  "sources": [
+   "menoufia-pear-2018"
+  ],
+  "reviewed": "2026-12-14",
+  "planting": [
+   {
+    "country": "مصر / Egypt",
+    "ar": "تُزرع الكمثرى في الأرض المستديمة شتاء من يناير إلى منتصف مارس، في وقت سكون الشتلات وبعد تساقط أوراقها تماما، وتُنقل الشتلات عارية الجذور مع الحفاظ على حيويتها وعدم جفافها حتى الزراعة.",
+    "en": "Pear is planted in permanent ground in winter from January to mid-March, while plants are dormant and have dropped their leaves, and bare-root plants are moved without drying out before planting."
+   }
+  ],
+  "aliases": [
+   "كمثرى",
+   "pear",
+   "pears",
+   "Pyrus"
+  ],
+  "scope": {
+   "ar": "مصر. المحتوى من دليل المزارع الصادر عن مديرية الزراعة بمحافظة المنوفية بتاريخ 27 مارس 2018. أسماء المبيدات وجرعاتها لم تُنقل، وبند المكافحة الكيميائية يبقى فارغا حتى التحقق من التسجيل المصري.",
+   "en": "Egypt. Content comes from the farmer guide issued by the Menoufia governorate agricultural directorate on 27 March 2018. Pesticide names and doses are not carried over, and chemical-control detail stays empty until Egyptian registration is verified."
+  },
+  "details": [
+   {
+    "h_ar": "التربة المناسبة · Suitable soil",
+    "h_en": "Suitable soil",
+    "ar": "أفضل الأراضي للكمثرى هي الطينية إلى الخفيفة الغنية بالعناصر جيدة الصرف، وتجود أيضا في الطينية الثقيلة الجيدة الصرف، ولا تُزرع في الأراضي الرديئة الصرف. والكمثرى من أشجار الفاكهة التي توافقها التربة الحمضية أكثر من القلوية، لأن القلوية تؤثر تأثيرا سيئا على النمو وتعوق امتصاص الحديد والفوسفور. وتنجح في الأراضي الصفراء والرملية غير الملحية الخالية من نسبة عالية من الطفلة أو كربونات الكالسيوم، وتُتجنب الأراضي شديدة التماسك أو ذات طبقات زلطية صماء تمنع نفاذ الماء وترفع مستوى الماء الأرضي. ويفضل ألا تزيد ملوحة التربة عن نحو 1.6 ملليموز أي نحو 1000 جزء في المليون، لأن المحصول يقل بزيادة الملوحة.",
+    "en": "The best pear soils are clay to light clay, rich in nutrients and well drained; heavy clay also works if drainage is good, and poorly drained ground does not. Pear prefers slightly acid over alkaline soil, because alkalinity harms growth and blocks uptake of iron and phosphorus. Yellow and non-saline sandy soils without a high clay or calcium carbonate content also work, while very compact soils or those with gravel hardpans that block water and raise the water table are avoided. Soil salinity should stay under about 1.6 mmhos, roughly 1,000 ppm, because yield falls as salinity rises.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "مسافات الزراعة · Spacing",
+    "h_en": "Spacing",
+    "ar": "تختلف المسافات حسب نوع التربة والأصل المطعم عليه وطرق الخدمة، وتُزرع الأشجار عادة على 5 في 5 أمتار أو 4 في 6 أمتار لتسهيل الخدمة ومقاومة الآفات، ويحتاج الفدان نحو 168 إلى 175 شتلة.",
+    "en": "Spacing depends on soil, rootstock and field operations; trees usually go at 5 by 5 m or 4 by 6 m to make care and pest control easier, and a feddan takes about 168-175 trees.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "إعداد الأرض والغرس · Land preparation and planting",
+    "h_en": "Land preparation and planting",
+    "ar": "تُقام مصدات الرياح في المناطق المكشوفة قبل الزراعة بوقت كاف، وتُخطط الأرض على مسافات الزراعة وتُحدد الجور وتُعمل شبكة الري. وفي التنقيط يُركب خرطومان على جانبي الأشجار منذ الزراعة، وعلى كل جانب نقطتان بتصرف 4 لترات في الساعة بمسافة 50 سم بين النقطتين، وتزداد تدريجيا مع العمر حتى تمتد على طول الخط. ويُشغل الري قبل الحفر بيومين أو ثلاثة بمعدل 5 إلى 8 ساعات يوميا لغسيل الأملاح وتسهيل الحفر. وتُحفر الجور بمقاس 80 في 80 في 80 سم على الأقل، ويُضاف 2 إلى 4 مقاطف سماد عضوي قديم متحلل أو كمبوست، ولكل جورة 1 إلى 1.5 كجم من مخلوط السوبر فوسفات وسلفات النشادر وسلفات البوتاسيوم والكبريت الزراعي بنسبة 1 إلى 1 إلى 2 إلى 5، ويُقلب المخلوط مع ناتج الحفر ويُترك الجزء العلوي رمل ناتج الحفر. وعند الغرس تُقلم الجذور المكسورة أو الطويلة وتُغمس في محلول مطهر فطري، وتكون منطقة التطعيم في الاتجاه البحري الغربي حتى لا ينفصل الطعم بفعل الرياح وعلى ارتفاع 10 إلى 15 سم من سطح الأرض، وتُكبس التربة حول الجذور، وتُقرط الشتلة على 60 إلى 70 سم وتُدهن مكان القص ودُهن الجذع أسفل منطقة التطعيم بعجينة واقية، ثم تُروى مباشرة.",
+    "en": "Windbreaks go up on open land well before planting, the ground is laid out to the planting distances, holes are marked and the irrigation network goes in. On drip, two hoses run either side of the trees from planting with two 4 litre-per-hour drippers per side 50 cm apart, extended gradually with age until they run the length of the row. Irrigation runs for two or three days before digging, 5-8 hours a day, to leach salts and ease digging. Holes are at least 80 by 80 by 80 cm, get 2-4 baskets of old rotted manure or plant-waste compost, and 1-1.5 kg per hole of a superphosphate, ammonium sulphate, potassium sulphate and agricultural sulphur mix at 1:1:2:5, turned with the excavated soil, with the top of the hole left as sand. At planting, broken or long roots are cut and dipped in fungicide, the graft union faces north-west so wind cannot separate the scion, and sits 10-15 cm above soil level; soil is firmed around the roots, the plant is cut back at 60-70 cm, the cut and the trunk below the union are painted with a protective paste, and the tree is watered at once.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "الري · Irrigation",
+    "h_en": "Irrigation",
+    "ar": "في أراضي الوادي المروية غمرا تُروى الأرض في أواخر فبراير وأوائل مارس رية غزيرة لدفع البراعم الزهرية للتفتح، ثم تُترك بدون ري حتى تمام العقد ولا يُفضل الري أثناء التزهير، ثم تُروى بعد العقد وحسب حاجة الأشجار مع عدم تعطيشها أثناء نمو الثمار. ويستمر الري بعد الجمع مع زيادة الفترات في الخريف، ويُوقف في الشتاء لمساعدة الأشجار على الدخول في السكون. وتُثبت الخراطيم على البعد المناسب من الجذع ولا تُحرك للداخل والخارج حتى لا تطرد الأملاح إلى الداخل، وعند ارتفاع ملوحة مياه الري تزاد المعدلات نحو 25%.",
+    "en": "In valley land under flood, a heavy irrigation in late February and early March pushes the flower buds open; the ground is then left unwatered until fruit set, irrigation during flowering is not favoured, and watering resumes after set according to tree need without letting trees go short while fruit grow. Irrigation continues after harvest with longer intervals in autumn and stops in winter to help trees into dormancy. Drip hoses are fixed at the right distance from the trunk and not moved in and out, which would push salts inward, and where water is saline, rates rise about 25%.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "التسميد وتوازن العناصر · Fertilisation and nutrient balance",
+    "h_en": "Fertilisation and nutrient balance",
+    "ar": "التسميد من أهم العوامل المؤثرة على نمو الأشجار وحالتها الصحية وكمية المحصول. والإفراط في الآزوت يزيد النمو الخضري ويعرض الأشجار للإصابة بالأمراض البكتيرية مثل اللفحة النارية لضعف مقاومتها بفعل الماء الزائد في الأنسجة، كما يقلل امتصاص الكالسيوم. وتحتاج الثمار الآزوت بشدة في المراحل الأولى من تطورها، ولهذا يُؤجل إضافة الآزوت أثناء التزهير والعقد حتى تصل الثمار إلى حجم مناسب. ويؤثر تضاد العناصر: زيادة الآزوت تؤثر على امتصاص البوتاسيوم، وزيادة البوتاسيوم تُظهر أعراض نقص الماغنسيوم. وتشير دراسات إلى علاقة بين الإصابة باللفحة النارية ومحتوى البوتاسيوم ونسبة الآزوت إلى البوتاسيوم في الأوراق والأفرع ومحتوى الأفرع من المنجنيز.",
+    "en": "Fertilisation is among the strongest influences on tree growth, health and yield. Excess nitrogen pushes vegetative growth and exposes trees to bacterial disease such as fire blight through the watery tissue that follows, and it reduces calcium uptake. Fruit need nitrogen most in the early stages of growth, so nitrogen is delayed through flowering and set until fruit reach a good size. Nutrients antagonise each other: excess nitrogen cuts potassium uptake, and excess potassium brings on magnesium deficiency symptoms. Studies link fire blight to potassium content and the nitrogen-to-potassium ratio in leaves and branches and to branch manganese.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "التقليم · Pruning",
+    "h_en": "Pruning",
+    "ar": "تحمل الكمثرى ثمارها في مجاميع على دوابر على أفرع ناضجة عمرها سنتان أو أكثر، وتستمر الدوابر في الإثمار مدة قد تصل إلى عشر سنوات تفقد بعدها قدرتها وتجف، فالتقليم السنوي يحافظ على حيوية الدوابر ويشجع تكوين دوابر جديدة. وفي السنوات الثلاث الأولى يهدف التقليم إلى تكوين الهيكل وتوزيع الأفرع الأساسية على الساق الأصلية وتربية الأفرع الثانوية بما يسمح بتخلل الشمس. وتُربى الأشجار بطريقة القائد الوسطى أو الكأسية: تُقرط الساق الرئيسية على 70 إلى 80 سم وتُزال النموات، وفي موسم التقليم الأول يُنتخب 4 إلى 5 أفرع رئيسية تُقرط على 25 إلى 50 سم حسب قوتها وموزعة بانتظام بمسافة 15 إلى 20 سم، ويبدأ التفريع على ارتفاع 40 إلى 50 سم. وفي الشتاء التالي يُنتخب 2 إلى 3 أفرع ثانوية على كل رئيسي بمسافة 15 إلى 30 سم. وتبدأ الأشجار في الإثمار بعد 4 إلى 5 سنوات، وكلما كان التقليم خفيفا كان النمو أسرع والإثمار أبكر. وفي الأشجار المثمرة يُزال ويُخف الأفرع المتوسطة السمك عمر سنة والمتشابكة والمتزاحمة والجافة والضعيفة والمائلة والنموات الغضة مع المحافظة على الارتفاع المرغوب وفتح قمة الشجرة.",
+    "en": "Pear carries its crop in clusters on spurs on mature branches two years old or more; spurs keep bearing for as long as ten years and then lose vigour and die, so annual pruning keeps them alive and encourages new ones. In the first three years pruning builds the frame, distributing main branches on the trunk and training secondary branches so sun reaches inside. Trees are trained as a central leader or open vase: the main stem is cut at 70-80 cm and growth below removed; in the first pruning season 4-5 main branches are chosen and cut at 25-50 cm according to vigour, evenly spaced 15-20 cm apart, with branching starting 40-50 cm above ground. The next winter 2-3 strong secondary branches are chosen on each main branch 15-30 cm apart. Trees start bearing after 4-5 years, and lighter pruning means faster growth and earlier bearing. On bearing trees, one-year branches of medium thickness, tangled, crowded, dry, weak, slanting and succulent growth are thinned or removed while keeping the wanted height and an open top.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "ملاحظات على تقليم الأشجار المثمرة · Pruning cautions",
+    "h_en": "Pruning cautions",
+    "ar": "يُفضل أن يكون التقليم متدرجا ومحدودا خلال نوفمبر وديسمبر لأن التقليم الجائر يشجع نموا حديثا شديد القابلية للإصابة. ويُحذر من إزالة السرطانات أثناء سريان العصارة لأن أي جرح فيها يدخل البكتيريا إلى الشجرة وقد يقتلها، فتُزال في طور السكون فقط. وتُزال الأفرع الجافة والمصابة بالتقرحات البكتيرية بالقطع أسفل المنطقة الجافة 10 إلى 15 سم مع تطهير الأدوات وحرق نواتج التقليم. وتُكشط التقرحات عندما لا يزيد قطرها عن نصف محيط الفرع أو الجذع حتى الوصول إلى القلف السليم ولمسافة 2 سم من الحافة ثم تُغطى بعجينة واقية. والتقليم الجيد مع حرق النواتج من أهم طرق القضاء على خنافس القلف.",
+    "en": "Pruning should be gradual and limited through November and December, because heavy pruning drives new growth that is very prone to infection. Suckers are not removed while sap is running, because any wound lets bacteria into the tree and can kill it; they are removed only in dormancy. Dry branches and those with bacterial cankers are cut 10-15 cm below the dead zone, tools disinfected and prunings burned. Cankers no wider than half the branch or trunk circumference are scraped back to healthy bark and 2 cm beyond the edge and covered with a protective paste. Good pruning with burning of the prunings is one of the main controls against bark beetles.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "الإزهار والعقد والملقحات · Flowering, set and pollinators",
+    "h_en": "Flowering, set and pollinators",
+    "ar": "تُرش الأشجار المثمرة بعد التقليم بأحد المواد الكاسرة للسكون في النصف الثاني من يناير، لأن ذلك يبكر خروج البراعم الزهرية وينظمه. ولزيادة نسبة العقد يُنصح بالرش بحامض الجبريلك بتركيز 10 إلى 20 جزءا في المليون عند وصول نسبة الإزهار إلى نحو 30% وتكراره عند 70%. ويُنصح بزراعة الملقحات وسط أشجار الكمثرى الليكونت من صنف الكمثرى الهود، لأن التلقيح الخلطي يزيد نسبة العقد وبالتالي المحصول.",
+    "en": "Bearing trees are sprayed after pruning with a dormancy-breaking material in the second half of January, which brings flower buds out earlier and more evenly. To raise fruit set, gibberellic acid at 10-20 ppm is recommended at about 30% flowering and again at 70%. Pollinators of the Hood pear are planted among Le Conte trees, because cross-pollination raises set and so yield.",
+    "source": "menoufia-pear-2018"
+   },
+   {
+    "h_ar": "المحصول والحصاد · Yield and harvest",
+    "h_en": "Yield and harvest",
+    "ar": "تختلف كمية المحصول حسب الصنف وعمر الأشجار وكفاءة العمليات وخاصة التقليم السليم ومقاومة الأمراض والحشرات. وأشجار الليكونت تعطي محصولا عاليا مربحا، ويقدر متوسط محصول الشجرة بين 50 و70 كجم وقد يزيد على 80 كجما في المزارع الممتازة. وتنضج الثمار خلال أغسطس وتُجمع قبل النضج التام للاستهلاك الطازج والتصنيع، لأن تركها لتنضج على الشجرة يعجل تدهورها ويقلل قدرتها على الحفظ. ويتم الجمع عند عمر نحو 135 يوما من الإزهار الكامل وعند صلابة في حدود 11 إلى 12 رطلا للبوصة المربعة.",
+    "en": "Yield depends on variety, tree age and how well operations are done, above all sound pruning and pest and disease control. Le Conte trees crop heavily and profitably, with 50-70 kg per tree on average and over 80 kg on the best farms. Fruit ripens during August and is picked before full ripeness for fresh use and processing, because leaving it to ripen on the tree speeds breakdown and shortens storage life. Picking comes at about 135 days from full bloom, at a firmness of about 11-12 lb per square inch.",
+    "source": "menoufia-pear-2018"
+   }
+  ]
  }
 ]
